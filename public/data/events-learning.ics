@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:eeafc05084cd@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:深堀ビートルズ講座（〜12/17）
@@ -27,64 +27,8 @@ DESCRIPTION:ビートルズの映像と音源を楽しみながら語り合
  ）掲載。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:8a1b578b7ee6@minamata-support-portal
-DTSTAMP:20261127T040120Z
-DTSTART:20261128T043000Z
-DTEND:20261128T053000Z
-SUMMARY:みなまたヒューマンライツ・セミナー
-LOCATION:市公民館２階第一研修室
-CATEGORIES:講座・体験
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =6&event=82b0f2c0d8
-DESCRIPTION:人権指導員と一緒に「言葉と人権」をテーマに
- 話し合う学習会です\n時間：13:30〜14:30\n要申込、11/26締
- 切、電話または市教育課窓口にて申し込み\n詳細：https:
- //www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=6&event=
- 82b0f2c0d8\nみなまた くらしナビ（非公式）掲載。日時・
- 内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
-UID:31ae8b6d4e4f@minamata-support-portal
-DTSTAMP:20261127T040120Z
-DTSTART:20261128T050000Z
-DTEND:20261128T060000Z
-SUMMARY:みなまた和紅茶ワークショップ（テイスティング
- ）
-LOCATION:もやい館
-CATEGORIES:講座・体験
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =12&event=3fb0e61aa1
-DESCRIPTION:お気に入りのお茶を見つけるテイスティング。
- 参加料500円。希望する開催日の2日前までに電話で申し
- 込み\n時間：14:00〜15:00\n要申込、11/26締切、電話にて申
- し込み\n主催：もやい館\n詳細：https://www.city.minamata.lg.jp
- /kiji0034938/3_4938_up_vvmv7eo1.pdf#page=12&event=3fb0e61aa1\nみなまた
-  くらしナビ（非公式）掲載。日時・内容は変わること
- があります。
-END:VEVENT
-BEGIN:VEVENT
-UID:081a9e5bd82c@minamata-support-portal
-DTSTAMP:20261127T040120Z
-DTSTART:20261128T050000Z
-DTEND:20261128T063000Z
-SUMMARY:水俣環境アカデミア設立10周年記念特別市民公開
- 講座「なぜ、私たちは潜るのか？～ダイバーが伝える
- 、水俣の海の世界～」参加者募集
-LOCATION:水俣環境アカデミア（水俣市南福寺6番1号 旧水俣
- 高校跡）
-CATEGORIES:講座・体験
-URL:https://www.city.minamata.lg.jp/kiji0034882/index.html
-DESCRIPTION:水俣の海をテーマにした特別市民公開講座。地
- 元ダイバーとNHKアナウンサーが、水俣の海の世界や取
- 材の裏側について語ります。\n時間：14:00〜15:30\n要申込
- 、11/26締切、専用フォーム、電話、メール、FAXで申込。
- 先着100名程度\n主催：水俣市\n詳細：https://www.city.minamata
- .lg.jp/kiji0034882/index.html\nみなまた くらしナビ（非公式）
- 掲載。日時・内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
 UID:28826f016709@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261129T043000Z
 DTEND:20261129T060000Z
 SUMMARY:水俣市観光振興計画策定ワークショップ
@@ -102,7 +46,7 @@ DESCRIPTION:水俣の資源活用や訪問したくなるモノ・コトに
 END:VEVENT
 BEGIN:VEVENT
 UID:f53df01494a4@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261129T043000Z
 DTEND:20261129T060000Z
 SUMMARY:観光に関するワークショップ開催！
@@ -120,7 +64,7 @@ DESCRIPTION:水俣市観光振興計画の策定に向け、水俣の観光
 END:VEVENT
 BEGIN:VEVENT
 UID:c9276c5dca9c@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261130T080000Z
 DTEND:20261130T090000Z
 SUMMARY:英語会話テーブル
@@ -135,7 +79,7 @@ DESCRIPTION:時間：17:00〜\n詳細：https://www.city.minamata.lg.jp/kij
 END:VEVENT
 BEGIN:VEVENT
 UID:f80512ff463b@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261205T010000Z
 DTEND:20261205T020000Z
 SUMMARY:みなまた和紅茶ワークショップ（茶席）
@@ -153,7 +97,7 @@ DESCRIPTION:お茶を飲みながら作り手のこだわりを聞く茶席
 END:VEVENT
 BEGIN:VEVENT
 UID:28e3c5968160@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261205T050000Z
 DTEND:20261205T070000Z
 SUMMARY:りんご教室セミナーｉｎ水俣
@@ -170,7 +114,7 @@ DESCRIPTION:在宅医療や在宅介護、地域で支える人たちを対
 END:VEVENT
 BEGIN:VEVENT
 UID:8676e3bdbfc3@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261206T023000Z
 DTEND:20261206T033000Z
 SUMMARY:エコパーク水俣で「鉄棒教室」が開催されます！
@@ -187,7 +131,7 @@ DESCRIPTION:ミズノ監修の鉄棒教室。年中から小学生を対象
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff403463466@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261206T010000Z
 DTEND:20261206T020000Z
 SUMMARY:苦手克服塾「なわとび教室」が開催されます！
@@ -205,7 +149,7 @@ DESCRIPTION:年中から小学生を対象としたなわとび教室。基
 END:VEVENT
 BEGIN:VEVENT
 UID:1df9f10fa30f@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:おれんじ講座「和紅茶教室」（〜3/13）
@@ -225,7 +169,7 @@ DESCRIPTION:和紅茶の淹れ方と茶葉の違いを学ぶ全4回の講
 END:VEVENT
 BEGIN:VEVENT
 UID:8c8ea900ca00@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261219T010000Z
 DTEND:20261219T020000Z
 SUMMARY:オリジナルしめ縄飾りワークショップ
@@ -240,5 +184,25 @@ DESCRIPTION:新年を迎える準備として、お花や飾りを組み合
  一社）みなまた観光物産協会\n詳細：https://www.go-minamata.
  jp/news-events/r8-shimenawa.html\nみなまた くらしナビ（非公式
  ）掲載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:8eab22389f04@minamata-support-portal
+DTSTAMP:20261129T025551Z
+DTSTART:20261220T010000Z
+DTEND:20261220T020000Z
+SUMMARY:水俣環境アカデミア「令和８年度第４回プログラ
+ ミングワークショップ」の参加者を募集します！
+LOCATION:水俣環境アカデミア
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034955/index.html
+DESCRIPTION:小中学生を対象としたプログラミング体験ワー
+ クショップ。水俣高校生が講師となり、SkyBerryJAMを使っ
+ てイルミネーションやロボットカー、ゲーム制作など
+ を体験できる。\n時間：午前の部：10:00〜11:30、午後の
+ 部：14:00〜15:00\n要申込、12/13締切、申込フォーム、また
+ は申込用紙をメール・FAXで提出。各回先着10名程度\n主
+ 催：水俣環境アカデミア\n詳細：https://www.city.minamata.lg.j
+ p/kiji0034955/index.html\nみなまた くらしナビ（非公式）掲
+ 載。日時・内容は変わることがあります。
 END:VEVENT
 END:VCALENDAR

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:a0602392470e@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:みなまた茶＆みなまた和紅茶フェア2026（〜12/28）
@@ -25,38 +25,8 @@ DESCRIPTION:水俣市内の対象12店舗にて、みなまた茶やみな
  日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:365952c72564@minamata-support-portal
-DTSTAMP:20261127T040120Z
-DTSTART:20261128T010000Z
-DTEND:20261128T023000Z
-SUMMARY:不登校・ひきこもり家族交流会
-LOCATION:水俣市社会福祉協議会多目的ルーム
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =13&event=c36b4211ca
-DESCRIPTION:不登校・ひきこもりの悩みを抱える家族の交流
- 会。助言者：原田直樹氏\n時間：10:00〜11:30\n要申込、11/
- 26締切、電話またはメールで申込\n主催：みなまた安心
- センター\n詳細：https://www.city.minamata.lg.jp/kiji0034938/3_4938_
- up_vvmv7eo1.pdf#page=13&event=c36b4211ca\nみなまた くらしナビ（
- 非公式）掲載。日時・内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
-UID:134a5de4b7da@minamata-support-portal
-DTSTAMP:20261127T040120Z
-DTSTART:20261128T003000Z
-DTEND:20261128T013000Z
-SUMMARY:水俣環境アカデミア10周年記念式典
-LOCATION:水俣環境アカデミア
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =9&event=c4538ff76d
-DESCRIPTION:時間：9:30〜\n詳細：https://www.city.minamata.lg.jp/kiji
- 0034938/3_4938_up_vvmv7eo1.pdf#page=9&event=c4538ff76d\nみなまた く
- らしナビ（非公式）掲載。日時・内容は変わることが
- あります。
-END:VEVENT
-BEGIN:VEVENT
 UID:59c179febc7a@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:「第10回九州のお米食味コンクールin多良木」の開
@@ -71,7 +41,7 @@ DESCRIPTION:九州産米のPRと地位向上を目的に、九州各地の
 END:VEVENT
 BEGIN:VEVENT
 UID:eee827a2e0c5@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20261201T093000Z
 DTEND:20261201T103000Z
 SUMMARY:都市計画区域マスタープラン素案住民説明会
@@ -87,7 +57,7 @@ DESCRIPTION:水俣都市計画区域マスタープランおよび芦北都
 END:VEVENT
 BEGIN:VEVENT
 UID:5a25ee0174c1@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20270110T013000Z
 DTEND:20270110T030000Z
 SUMMARY:令和９年水俣市「二十歳の集い」の開催について
@@ -102,7 +72,7 @@ DESCRIPTION:令和8年4月2日から令和9年4月1日に二十歳を迎え
 END:VEVENT
 BEGIN:VEVENT
 UID:m-ae50113dd1@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:第1回 湯の児温泉スリッパ卓球大会
@@ -117,7 +87,7 @@ DESCRIPTION:スリッパをラケットに、3人1チームでラリーす
 END:VEVENT
 BEGIN:VEVENT
 UID:6696c6f342c1@minamata-support-portal
-DTSTAMP:20261127T040120Z
+DTSTAMP:20261129T025551Z
 DTSTART:20270116T010000Z
 DTEND:20270116T070000Z
 SUMMARY:第１回 湯の児温泉 スリッパ卓球大会 開催！

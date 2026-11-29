@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T12:47:44.996055+09:00",
+  "last_updated": "2026-11-29T11:55:18.165462+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
     {
@@ -362,6 +362,27 @@
       "source_name": "水俣市 新着情報",
       "published_date": "2026-11-19",
       "collected_at": "2026-11-26T13:02:01.225136+09:00",
+      "status": "active"
+    },
+    {
+      "id": "8eab22389f04",
+      "title": "水俣環境アカデミア「令和８年度第４回プログラミングワークショップ」の参加者を募集します！",
+      "audience_tags": [
+        "子育て・妊娠期",
+        "学生・若者"
+      ],
+      "topic_tags": [
+        "教育・生涯学習",
+        "イベント"
+      ],
+      "organization": "水俣環境アカデミア",
+      "summary": "水俣環境アカデミアが主催するプログラミングワークショップの参加者を募集しています。プログラミングに興味のある子どもや学生を対象とした学びの機会です。",
+      "target": "プログラミングに関心のある児童・生徒",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034955/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-11-19",
+      "collected_at": "2026-11-29T11:55:12.071709+09:00",
       "status": "active"
     },
     {

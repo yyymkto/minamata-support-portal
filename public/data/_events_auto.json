@@ -821,6 +821,27 @@
       "schema": 2,
       "event": null
     },
+    "https://www.city.minamata.lg.jp/kiji0034955/index.html": {
+      "is_event": true,
+      "checked_at": "2026-11-29T11:55:21.312400+09:00",
+      "schema": 2,
+      "event": {
+        "id": "8eab22389f04",
+        "title": "水俣環境アカデミア「令和８年度第４回プログラミングワークショップ」の参加者を募集します！",
+        "start_date": "2026-12-20",
+        "end_date": "2026-12-20",
+        "time_text": "午前の部：10:00〜11:30、午後の部：14:00〜15:00",
+        "venue": "水俣環境アカデミア",
+        "summary": "小中学生を対象としたプログラミング体験ワークショップ。水俣高校生が講師となり、SkyBerryJAMを使ってイルミネーションやロボットカー、ゲーム制作などを体験できる。",
+        "organizer": "水俣環境アカデミア",
+        "source_url": "https://www.city.minamata.lg.jp/kiji0034955/index.html",
+        "source_label": "水俣市",
+        "origin": "auto",
+        "registration": "required",
+        "registration_deadline": "2026-12-13",
+        "registration_note": "申込フォーム、または申込用紙をメール・FAXで提出。各回先着10名程度"
+      }
+    },
     "https://www.city.minamata.lg.jp/kiji0034963/index.html": {
       "is_event": true,
       "checked_at": "2026-11-24T14:48:54.650838+09:00",

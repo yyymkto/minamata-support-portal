@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:水俣環境アカデミア「令和８年度第４回プロ
+ グラミングワークショップ」の参加者を募集します！
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8eab22389f04@minamata-support-portal
+DTSTAMP:20261129T025551Z
+DTSTART:20261220T010000Z
+DTEND:20261220T020000Z
+SUMMARY:水俣環境アカデミア「令和８年度第４回プログラ
+ ミングワークショップ」の参加者を募集します！
+LOCATION:水俣環境アカデミア
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034955/index.html
+DESCRIPTION:小中学生を対象としたプログラミング体験ワー
+ クショップ。水俣高校生が講師となり、SkyBerryJAMを使っ
+ てイルミネーションやロボットカー、ゲーム制作など
+ を体験できる。\n時間：午前の部：10:00〜11:30、午後の
+ 部：14:00〜15:00\n要申込、12/13締切、申込フォーム、また
+ は申込用紙をメール・FAXで提出。各回先着10名程度\n主
+ 催：水俣環境アカデミア\n詳細：https://www.city.minamata.lg.j
+ p/kiji0034955/index.html\nみなまた くらしナビ（非公式）掲
+ 載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

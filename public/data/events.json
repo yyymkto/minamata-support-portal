@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T13:01:20.054257+09:00",
+  "last_updated": "2026-11-29T11:55:51.664279+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -88,160 +88,6 @@
         "all_day": true,
         "start": "2026-11-14",
         "end": "2026-11-15"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-11-26",
-      "registration_note": "電話または市教育課窓口にて申し込み",
-      "id": "8a1b578b7ee6",
-      "title": "みなまたヒューマンライツ・セミナー",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "time_text": "13:30〜14:30",
-      "venue": "市公民館２階第一研修室",
-      "summary": "人権指導員と一緒に「言葉と人権」をテーマに話し合う学習会です",
-      "organizer": null,
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=6&event=82b0f2c0d8",
-      "source_label": "広報みなまた11月号（PDF 6ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-28T13:30",
-        "end": "2026-11-28T14:30"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-11-26",
-      "registration_note": "電話にて申し込み",
-      "id": "31ae8b6d4e4f",
-      "title": "みなまた和紅茶ワークショップ（テイスティング）",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "time_text": "14:00〜15:00",
-      "venue": "もやい館",
-      "summary": "お気に入りのお茶を見つけるテイスティング。参加料500円。希望する開催日の2日前までに電話で申し込み",
-      "organizer": "もやい館",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=12&event=3fb0e61aa1",
-      "source_label": "広報みなまた11月号（PDF 12ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-28T14:00",
-        "end": "2026-11-28T15:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "9bcf8a5f65b1",
-      "title": "ヒカリトコカゲ「らぶりー（マタニティクラス）」",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "time_text": "10:00〜",
-      "venue": "M’sシティ5階",
-      "summary": null,
-      "organizer": "ヒカリトコカゲ",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=9&event=2a40903ac9",
-      "source_label": "広報みなまた11月号（PDF 9ページ）",
-      "origin": "koho",
-      "category": "kids",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-28T10:00",
-        "end": "2026-11-28T11:00"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-11-26",
-      "registration_note": "電話またはメールで申込",
-      "id": "365952c72564",
-      "title": "不登校・ひきこもり家族交流会",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "time_text": "10:00〜11:30",
-      "venue": "水俣市社会福祉協議会多目的ルーム",
-      "summary": "不登校・ひきこもりの悩みを抱える家族の交流会。助言者：原田直樹氏",
-      "organizer": "みなまた安心センター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=13&event=c36b4211ca",
-      "source_label": "広報みなまた11月号（PDF 13ページ）",
-      "origin": "koho",
-      "category": "other",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-28T10:00",
-        "end": "2026-11-28T11:30"
-      }
-    },
-    {
-      "registration": "partial",
-      "registration_deadline": null,
-      "registration_note": "ハイハイ・よちよちレースはWeb申請が必要。詳細は外部リンクを参照",
-      "id": "c8c5b9116ef1",
-      "title": "令和８年度水俣市健康まつりを開催します！！",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "time_text": "09:00〜12:00",
-      "venue": "水俣市総合もやい直しセンター もやい館",
-      "summary": "生活習慣病予防をテーマに、健康に関する展示、相談、体験コーナーを実施。健康づくり作品展示や表彰式、ハイハイ・よちよちレースも同時開催。",
-      "organizer": "水俣市",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0033860/index.html",
-      "source_label": "水俣市",
-      "origin": "auto",
-      "category": "festival",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-28T09:00",
-        "end": "2026-11-28T12:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "134a5de4b7da",
-      "title": "水俣環境アカデミア10周年記念式典",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "time_text": "9:30〜",
-      "venue": "水俣環境アカデミア",
-      "summary": null,
-      "organizer": null,
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=9&event=c4538ff76d",
-      "source_label": "広報みなまた11月号（PDF 9ページ）",
-      "origin": "koho",
-      "category": "other",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-28T09:30",
-        "end": "2026-11-28T10:30"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-11-26",
-      "registration_note": "専用フォーム、電話、メール、FAXで申込。先着100名程度",
-      "id": "081a9e5bd82c",
-      "title": "水俣環境アカデミア設立10周年記念特別市民公開講座「なぜ、私たちは潜るのか？～ダイバーが伝える、水俣の海の世界～」参加者募集",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "time_text": "14:00〜15:30",
-      "venue": "水俣環境アカデミア（水俣市南福寺6番1号 旧水俣高校跡）",
-      "summary": "水俣の海をテーマにした特別市民公開講座。地元ダイバーとNHKアナウンサーが、水俣の海の世界や取材の裏側について語ります。",
-      "organizer": "水俣市",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034882/index.html",
-      "source_label": "水俣市",
-      "origin": "auto",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-28T14:00",
-        "end": "2026-11-28T15:30"
       }
     },
     {
@@ -770,6 +616,28 @@
         "all_day": false,
         "start": "2026-12-19T16:00",
         "end": "2026-12-19T17:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2026-12-13",
+      "registration_note": "申込フォーム、または申込用紙をメール・FAXで提出。各回先着10名程度",
+      "id": "8eab22389f04",
+      "title": "水俣環境アカデミア「令和８年度第４回プログラミングワークショップ」の参加者を募集します！",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time_text": "午前の部：10:00〜11:30、午後の部：14:00〜15:00",
+      "venue": "水俣環境アカデミア",
+      "summary": "小中学生を対象としたプログラミング体験ワークショップ。水俣高校生が講師となり、SkyBerryJAMを使ってイルミネーションやロボットカー、ゲーム制作などを体験できる。",
+      "organizer": "水俣環境アカデミア",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034955/index.html",
+      "source_label": "水俣市",
+      "origin": "auto",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-20T10:00",
+        "end": "2026-12-20T11:00"
       }
     },
     {
