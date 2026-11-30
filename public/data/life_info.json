@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-11-29T11:55:18.165462+09:00",
+  "last_updated": "2026-11-30T12:14:15.772249+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "a089e1afcd51",
+      "title": "「第７次水俣市総合計画（素案）」に対する意見を募集します",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き",
+        "募集・相談"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市の今後のまちづくりの指針となる「第7次水俣市総合計画（素案）」について、市民からの意見を募集しています。市の将来に関わる重要な計画のため、ぜひ内容を確認し意見を提出してください。",
+      "target": "水俣市民、市内に通勤・通学している方、市内で事業を営んでいる方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034897/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-11-30",
+      "collected_at": "2026-11-30T12:14:09.094351+09:00",
+      "status": "active"
+    },
     {
       "id": "d94be78c0806",
       "title": "令和９年度公設学童クラブ利用児童の募集について",

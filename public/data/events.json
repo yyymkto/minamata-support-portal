@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:55:51.664279+09:00",
+  "last_updated": "2026-11-30T12:14:43.234938+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -50,28 +50,6 @@
       "registration": null,
       "registration_deadline": null,
       "registration_note": null,
-      "id": "e481f08b4d79",
-      "title": "男女共同参画に関する図書のミニ特設コーナー",
-      "start_date": "2026-11-13",
-      "end_date": "2026-11-29",
-      "time_text": null,
-      "venue": "図書館",
-      "summary": "男女共同参画に関する図書を集めたミニ特設コーナーを設置します",
-      "organizer": null,
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=7&event=8a0d30f385",
-      "source_label": "広報みなまた11月号（PDF 7ページ）",
-      "origin": "koho",
-      "category": "culture",
-      "calendar": {
-        "all_day": true,
-        "start": "2026-11-13",
-        "end": "2026-11-14"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
       "id": "a0602392470e",
       "title": "みなまた茶＆みなまた和紅茶フェア2026",
       "start_date": "2026-11-14",
@@ -88,138 +66,6 @@
         "all_day": true,
         "start": "2026-11-14",
         "end": "2026-11-15"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "m-6f7f33b73f",
-      "title": "還流「水俣と福島で」〜『みなまた食べる』出版記念イベント〜",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "time_text": "28日10:00〜17:30、29日10:00〜16:00",
-      "venue": "おれんじ館（水俣市月浦195-2）",
-      "summary": "水俣と福島で出会った人々の営み、食べもの、風景を通して「食べること」と地域の未来を考える2日間。写真展・映画上映・ワークショップ・座談会・出店販売。参加無料。",
-      "organizer": "水俣食べる通信",
-      "source_url": null,
-      "source_label": "詳細",
-      "origin": "manual",
-      "category": "culture",
-      "calendar": {
-        "all_day": true,
-        "start": "2026-11-28",
-        "end": "2026-11-30"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "59c179febc7a",
-      "title": "「第10回九州のお米食味コンクールin多良木」の開催のお知らせ",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time_text": null,
-      "venue": "多良木町多目的研修センター",
-      "summary": "九州産米のPRと地位向上を目的に、九州各地のお米を一堂に集めて食味を競うコンクール。",
-      "organizer": "多良木町役場",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034892/index.html",
-      "source_label": "水俣市",
-      "origin": "auto",
-      "category": "other",
-      "calendar": {
-        "all_day": true,
-        "start": "2026-11-29",
-        "end": "2026-11-30"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-11-26",
-      "registration_note": "申込フォームまたは電話にて申し込み",
-      "id": "28826f016709",
-      "title": "水俣市観光振興計画策定ワークショップ",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time_text": "13:30〜15:00",
-      "venue": "市役所１階多目的室",
-      "summary": "水俣の資源活用や訪問したくなるモノ・コトについて、アイデアを出し合うワークショップです",
-      "organizer": "経済観光戦略課",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=8&event=45c8aab2ef",
-      "source_label": "広報みなまた11月号（PDF 8ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-29T13:30",
-        "end": "2026-11-29T15:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "e76cc8ce4ae9",
-      "title": "第2回26区いきいき物産祭",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time_text": "11:00〜14:00",
-      "venue": "越小場公民館",
-      "summary": "地元野菜、お米、リサイクル品、手作りグッズの販売。昼食に豚汁の無料振る舞いあり",
-      "organizer": "26区自治会",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=13&event=3963cb01df",
-      "source_label": "広報みなまた11月号（PDF 13ページ）",
-      "origin": "koho",
-      "category": "market",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-29T11:00",
-        "end": "2026-11-29T14:00"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-11-26",
-      "registration_note": "QRコードの応募フォームまたは電話（0966-62-1629）にて申し込み",
-      "id": "f53df01494a4",
-      "title": "観光に関するワークショップ開催！",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time_text": "13:30〜15:00",
-      "venue": "市役所1階多目的室",
-      "summary": "水俣市観光振興計画の策定に向け、水俣の観光資源活用や魅力向上についてアイデアを出し合うワークショップ。",
-      "organizer": "水俣市経済観光戦略課",
-      "source_url": "https://www.go-minamata.jp/news-events/minamata_workshop_2026.html",
-      "source_label": "みなまた観光物産協会",
-      "origin": "auto",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-29T13:30",
-        "end": "2026-11-29T15:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "b4195fb86b6d",
-      "title": "野川白菜まつり",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "time_text": "09:00〜15:00",
-      "venue": "野川白菜畑横",
-      "summary": "例年大盛況の白菜販売イベント",
-      "organizer": "16区GGクラブ",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=13&event=8b7c76796e",
-      "source_label": "広報みなまた11月号（PDF 13ページ）",
-      "origin": "koho",
-      "category": "festival",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-29T09:00",
-        "end": "2026-11-29T15:00"
       }
     },
     {
