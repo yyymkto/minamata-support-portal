@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:クリスマス無料上映会
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:afd7012beeb1@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T010000Z
+DTEND:20261226T020000Z
+SUMMARY:クリスマス無料上映会
+LOCATION:もやい館 3 階もやいホール
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=2fdfd278fb
+DESCRIPTION:映画「免許返納」の上映会。飲食物の持ち込み
+ 可能です。定員100人\n時間：10:00〜\n主催：もやい館\n詳
+ 細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#p
+ age=10&event=2fdfd278fb\nみなまた くらしナビ（非公式）掲載
+ 。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

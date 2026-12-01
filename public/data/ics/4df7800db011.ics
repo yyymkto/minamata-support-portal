@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ヒカリトコカゲ「らぶりー（マタニティクラ
+ ス）」
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4df7800db011@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T010000Z
+DTEND:20261226T020000Z
+SUMMARY:ヒカリトコカゲ「らぶりー（マタニティクラス）
+ 」
+LOCATION:M’ｓシティ5階
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=1359c79161
+DESCRIPTION:時間：10:00〜\n主催：ヒカリトコカゲ\n詳細：htt
+ ps://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&eve
+ nt=1359c79161\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

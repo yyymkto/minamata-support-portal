@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:手工芸 de 脳トレ教室
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:466bda8ef125@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261214T043000Z
+DTEND:20261214T053000Z
+SUMMARY:手工芸 de 脳トレ教室
+LOCATION:市ふれあいセンター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=78242e92a3
+DESCRIPTION:まん丸ペン立てを作る手工芸教室。参加無料\n
+ 時間：13:30〜\n主催：市ふれあいセンター\n詳細：https://
+ www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=7
+ 8242e92a3\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

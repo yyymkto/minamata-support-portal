@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:年末特別警戒
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6070fa1f4236@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+SUMMARY:年末特別警戒
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =5&event=d1c6dd7875
+DESCRIPTION:水俣市消防団が地域を巡回し、火災予防を呼び
+ かけます\n主催：水俣市消防団\n詳細：https://www.city.minam
+ ata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&event=d1c6dd7875\nみ
+ なまた くらしナビ（非公式）掲載。日時・内容は変わ
+ ることがあります。
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:東混ゾリステン公演
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:270ab8a0d53d@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261213T050000Z
+DTEND:20261213T060000Z
+SUMMARY:東混ゾリステン公演
+LOCATION:市文化会館
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=ec1bf71811
+DESCRIPTION:時間：14:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=ec1bf71811\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+END:VCALENDAR

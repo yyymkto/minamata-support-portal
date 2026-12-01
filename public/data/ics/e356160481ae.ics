@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:囲碁＆将棋大会
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e356160481ae@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T010000Z
+DTEND:20261219T020000Z
+SUMMARY:囲碁＆将棋大会
+LOCATION:おれんじ館
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=7b055aaf52
+DESCRIPTION:小学生以上対象の囲碁・将棋大会。参加料は一
+ 般200円、高校生以下無料。先着36人\n時間：10:00〜\n要申
+ 込、12/14締切、おれんじ館へ電話で申し込み\n主催：お
+ れんじ館\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_
+ up_r8kcq17h.pdf#page=10&event=7b055aaf52\nみなまた くらしナビ（
+ 非公式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

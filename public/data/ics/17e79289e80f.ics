@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:県環境センター来館100万人記念事業 講演会＆
+ サイエンスショー
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:17e79289e80f@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:県環境センター来館100万人記念事業 講演会＆サイ
+ エンスショー
+LOCATION:国立水俣病情報センター、県環境センター
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a76949fe4f
+DESCRIPTION:柳田理科雄氏による講演会とサイエンスショー
+ 。定員約200人\n時間：10:00〜12:00\n要申込、12/27締切、申
+ 込フォームから申し込み\n主催：県環境センター\n詳細
+ ：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a76949fe4f\nみなまた くらしナビ（非公式）掲載。
+ 日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

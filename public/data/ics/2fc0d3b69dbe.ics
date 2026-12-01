@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:水俣市シニアクラブ連合会バザー
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2fc0d3b69dbe@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:水俣市シニアクラブ連合会バザー
+LOCATION:市高齢者福祉センター
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =11&event=21b70b8f88
+DESCRIPTION:米、新鮮野菜、畳のヘリで作ったペンケースな
+ どの手作り手芸品などを販売します。駐車場が狭いた
+ め、なるべく車を乗り合わせて来場してください\n時間
+ ：10:00〜12:00\n主催：水俣市シニアクラブ連合会\n詳細：
+ https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=11
+ &event=21b70b8f88\nみなまた くらしナビ（非公式）掲載。日
+ 時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

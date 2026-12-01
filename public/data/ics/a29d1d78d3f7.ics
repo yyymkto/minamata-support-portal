@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:追加健診
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a29d1d78d3f7@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:追加健診
+LOCATION:市保健センター（もやい館１階）
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =7&event=b1254846b5
+DESCRIPTION:今年度まだ健診を受けていない人や都合で受け
+ られなかった人を対象とした追加健診。がん検診はバ
+ スでの実施となります\n時間：午前中\n要申込、12/25締
+ 切、窓口または電話にて申し込み\n主催：市保健センタ
+ ー\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq1
+ 7h.pdf#page=7&event=b1254846b5\nみなまた くらしナビ（非公式
+ ）掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

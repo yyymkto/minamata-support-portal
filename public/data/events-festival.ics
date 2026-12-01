@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:d95ed87ae6ce@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261205T010000Z
 DTEND:20261205T050000Z
 SUMMARY:第９回 ISUIフェスティバル2026　開催します！
@@ -26,36 +26,33 @@ DESCRIPTION:福祉施設や地域グループによる出店、飲食ブー
  容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:3a81f2a48ffd@minamata-support-portal
-DTSTAMP:20261130T031443Z
+UID:b2dbd4a2efd1@minamata-support-portal
+DTSTAMP:20261201T103518Z
 DTSTART:20261206T000000Z
-DTEND:20261206T040000Z
-SUMMARY:第33回24区ふるさと文化祭
+DTEND:20261206T010000Z
+SUMMARY:第33回 24区ふるさと文化祭
 LOCATION:有木田頭集落センター
 CATEGORIES:お祭り・催し
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =13&event=05b2f66704
-DESCRIPTION:農産品・加工品の販売、伝統芸能の披露。11時3
- 0分から豚汁付き昼食を販売\n時間：09:00〜13:00\n主催：
- 実行委員会\n詳細：https://www.city.minamata.lg.jp/kiji0034938/3_49
- 38_up_vvmv7eo1.pdf#page=13&event=05b2f66704\nみなまた くらしナビ
- （非公式）掲載。日時・内容は変わることがあります
- 。
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=921dcdf2b6
+DESCRIPTION:時間：9:00〜\n詳細：https://www.city.minamata.lg.jp/kiji
+ 0034974/3_4974_up_r8kcq17h.pdf#page=8&event=921dcdf2b6\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
 END:VEVENT
 BEGIN:VEVENT
-UID:b05e80430cb7@minamata-support-portal
-DTSTAMP:20261130T031443Z
+UID:8c3ee552d6a0@minamata-support-portal
+DTSTAMP:20261201T103518Z
 DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
+DTEND:20261206T010000Z
 SUMMARY:第39回石坂川ふるさと祭り
 LOCATION:石坂川集会所および駐車場
 CATEGORIES:お祭り・催し
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =13&event=700001efc9
-DESCRIPTION:農産物の展示、品評会、卸売りのほか、出品物
- の競売による即売会\n時間：09:00〜12:00\n主催：12区自治
- 会\n詳細：https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7e
- o1.pdf#page=13&event=700001efc9\nみなまた くらしナビ（非公式
- ）掲載。日時・内容は変わることがあります。
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=700001efc9
+DESCRIPTION:時間：9:00〜\n詳細：https://www.city.minamata.lg.jp/kiji
+ 0034974/3_4974_up_r8kcq17h.pdf#page=8&event=700001efc9\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
 END:VEVENT
 END:VCALENDAR

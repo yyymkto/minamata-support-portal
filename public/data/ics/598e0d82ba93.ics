@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:地域・子ども食堂「水俣すまいる食堂」
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:598e0d82ba93@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T020000Z
+DTEND:20261226T040000Z
+SUMMARY:地域・子ども食堂「水俣すまいる食堂」
+LOCATION:市ふれあいセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=5f08d0c158
+DESCRIPTION:1日遅れのクリスマスランチ会食。参加無料\n時
+ 間：11:00〜13:00\n主催：市ふれあいセンター\n詳細：https:
+ //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event
+ =5f08d0c158\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

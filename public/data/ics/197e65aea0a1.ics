@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:英語会話テーブル
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:197e65aea0a1@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261216T033000Z
+DTEND:20261216T043000Z
+SUMMARY:英語会話テーブル
+LOCATION:市役所3階会議室C
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=6e03d234a5
+DESCRIPTION:時間：12:30〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=6e03d234a5\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+END:VCALENDAR

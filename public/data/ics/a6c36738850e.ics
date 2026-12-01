@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:子ども地域食堂ポパイ
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a6c36738850e@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T023000Z
+DTEND:20261219T033000Z
+SUMMARY:子ども地域食堂ポパイ
+LOCATION:オリーブの木
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=4891007eb3
+DESCRIPTION:時間：11:30〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=4891007eb3\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+END:VCALENDAR

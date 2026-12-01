@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ぴよぴよの日「クリスマス会」
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:f87cbc1a6fae@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261218T013000Z
+DTEND:20261218T030000Z
+SUMMARY:ぴよぴよの日「クリスマス会」
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=dece4b189b
+DESCRIPTION:未就学児の親子を対象としたクリスマス会です
+ \n時間：10:30〜12:00\n要申込、市こどもセンターへ電話で
+ 申し込み\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=dece4b189
+ b\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+END:VCALENDAR

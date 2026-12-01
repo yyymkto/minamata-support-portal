@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:昭和100年記念事業企画展～昭和・水俣行事写
+ 真録～
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:fd43b4ef43a4@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:昭和100年記念事業企画展～昭和・水俣行事写真録
+ ～（〜1/15）
+LOCATION:市役所1階市民交流フロア
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =6&event=a544d7a1af
+DESCRIPTION:寄贈された写真やフィルムなどの画像を通じ、
+ 昭和期の水俣の記憶を振り返る展示\n期間：12/23〜1/15（
+ 開催日は元のページでご確認ください）\n主催：教育課
+ \n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.
+ pdf#page=6&event=a544d7a1af\nみなまた くらしナビ（非公式）
+ 掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

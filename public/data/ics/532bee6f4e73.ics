@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:あの頃のフォーク＆ポップスコンサート2026
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:532bee6f4e73@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270124T050000Z
+DTEND:20270124T060000Z
+SUMMARY:あの頃のフォーク＆ポップスコンサート2026
+LOCATION:もやい館 3 階もやいホール
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a2afda9a2b
+DESCRIPTION:1970年代からの流行曲コンサート。前売2千円、
+ 当日2500円、高校生以下無料。未就学児不可\n時間：14:00
+ 〜\n要申込、チケット販売店で購入\n主催：もやい館\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pd
+ f#page=10&event=a2afda9a2b\nみなまた くらしナビ（非公式）掲
+ 載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

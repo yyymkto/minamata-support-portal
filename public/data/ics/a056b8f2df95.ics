@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中央商店街餅つき体験会
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:a056b8f2df95@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261206T010000Z
+DTEND:20261206T020000Z
+SUMMARY:中央商店街餅つき体験会
+LOCATION:中央商店街駐車場
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=94f653d61e
+DESCRIPTION:時間：10:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=94f653d61e\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+END:VCALENDAR

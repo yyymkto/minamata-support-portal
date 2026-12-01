@@ -8,4 +8,118 @@ X-WR-CALNAME:みなまた くらしナビ イベント：子育て・こど
 X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9da4a566a1d9@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261208T013000Z
+DTEND:20261208T023000Z
+SUMMARY:育児講座「リトミック」
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=f26a4aa7de
+DESCRIPTION:未就学児の親子を対象としたリトミック講座で
+ す\n時間：10:30〜11:30\n要申込、市こどもセンターへ電話
+ で申し込み\n主催：市こどもセンター\n詳細：https://www.c
+ ity.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=f26a4a
+ a7de\nみなまた くらしナビ（非公式）掲載。日時・内容
+ は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:cd73875ffcaf@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261212T023000Z
+DTEND:20261212T030000Z
+SUMMARY:図書館からのおはなし会
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=b0de94d918
+DESCRIPTION:どなたでも参加できるおはなし会です\n時間：1
+ 1:30〜12:00\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=b0de94d91
+ 8\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:f87cbc1a6fae@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261218T013000Z
+DTEND:20261218T030000Z
+SUMMARY:ぴよぴよの日「クリスマス会」
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=dece4b189b
+DESCRIPTION:未就学児の親子を対象としたクリスマス会です
+ \n時間：10:30〜12:00\n要申込、市こどもセンターへ電話で
+ 申し込み\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=dece4b189
+ b\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:a6c36738850e@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T023000Z
+DTEND:20261219T033000Z
+SUMMARY:子ども地域食堂ポパイ
+LOCATION:オリーブの木
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=4891007eb3
+DESCRIPTION:時間：11:30〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=4891007eb3\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
+UID:235538ceedef@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261224T050000Z
+DTEND:20261224T060000Z
+SUMMARY:たまひよ
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=19abb523c4
+DESCRIPTION:妊婦さんや1歳前後の親子を対象とした交流会
+ です\n時間：14:00〜15:00\n要申込、市こどもセンターへ電
+ 話で申し込み\n主催：市こどもセンター\n詳細：https://ww
+ w.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=19a
+ bb523c4\nみなまた くらしナビ（非公式）掲載。日時・内
+ 容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:4df7800db011@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T010000Z
+DTEND:20261226T020000Z
+SUMMARY:ヒカリトコカゲ「らぶりー（マタニティクラス）
+ 」
+LOCATION:M’ｓシティ5階
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=1359c79161
+DESCRIPTION:時間：10:00〜\n主催：ヒカリトコカゲ\n詳細：htt
+ ps://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&eve
+ nt=1359c79161\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:598e0d82ba93@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T020000Z
+DTEND:20261226T040000Z
+SUMMARY:地域・子ども食堂「水俣すまいる食堂」
+LOCATION:市ふれあいセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=5f08d0c158
+DESCRIPTION:1日遅れのクリスマスランチ会食。参加無料\n時
+ 間：11:00〜13:00\n主催：市ふれあいセンター\n詳細：https:
+ //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event
+ =5f08d0c158\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
 END:VCALENDAR

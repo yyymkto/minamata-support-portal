@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:第45回地区対抗ラージボール卓球大会
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:456761a18f29@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261213T000000Z
+DTEND:20261213T010000Z
+SUMMARY:第45回地区対抗ラージボール卓球大会
+LOCATION:市総合体育館南部館
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =11&event=296e17c930
+DESCRIPTION:団体戦（混合ダブルス、フリーダブルス）を行
+ います。チームは原則、同区や同地域で編成してくだ
+ さい。参加料は1チーム3千円です\n時間：9:00〜\n要申込
+ 、12/10締切、電話で申し込み\n主催：水俣市卓球協会\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pd
+ f#page=11&event=296e17c930\nみなまた くらしナビ（非公式）掲
+ 載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

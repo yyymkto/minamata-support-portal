@@ -932,6 +932,12 @@
         "registration_note": "予約不要。無料シャトルバスを運行"
       }
     },
+    "https://www.city.minamata.lg.jp/kiji0034974/index.html": {
+      "is_event": false,
+      "checked_at": "2026-12-01T19:32:06.565563+09:00",
+      "schema": 2,
+      "event": null
+    },
     "https://www.go-minamata.jp/news-events/8th_wakocha_summit_minamata.html": {
       "is_event": true,
       "checked_at": "2026-11-04T11:02:28.448000+09:00",

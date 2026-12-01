@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:クリスマスパーティー
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b0467d3f55eb@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:クリスマスパーティー
+LOCATION:もやい館 3 階もやいホール
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=098bda2ef1
+DESCRIPTION:外国人住民や地域住民との交流会。先着80人。5
+ 00円程度のプレゼントまたはお菓子を持参\n時間：10:30
+ 〜12:30\n要申込、12/10締切、申込フォーム、メール、電
+ 話で申し込み\n主催：水俣国際交流協会\n詳細：https://ww
+ w.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=098
+ bda2ef1\nみなまた くらしナビ（非公式）掲載。日時・内
+ 容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6590c806be25@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:『FLYING DISC CLUB－2nd season－』水俣でディスクプレ
@@ -30,7 +30,7 @@ DESCRIPTION:アルティメット日本代表の丹波大士さんを講師
 END:VEVENT
 BEGIN:VEVENT
 UID:eeafc05084cd@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:深堀ビートルズ講座（〜12/17）
@@ -48,7 +48,7 @@ DESCRIPTION:ビートルズの映像と音源を楽しみながら語り合
 END:VEVENT
 BEGIN:VEVENT
 UID:a0602392470e@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:みなまた茶＆みなまた和紅茶フェア2026（〜12/28）
@@ -63,23 +63,8 @@ DESCRIPTION:水俣市内の対象12店舗にて、みなまた茶やみな
  日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:c9276c5dca9c@minamata-support-portal
-DTSTAMP:20261130T031443Z
-DTSTART:20261130T080000Z
-DTEND:20261130T090000Z
-SUMMARY:英語会話テーブル
-LOCATION:市役所1階多目的室
-CATEGORIES:講座・体験
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =9&event=76cba7d5e7
-DESCRIPTION:時間：17:00〜\n詳細：https://www.city.minamata.lg.jp/kij
- i0034938/3_4938_up_vvmv7eo1.pdf#page=9&event=76cba7d5e7\nみなまた く
- らしナビ（非公式）掲載。日時・内容は変わることが
- あります。
-END:VEVENT
-BEGIN:VEVENT
 UID:eee827a2e0c5@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261201T093000Z
 DTEND:20261201T103000Z
 SUMMARY:都市計画区域マスタープラン素案住民説明会
@@ -95,7 +80,7 @@ DESCRIPTION:水俣都市計画区域マスタープランおよび芦北都
 END:VEVENT
 BEGIN:VEVENT
 UID:f80512ff463b@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261205T010000Z
 DTEND:20261205T020000Z
 SUMMARY:みなまた和紅茶ワークショップ（茶席）
@@ -113,7 +98,7 @@ DESCRIPTION:お茶を飲みながら作り手のこだわりを聞く茶席
 END:VEVENT
 BEGIN:VEVENT
 UID:28e3c5968160@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261205T050000Z
 DTEND:20261205T070000Z
 SUMMARY:りんご教室セミナーｉｎ水俣
@@ -130,7 +115,7 @@ DESCRIPTION:在宅医療や在宅介護、地域で支える人たちを対
 END:VEVENT
 BEGIN:VEVENT
 UID:d95ed87ae6ce@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261205T010000Z
 DTEND:20261205T050000Z
 SUMMARY:第９回 ISUIフェスティバル2026　開催します！
@@ -146,8 +131,23 @@ DESCRIPTION:福祉施設や地域グループによる出店、飲食ブー
  容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:222598d2186c@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261205T050000Z
+DTEND:20261205T060000Z
+SUMMARY:英語会話テーブル
+LOCATION:市ふれあいセンター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=0824fd5a7a
+DESCRIPTION:時間：14:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=0824fd5a7a\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
 UID:8676e3bdbfc3@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261206T023000Z
 DTEND:20261206T033000Z
 SUMMARY:エコパーク水俣で「鉄棒教室」が開催されます！
@@ -164,7 +164,7 @@ DESCRIPTION:ミズノ監修の鉄棒教室。年中から小学生を対象
 END:VEVENT
 BEGIN:VEVENT
 UID:m-ff11d0c90f@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261206T040000Z
 DTEND:20261206T090000Z
 SUMMARY:ギブミーベジタブル×不知火テーブル
@@ -179,41 +179,53 @@ DESCRIPTION:お金の代わりに食材を持ち寄り、料理人が即興
  式）掲載。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:3a81f2a48ffd@minamata-support-portal
-DTSTAMP:20261130T031443Z
-DTSTART:20261206T000000Z
-DTEND:20261206T040000Z
-SUMMARY:第33回24区ふるさと文化祭
-LOCATION:有木田頭集落センター
-CATEGORIES:お祭り・催し
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =13&event=05b2f66704
-DESCRIPTION:農産品・加工品の販売、伝統芸能の披露。11時3
- 0分から豚汁付き昼食を販売\n時間：09:00〜13:00\n主催：
- 実行委員会\n詳細：https://www.city.minamata.lg.jp/kiji0034938/3_49
- 38_up_vvmv7eo1.pdf#page=13&event=05b2f66704\nみなまた くらしナビ
- （非公式）掲載。日時・内容は変わることがあります
- 。
+UID:a056b8f2df95@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261206T010000Z
+DTEND:20261206T020000Z
+SUMMARY:中央商店街餅つき体験会
+LOCATION:中央商店街駐車場
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=94f653d61e
+DESCRIPTION:時間：10:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=94f653d61e\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
 END:VEVENT
 BEGIN:VEVENT
-UID:b05e80430cb7@minamata-support-portal
-DTSTAMP:20261130T031443Z
+UID:b2dbd4a2efd1@minamata-support-portal
+DTSTAMP:20261201T103518Z
 DTSTART:20261206T000000Z
-DTEND:20261206T030000Z
+DTEND:20261206T010000Z
+SUMMARY:第33回 24区ふるさと文化祭
+LOCATION:有木田頭集落センター
+CATEGORIES:お祭り・催し
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=921dcdf2b6
+DESCRIPTION:時間：9:00〜\n詳細：https://www.city.minamata.lg.jp/kiji
+ 0034974/3_4974_up_r8kcq17h.pdf#page=8&event=921dcdf2b6\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
+UID:8c3ee552d6a0@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261206T000000Z
+DTEND:20261206T010000Z
 SUMMARY:第39回石坂川ふるさと祭り
 LOCATION:石坂川集会所および駐車場
 CATEGORIES:お祭り・催し
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =13&event=700001efc9
-DESCRIPTION:農産物の展示、品評会、卸売りのほか、出品物
- の競売による即売会\n時間：09:00〜12:00\n主催：12区自治
- 会\n詳細：https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7e
- o1.pdf#page=13&event=700001efc9\nみなまた くらしナビ（非公式
- ）掲載。日時・内容は変わることがあります。
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=700001efc9
+DESCRIPTION:時間：9:00〜\n詳細：https://www.city.minamata.lg.jp/kiji
+ 0034974/3_4974_up_r8kcq17h.pdf#page=8&event=700001efc9\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff403463466@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261206T010000Z
 DTEND:20261206T020000Z
 SUMMARY:苦手克服塾「なわとび教室」が開催されます！
@@ -231,7 +243,7 @@ DESCRIPTION:年中から小学生を対象としたなわとび教室。基
 END:VEVENT
 BEGIN:VEVENT
 UID:a6dcd2194d34@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261208T010000Z
 DTEND:20261208T030000Z
 SUMMARY:65歳以上対象『歩き方教室』開催！
@@ -248,8 +260,55 @@ DESCRIPTION:体に負担の少ない歩き方やストレッチ、筋トレ
  内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:60e8b50a2d76@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+SUMMARY:水俣市議会12月定例会（一般質問）
+LOCATION:市役所4階議場
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =5&event=9e1d3f01be
+DESCRIPTION:水俣市議会12月定例会の一般質問が行われます
+ 。傍聴は誰でも可能です\n時間：09:30〜\n主催：水俣市
+ 議会\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8k
+ cq17h.pdf#page=5&event=9e1d3f01be\nみなまた くらしナビ（非公
+ 式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:9da4a566a1d9@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261208T013000Z
+DTEND:20261208T023000Z
+SUMMARY:育児講座「リトミック」
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=f26a4aa7de
+DESCRIPTION:未就学児の親子を対象としたリトミック講座で
+ す\n時間：10:30〜11:30\n要申込、市こどもセンターへ電話
+ で申し込み\n主催：市こどもセンター\n詳細：https://www.c
+ ity.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=f26a4a
+ a7de\nみなまた くらしナビ（非公式）掲載。日時・内容
+ は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:8eed97f9e4b5@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261215
+SUMMARY:水俣市議会12月定例会（委員会）
+LOCATION:市役所4階委員会室
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =5&event=eb4f560ee4
+DESCRIPTION:水俣市議会12月定例会の委員会が開催されます
+ 。傍聴は誰でも可能です\n主催：水俣市議会\n詳細：http
+ s://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&even
+ t=eb4f560ee4\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:1df9f10fa30f@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:おれんじ講座「和紅茶教室」（〜3/13）
@@ -268,8 +327,56 @@ DESCRIPTION:和紅茶の淹れ方と茶葉の違いを学ぶ全4回の講
  ことがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:cd73875ffcaf@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261212T023000Z
+DTEND:20261212T030000Z
+SUMMARY:図書館からのおはなし会
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=b0de94d918
+DESCRIPTION:どなたでも参加できるおはなし会です\n時間：1
+ 1:30〜12:00\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=b0de94d91
+ 8\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc0d3b69dbe@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:水俣市シニアクラブ連合会バザー
+LOCATION:市高齢者福祉センター
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =11&event=21b70b8f88
+DESCRIPTION:米、新鮮野菜、畳のヘリで作ったペンケースな
+ どの手作り手芸品などを販売します。駐車場が狭いた
+ め、なるべく車を乗り合わせて来場してください\n時間
+ ：10:00〜12:00\n主催：水俣市シニアクラブ連合会\n詳細：
+ https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=11
+ &event=21b70b8f88\nみなまた くらしナビ（非公式）掲載。日
+ 時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:d60c5259290f@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261211T235000Z
+DTEND:20261212T005000Z
+SUMMARY:水俣漁師市
+LOCATION:丸島漁港
+CATEGORIES:マルシェ・物産
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=67c446a2d6
+DESCRIPTION:時間：8:50〜\n詳細：https://www.city.minamata.lg.jp/kiji
+ 0034974/3_4974_up_r8kcq17h.pdf#page=8&event=67c446a2d6\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
 UID:b6f144d4997c@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261212T070000Z
 DTEND:20261212T110000Z
 SUMMARY:県南地域の「おいしい」が集まるクリスマスマル
@@ -288,7 +395,7 @@ DESCRIPTION:県南地域のグルメや特産品、クリスマス限定メ
 END:VEVENT
 BEGIN:VEVENT
 UID:a70507846d0e@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261212T070000Z
 DTEND:20261212T110000Z
 SUMMARY:～県南地域の「おいしい」が集まる～ クリスマス
@@ -306,26 +413,104 @@ DESCRIPTION:県南地域の食材を使ったグルメや特産品、クリ
  載。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:1fd8eeb5576b@minamata-support-portal
-DTSTAMP:20261130T031443Z
+UID:270ab8a0d53d@minamata-support-portal
+DTSTAMP:20261201T103518Z
 DTSTART:20261213T050000Z
 DTEND:20261213T060000Z
-SUMMARY:「東混ゾリステン」公演
+SUMMARY:東混ゾリステン公演
 LOCATION:市文化会館
 CATEGORIES:文化・芸術
-URL:https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page
- =13&event=df97a798e4
-DESCRIPTION:プロの声楽家と地元学生によるコンサート。入
- 場料：一般3\,000円、高校生以下無料。未就学児入場不
- 可\n時間：14:00〜\n要申込、チケットを各発売所で購入\n
- 主催：もやい館\n詳細：https://www.city.minamata.lg.jp/kiji003493
- 8/3_4938_up_vvmv7eo1.pdf#page=13&event=df97a798e4\nみなまた くらし
- ナビ（非公式）掲載。日時・内容は変わることがあり
- ます。
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=ec1bf71811
+DESCRIPTION:時間：14:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=ec1bf71811\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
+UID:456761a18f29@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261213T000000Z
+DTEND:20261213T010000Z
+SUMMARY:第45回地区対抗ラージボール卓球大会
+LOCATION:市総合体育館南部館
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =11&event=296e17c930
+DESCRIPTION:団体戦（混合ダブルス、フリーダブルス）を行
+ います。チームは原則、同区や同地域で編成してくだ
+ さい。参加料は1チーム3千円です\n時間：9:00〜\n要申込
+ 、12/10締切、電話で申し込み\n主催：水俣市卓球協会\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pd
+ f#page=11&event=296e17c930\nみなまた くらしナビ（非公式）掲
+ 載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:466bda8ef125@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261214T043000Z
+DTEND:20261214T053000Z
+SUMMARY:手工芸 de 脳トレ教室
+LOCATION:市ふれあいセンター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=78242e92a3
+DESCRIPTION:まん丸ペン立てを作る手工芸教室。参加無料\n
+ 時間：13:30〜\n主催：市ふれあいセンター\n詳細：https://
+ www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=7
+ 8242e92a3\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:197e65aea0a1@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261216T033000Z
+DTEND:20261216T043000Z
+SUMMARY:英語会話テーブル
+LOCATION:市役所3階会議室C
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=6e03d234a5
+DESCRIPTION:時間：12:30〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=6e03d234a5\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
+UID:f87cbc1a6fae@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261218T013000Z
+DTEND:20261218T030000Z
+SUMMARY:ぴよぴよの日「クリスマス会」
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=dece4b189b
+DESCRIPTION:未就学児の親子を対象としたクリスマス会です
+ \n時間：10:30〜12:00\n要申込、市こどもセンターへ電話で
+ 申し込み\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=dece4b189
+ b\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:b8d41bb485d6@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261218T043000Z
+DTEND:20261218T053000Z
+SUMMARY:クノンボール貯筋運動＆クノンヨーガ教室
+LOCATION:市ふれあいセンター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a6a246f313
+DESCRIPTION:参加料300円。水分補給用の飲み物とタオルを持
+ 参してください\n時間：13:30〜\n主催：市ふれあいセン
+ ター\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8k
+ cq17h.pdf#page=10&event=a6a246f313\nみなまた くらしナビ（非公
+ 式）掲載。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
 UID:8c8ea900ca00@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261219T010000Z
 DTEND:20261219T020000Z
 SUMMARY:オリジナルしめ縄飾りワークショップ
@@ -342,8 +527,42 @@ DESCRIPTION:新年を迎える準備として、お花や飾りを組み合
  ）掲載。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:3067d9ad0cf0@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T013000Z
+DTEND:20261219T023000Z
+SUMMARY:オリジナルキャンドルをつくろう
+LOCATION:市こどもセンター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=697e868ac4
+DESCRIPTION:どなたでも参加できるキャンドル作り体験です
+ \n時間：10:30〜11:30\n要申込、市こどもセンターへ電話で
+ 申し込み\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=697e868ac
+ 4\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:b0467d3f55eb@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:クリスマスパーティー
+LOCATION:もやい館 3 階もやいホール
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=098bda2ef1
+DESCRIPTION:外国人住民や地域住民との交流会。先着80人。5
+ 00円程度のプレゼントまたはお菓子を持参\n時間：10:30
+ 〜12:30\n要申込、12/10締切、申込フォーム、メール、電
+ 話で申し込み\n主催：水俣国際交流協会\n詳細：https://ww
+ w.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=098
+ bda2ef1\nみなまた くらしナビ（非公式）掲載。日時・内
+ 容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:7ebc32104cd6@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:ミズノビクトリークリニックin水俣
@@ -358,8 +577,55 @@ DESCRIPTION:水俣市軟式野球連盟が選抜する中学生を対象と
  。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:ccdf5ed48dad@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:ミニ門松作り
+LOCATION:県環境センター
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=720f4edcf0
+DESCRIPTION:地域の放置竹林の竹を活用したミニ門松作り。
+ 定員約40人\n時間：10:00〜12:00\n要申込、12/7締切、申込フ
+ ォームから申し込み\n主催：県環境センター\n詳細：http
+ s://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&eve
+ nt=720f4edcf0\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:e356160481ae@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T010000Z
+DTEND:20261219T020000Z
+SUMMARY:囲碁＆将棋大会
+LOCATION:おれんじ館
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=7b055aaf52
+DESCRIPTION:小学生以上対象の囲碁・将棋大会。参加料は一
+ 般200円、高校生以下無料。先着36人\n時間：10:00〜\n要申
+ 込、12/14締切、おれんじ館へ電話で申し込み\n主催：お
+ れんじ館\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_
+ up_r8kcq17h.pdf#page=10&event=7b055aaf52\nみなまた くらしナビ（
+ 非公式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:a6c36738850e@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T023000Z
+DTEND:20261219T033000Z
+SUMMARY:子ども地域食堂ポパイ
+LOCATION:オリーブの木
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=4891007eb3
+DESCRIPTION:時間：11:30〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=4891007eb3\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
 UID:d96de7b98a91@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261219T070000Z
 DTEND:20261219T080000Z
 SUMMARY:自主文化事業　岸谷香「KAORI PARADISE 2026 -10回目の
@@ -378,8 +644,25 @@ DESCRIPTION:歌手・岸谷香によるライブ公演。プリンセス
  。
 END:VEVENT
 BEGIN:VEVENT
+UID:1aa0e8237d2d@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261220T043000Z
+DTEND:20261220T053000Z
+SUMMARY:水俣市民吹奏楽団創立30周年記念クリスマスコン
+ サート
+LOCATION:もやい館 3 階もやいホール
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=5e5eab2728
+DESCRIPTION:感謝の気持ちを込めた記念コンサート。入場無
+ 料\n時間：13:30〜\n主催：水俣市民吹奏楽団\n詳細：https:
+ //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event
+ =5e5eab2728\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:8eab22389f04@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261220T010000Z
 DTEND:20261220T020000Z
 SUMMARY:水俣環境アカデミア「令和８年度第４回プログラ
@@ -398,8 +681,181 @@ DESCRIPTION:小中学生を対象としたプログラミング体験ワー
  載。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:2cc3c687653c@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261221T080000Z
+DTEND:20261221T090000Z
+SUMMARY:英語会話テーブル
+LOCATION:市役所1階多目的室
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=55aa9281a7
+DESCRIPTION:時間：17:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=55aa9281a7\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
+UID:f16d90c0ddbb@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261222T010000Z
+DTEND:20261222T020000Z
+SUMMARY:市役所マルシェ
+LOCATION:市役所1階市民交流フロア
+CATEGORIES:マルシェ・物産
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=26477abe0f
+DESCRIPTION:時間：10:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=26477abe0f\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
+UID:fd43b4ef43a4@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:昭和100年記念事業企画展～昭和・水俣行事写真録
+ ～（〜1/15）
+LOCATION:市役所1階市民交流フロア
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =6&event=a544d7a1af
+DESCRIPTION:寄贈された写真やフィルムなどの画像を通じ、
+ 昭和期の水俣の記憶を振り返る展示\n期間：12/23〜1/15（
+ 開催日は元のページでご確認ください）\n主催：教育課
+ \n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.
+ pdf#page=6&event=a544d7a1af\nみなまた くらしナビ（非公式）
+ 掲載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:235538ceedef@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261224T050000Z
+DTEND:20261224T060000Z
+SUMMARY:たまひよ
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=19abb523c4
+DESCRIPTION:妊婦さんや1歳前後の親子を対象とした交流会
+ です\n時間：14:00〜15:00\n要申込、市こどもセンターへ電
+ 話で申し込み\n主催：市こどもセンター\n詳細：https://ww
+ w.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=19a
+ bb523c4\nみなまた くらしナビ（非公式）掲載。日時・内
+ 容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:08941a04b851@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261225T013000Z
+DTEND:20261225T030000Z
+SUMMARY:お正月かざりをつくろう
+LOCATION:市こどもセンター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=51261d72f9
+DESCRIPTION:小学生を対象としたお正月飾り作り体験です\n
+ 時間：10:30〜12:00\n要申込、市こどもセンターへ電話で
+ 申し込み\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=51261d72f
+ 9\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:afd7012beeb1@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T010000Z
+DTEND:20261226T020000Z
+SUMMARY:クリスマス無料上映会
+LOCATION:もやい館 3 階もやいホール
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=2fdfd278fb
+DESCRIPTION:映画「免許返納」の上映会。飲食物の持ち込み
+ 可能です。定員100人\n時間：10:00〜\n主催：もやい館\n詳
+ 細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#p
+ age=10&event=2fdfd278fb\nみなまた くらしナビ（非公式）掲載
+ 。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:4df7800db011@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T010000Z
+DTEND:20261226T020000Z
+SUMMARY:ヒカリトコカゲ「らぶりー（マタニティクラス）
+ 」
+LOCATION:M’ｓシティ5階
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=1359c79161
+DESCRIPTION:時間：10:00〜\n主催：ヒカリトコカゲ\n詳細：htt
+ ps://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&eve
+ nt=1359c79161\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:598e0d82ba93@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261226T020000Z
+DTEND:20261226T040000Z
+SUMMARY:地域・子ども食堂「水俣すまいる食堂」
+LOCATION:市ふれあいセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=5f08d0c158
+DESCRIPTION:1日遅れのクリスマスランチ会食。参加無料\n時
+ 間：11:00〜13:00\n主催：市ふれあいセンター\n詳細：https:
+ //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event
+ =5f08d0c158\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:8d33bf2e71d3@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+SUMMARY:令和8年度水俣市消防団年末警戒
+LOCATION:市内各所
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=cfa73dc32a
+DESCRIPTION:時間：19:30〜\n主催：水俣市消防団\n詳細：https:
+ //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=
+ cfa73dc32a\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:6070fa1f4236@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+SUMMARY:年末特別警戒
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =5&event=d1c6dd7875
+DESCRIPTION:水俣市消防団が地域を巡回し、火災予防を呼び
+ かけます\n主催：水俣市消防団\n詳細：https://www.city.minam
+ ata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&event=d1c6dd7875\nみ
+ なまた くらしナビ（非公式）掲載。日時・内容は変わ
+ ることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb68118c7c5@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270109T050000Z
+DTEND:20270109T060000Z
+SUMMARY:水俣演奏家協会 第24回新春コンサート
+LOCATION:もやい館 3 階もやいホール
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=307782bbef
+DESCRIPTION:歌やピアノ、アンサンブルなどのコンサート。
+ 入場無料\n時間：14:00〜\n主催：水俣演奏家協会\n詳細：
+ https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10
+ &event=307782bbef\nみなまた くらしナビ（非公式）掲載。日
+ 時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:5a25ee0174c1@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20270110T013000Z
 DTEND:20270110T030000Z
 SUMMARY:令和９年水俣市「二十歳の集い」の開催について
@@ -413,8 +869,25 @@ DESCRIPTION:令和8年4月2日から令和9年4月1日に二十歳を迎え
  。
 END:VEVENT
 BEGIN:VEVENT
+UID:1ec14146533d@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:廃材を使ったエコ凧作り体験
+LOCATION:県環境センター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=c7ee2d2fa2
+DESCRIPTION:廃材を使ったエコ凧作り。晴天時は芝生広場で
+ 凧揚げを実施。定員約30人\n時間：10:00〜12:00\n要申込、1
+ /4締切、申込フォームから申し込み\n主催：県環境セン
+ ター\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8k
+ cq17h.pdf#page=10&event=c7ee2d2fa2\nみなまた くらしナビ（非公
+ 式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:m-ae50113dd1@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:第1回 湯の児温泉スリッパ卓球大会
@@ -429,7 +902,7 @@ DESCRIPTION:スリッパをラケットに、3人1チームでラリーす
 END:VEVENT
 BEGIN:VEVENT
 UID:6696c6f342c1@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20270116T010000Z
 DTEND:20270116T070000Z
 SUMMARY:第１回 湯の児温泉 スリッパ卓球大会 開催！
@@ -447,8 +920,76 @@ DESCRIPTION:スリッパをラケットにして戦う卓球大会。1チ
  があります。
 END:VEVENT
 BEGIN:VEVENT
+UID:a29d1d78d3f7@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:追加健診
+LOCATION:市保健センター（もやい館１階）
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =7&event=b1254846b5
+DESCRIPTION:今年度まだ健診を受けていない人や都合で受け
+ られなかった人を対象とした追加健診。がん検診はバ
+ スでの実施となります\n時間：午前中\n要申込、12/25締
+ 切、窓口または電話にて申し込み\n主催：市保健センタ
+ ー\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq1
+ 7h.pdf#page=7&event=b1254846b5\nみなまた くらしナビ（非公式
+ ）掲載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:532bee6f4e73@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270124T050000Z
+DTEND:20270124T060000Z
+SUMMARY:あの頃のフォーク＆ポップスコンサート2026
+LOCATION:もやい館 3 階もやいホール
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a2afda9a2b
+DESCRIPTION:1970年代からの流行曲コンサート。前売2千円、
+ 当日2500円、高校生以下無料。未就学児不可\n時間：14:00
+ 〜\n要申込、チケット販売店で購入\n主催：もやい館\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pd
+ f#page=10&event=a2afda9a2b\nみなまた くらしナビ（非公式）掲
+ 載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:8708618f1d0a@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270131T050000Z
+DTEND:20270131T061500Z
+SUMMARY:県環境センター来館100万人記念事業 実験体験ブー
+ ス
+LOCATION:国立水俣病情報センター、県環境センター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=8f289e2512
+DESCRIPTION:実験体験ブース。参加無料\n時間：14:00〜15:15\n
+ 主催：県環境センター\n詳細：https://www.city.minamata.lg.jp/k
+ iji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=8f289e2512\nみなまた 
+ くらしナビ（非公式）掲載。日時・内容は変わること
+ があります。
+END:VEVENT
+BEGIN:VEVENT
+UID:17e79289e80f@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:県環境センター来館100万人記念事業 講演会＆サイ
+ エンスショー
+LOCATION:国立水俣病情報センター、県環境センター
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a76949fe4f
+DESCRIPTION:柳田理科雄氏による講演会とサイエンスショー
+ 。定員約200人\n時間：10:00〜12:00\n要申込、12/27締切、申
+ 込フォームから申し込み\n主催：県環境センター\n詳細
+ ：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a76949fe4f\nみなまた くらしナビ（非公式）掲載。
+ 日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:f1a55a25d489@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270925
 SUMMARY:フライングディスク世界大会の開催決定！！

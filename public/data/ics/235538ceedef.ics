@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:たまひよ
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:235538ceedef@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261224T050000Z
+DTEND:20261224T060000Z
+SUMMARY:たまひよ
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=19abb523c4
+DESCRIPTION:妊婦さんや1歳前後の親子を対象とした交流会
+ です\n時間：14:00〜15:00\n要申込、市こどもセンターへ電
+ 話で申し込み\n主催：市こどもセンター\n詳細：https://ww
+ w.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=19a
+ bb523c4\nみなまた くらしナビ（非公式）掲載。日時・内
+ 容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:図書館からのおはなし会
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cd73875ffcaf@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261212T023000Z
+DTEND:20261212T030000Z
+SUMMARY:図書館からのおはなし会
+LOCATION:市こどもセンター
+CATEGORIES:子育て・こども
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=b0de94d918
+DESCRIPTION:どなたでも参加できるおはなし会です\n時間：1
+ 1:30〜12:00\n主催：市こどもセンター\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=b0de94d91
+ 8\nみなまた くらしナビ（非公式）掲載。日時・内容は
+ 変わることがあります。
+END:VEVENT
+END:VCALENDAR

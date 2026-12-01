@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:廃材を使ったエコ凧作り体験
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1ec14146533d@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:廃材を使ったエコ凧作り体験
+LOCATION:県環境センター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=c7ee2d2fa2
+DESCRIPTION:廃材を使ったエコ凧作り。晴天時は芝生広場で
+ 凧揚げを実施。定員約30人\n時間：10:00〜12:00\n要申込、1
+ /4締切、申込フォームから申し込み\n主催：県環境セン
+ ター\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8k
+ cq17h.pdf#page=10&event=c7ee2d2fa2\nみなまた くらしナビ（非公
+ 式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

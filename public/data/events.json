@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T12:14:43.234938+09:00",
+  "last_updated": "2026-12-01T19:35:18.919018+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -66,28 +66,6 @@
         "all_day": true,
         "start": "2026-11-14",
         "end": "2026-11-15"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "c9276c5dca9c",
-      "title": "英語会話テーブル",
-      "start_date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "time_text": "17:00〜",
-      "venue": "市役所1階多目的室",
-      "summary": null,
-      "organizer": null,
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=9&event=76cba7d5e7",
-      "source_label": "広報みなまた11月号（PDF 9ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-11-30T17:00",
-        "end": "2026-11-30T18:00"
       }
     },
     {
@@ -179,6 +157,28 @@
       }
     },
     {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "222598d2186c",
+      "title": "英語会話テーブル",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "time_text": "14:00〜",
+      "venue": "市ふれあいセンター",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=0824fd5a7a",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-05T14:00",
+        "end": "2026-12-05T15:00"
+      }
+    },
+    {
       "registration": "required",
       "registration_deadline": "2026-12-04",
       "registration_note": "電話またはエコパーク水俣窓口にて申込。定員20名（先着順）",
@@ -226,44 +226,66 @@
       "registration": null,
       "registration_deadline": null,
       "registration_note": null,
-      "id": "3a81f2a48ffd",
-      "title": "第33回24区ふるさと文化祭",
+      "id": "a056b8f2df95",
+      "title": "中央商店街餅つき体験会",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "time_text": "09:00〜13:00",
-      "venue": "有木田頭集落センター",
-      "summary": "農産品・加工品の販売、伝統芸能の披露。11時30分から豚汁付き昼食を販売",
-      "organizer": "実行委員会",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=13&event=05b2f66704",
-      "source_label": "広報みなまた11月号（PDF 13ページ）",
+      "time_text": "10:00〜",
+      "venue": "中央商店街駐車場",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=94f653d61e",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
       "origin": "koho",
-      "category": "festival",
+      "category": "learning",
       "calendar": {
         "all_day": false,
-        "start": "2026-12-06T09:00",
-        "end": "2026-12-06T13:00"
+        "start": "2026-12-06T10:00",
+        "end": "2026-12-06T11:00"
       }
     },
     {
       "registration": null,
       "registration_deadline": null,
       "registration_note": null,
-      "id": "b05e80430cb7",
-      "title": "第39回石坂川ふるさと祭り",
+      "id": "b2dbd4a2efd1",
+      "title": "第33回 24区ふるさと文化祭",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "time_text": "09:00〜12:00",
-      "venue": "石坂川集会所および駐車場",
-      "summary": "農産物の展示、品評会、卸売りのほか、出品物の競売による即売会",
-      "organizer": "12区自治会",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=13&event=700001efc9",
-      "source_label": "広報みなまた11月号（PDF 13ページ）",
+      "time_text": "9:00〜",
+      "venue": "有木田頭集落センター",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=921dcdf2b6",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
       "origin": "koho",
       "category": "festival",
       "calendar": {
         "all_day": false,
         "start": "2026-12-06T09:00",
-        "end": "2026-12-06T12:00"
+        "end": "2026-12-06T10:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "8c3ee552d6a0",
+      "title": "第39回石坂川ふるさと祭り",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "time_text": "9:00〜",
+      "venue": "石坂川集会所および駐車場",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=700001efc9",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "festival",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-06T09:00",
+        "end": "2026-12-06T10:00"
       }
     },
     {
@@ -311,6 +333,72 @@
       }
     },
     {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "60e8b50a2d76",
+      "title": "水俣市議会12月定例会（一般質問）",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-10",
+      "time_text": "09:30〜",
+      "venue": "市役所4階議場",
+      "summary": "水俣市議会12月定例会の一般質問が行われます。傍聴は誰でも可能です",
+      "organizer": "水俣市議会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&event=9e1d3f01be",
+      "source_label": "広報みなまた12月号（PDF 5ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": true,
+        "start": "2026-12-08",
+        "end": "2026-12-11"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": null,
+      "registration_note": "市こどもセンターへ電話で申し込み",
+      "id": "9da4a566a1d9",
+      "title": "育児講座「リトミック」",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "time_text": "10:30〜11:30",
+      "venue": "市こどもセンター",
+      "summary": "未就学児の親子を対象としたリトミック講座です",
+      "organizer": "市こどもセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=f26a4aa7de",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-08T10:30",
+        "end": "2026-12-08T11:30"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "8eed97f9e4b5",
+      "title": "水俣市議会12月定例会（委員会）",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-14",
+      "time_text": null,
+      "venue": "市役所4階委員会室",
+      "summary": "水俣市議会12月定例会の委員会が開催されます。傍聴は誰でも可能です",
+      "organizer": "水俣市議会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&event=eb4f560ee4",
+      "source_label": "広報みなまた12月号（PDF 5ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": true,
+        "start": "2026-12-11",
+        "end": "2026-12-15"
+      }
+    },
+    {
       "registration": "required",
       "registration_deadline": "2026-12-07",
       "registration_note": "窓口、電話、FAX、メールで申込。定員5〜10人程度",
@@ -330,6 +418,72 @@
         "all_day": true,
         "start": "2026-12-12",
         "end": "2026-12-13"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "cd73875ffcaf",
+      "title": "図書館からのおはなし会",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time_text": "11:30〜12:00",
+      "venue": "市こどもセンター",
+      "summary": "どなたでも参加できるおはなし会です",
+      "organizer": "市こどもセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=b0de94d918",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-12T11:30",
+        "end": "2026-12-12T12:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "2fc0d3b69dbe",
+      "title": "水俣市シニアクラブ連合会バザー",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time_text": "10:00〜12:00",
+      "venue": "市高齢者福祉センター",
+      "summary": "米、新鮮野菜、畳のヘリで作ったペンケースなどの手作り手芸品などを販売します。駐車場が狭いため、なるべく車を乗り合わせて来場してください",
+      "organizer": "水俣市シニアクラブ連合会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=11&event=21b70b8f88",
+      "source_label": "広報みなまた12月号（PDF 11ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-12T10:00",
+        "end": "2026-12-12T12:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "d60c5259290f",
+      "title": "水俣漁師市",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time_text": "8:50〜",
+      "venue": "丸島漁港",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=67c446a2d6",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "market",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-12T08:50",
+        "end": "2026-12-12T09:50"
       }
     },
     {
@@ -377,25 +531,135 @@
       }
     },
     {
-      "registration": "required",
+      "registration": null,
       "registration_deadline": null,
-      "registration_note": "チケットを各発売所で購入",
-      "id": "1fd8eeb5576b",
-      "title": "「東混ゾリステン」公演",
+      "registration_note": null,
+      "id": "270ab8a0d53d",
+      "title": "東混ゾリステン公演",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
       "time_text": "14:00〜",
       "venue": "市文化会館",
-      "summary": "プロの声楽家と地元学生によるコンサート。入場料：一般3,000円、高校生以下無料。未就学児入場不可",
-      "organizer": "もやい館",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=13&event=df97a798e4",
-      "source_label": "広報みなまた11月号（PDF 13ページ）",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=ec1bf71811",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
       "origin": "koho",
       "category": "culture",
       "calendar": {
         "all_day": false,
         "start": "2026-12-13T14:00",
         "end": "2026-12-13T15:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2026-12-10",
+      "registration_note": "電話で申し込み",
+      "id": "456761a18f29",
+      "title": "第45回地区対抗ラージボール卓球大会",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "time_text": "9:00〜",
+      "venue": "市総合体育館南部館",
+      "summary": "団体戦（混合ダブルス、フリーダブルス）を行います。チームは原則、同区や同地域で編成してください。参加料は1チーム3千円です",
+      "organizer": "水俣市卓球協会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=11&event=296e17c930",
+      "source_label": "広報みなまた12月号（PDF 11ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-13T09:00",
+        "end": "2026-12-13T10:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "466bda8ef125",
+      "title": "手工芸 de 脳トレ教室",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "time_text": "13:30〜",
+      "venue": "市ふれあいセンター",
+      "summary": "まん丸ペン立てを作る手工芸教室。参加無料",
+      "organizer": "市ふれあいセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=78242e92a3",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-14T13:30",
+        "end": "2026-12-14T14:30"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "197e65aea0a1",
+      "title": "英語会話テーブル",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time_text": "12:30〜",
+      "venue": "市役所3階会議室C",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=6e03d234a5",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-16T12:30",
+        "end": "2026-12-16T13:30"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": null,
+      "registration_note": "市こどもセンターへ電話で申し込み",
+      "id": "f87cbc1a6fae",
+      "title": "ぴよぴよの日「クリスマス会」",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "time_text": "10:30〜12:00",
+      "venue": "市こどもセンター",
+      "summary": "未就学児の親子を対象としたクリスマス会です",
+      "organizer": "市こどもセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=dece4b189b",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-18T10:30",
+        "end": "2026-12-18T12:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "b8d41bb485d6",
+      "title": "クノンボール貯筋運動＆クノンヨーガ教室",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "time_text": "13:30〜",
+      "venue": "市ふれあいセンター",
+      "summary": "参加料300円。水分補給用の飲み物とタオルを持参してください",
+      "organizer": "市ふれあいセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=a6a246f313",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-18T13:30",
+        "end": "2026-12-18T14:30"
       }
     },
     {
@@ -418,6 +682,50 @@
         "all_day": false,
         "start": "2026-12-19T10:00",
         "end": "2026-12-19T11:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": null,
+      "registration_note": "市こどもセンターへ電話で申し込み",
+      "id": "3067d9ad0cf0",
+      "title": "オリジナルキャンドルをつくろう",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time_text": "10:30〜11:30",
+      "venue": "市こどもセンター",
+      "summary": "どなたでも参加できるキャンドル作り体験です",
+      "organizer": "市こどもセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=697e868ac4",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-19T10:30",
+        "end": "2026-12-19T11:30"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2026-12-10",
+      "registration_note": "申込フォーム、メール、電話で申し込み",
+      "id": "b0467d3f55eb",
+      "title": "クリスマスパーティー",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time_text": "10:30〜12:30",
+      "venue": "もやい館 3 階もやいホール",
+      "summary": "外国人住民や地域住民との交流会。先着80人。500円程度のプレゼントまたはお菓子を持参",
+      "organizer": "水俣国際交流協会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=098bda2ef1",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-19T10:30",
+        "end": "2026-12-19T12:30"
       }
     },
     {
@@ -444,6 +752,72 @@
     },
     {
       "registration": "required",
+      "registration_deadline": "2026-12-07",
+      "registration_note": "申込フォームから申し込み",
+      "id": "ccdf5ed48dad",
+      "title": "ミニ門松作り",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time_text": "10:00〜12:00",
+      "venue": "県環境センター",
+      "summary": "地域の放置竹林の竹を活用したミニ門松作り。定員約40人",
+      "organizer": "県環境センター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=720f4edcf0",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-19T10:00",
+        "end": "2026-12-19T12:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2026-12-14",
+      "registration_note": "おれんじ館へ電話で申し込み",
+      "id": "e356160481ae",
+      "title": "囲碁＆将棋大会",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time_text": "10:00〜",
+      "venue": "おれんじ館",
+      "summary": "小学生以上対象の囲碁・将棋大会。参加料は一般200円、高校生以下無料。先着36人",
+      "organizer": "おれんじ館",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=7b055aaf52",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-19T10:00",
+        "end": "2026-12-19T11:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "a6c36738850e",
+      "title": "子ども地域食堂ポパイ",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time_text": "11:30〜",
+      "venue": "オリーブの木",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=4891007eb3",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-19T11:30",
+        "end": "2026-12-19T12:30"
+      }
+    },
+    {
+      "registration": "required",
       "registration_deadline": null,
       "registration_note": "全席指定5,500円。各プレイガイド、ローソンチケット、教育課生涯学習室にて前売券販売",
       "id": "d96de7b98a91",
@@ -462,6 +836,28 @@
         "all_day": false,
         "start": "2026-12-19T16:00",
         "end": "2026-12-19T17:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "1aa0e8237d2d",
+      "title": "水俣市民吹奏楽団創立30周年記念クリスマスコンサート",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time_text": "13:30〜",
+      "venue": "もやい館 3 階もやいホール",
+      "summary": "感謝の気持ちを込めた記念コンサート。入場無料",
+      "organizer": "水俣市民吹奏楽団",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=5e5eab2728",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "culture",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-20T13:30",
+        "end": "2026-12-20T14:30"
       }
     },
     {
@@ -490,6 +886,248 @@
       "registration": null,
       "registration_deadline": null,
       "registration_note": null,
+      "id": "2cc3c687653c",
+      "title": "英語会話テーブル",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "time_text": "17:00〜",
+      "venue": "市役所1階多目的室",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=55aa9281a7",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-21T17:00",
+        "end": "2026-12-21T18:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "f16d90c0ddbb",
+      "title": "市役所マルシェ",
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "time_text": "10:00〜",
+      "venue": "市役所1階市民交流フロア",
+      "summary": null,
+      "organizer": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=26477abe0f",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "market",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-22T10:00",
+        "end": "2026-12-22T11:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "fd43b4ef43a4",
+      "title": "昭和100年記念事業企画展～昭和・水俣行事写真録～",
+      "start_date": "2026-12-23",
+      "end_date": "2027-01-15",
+      "time_text": null,
+      "venue": "市役所1階市民交流フロア",
+      "summary": "寄贈された写真やフィルムなどの画像を通じ、昭和期の水俣の記憶を振り返る展示",
+      "organizer": "教育課",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=6&event=a544d7a1af",
+      "source_label": "広報みなまた12月号（PDF 6ページ）",
+      "origin": "koho",
+      "category": "culture",
+      "calendar": {
+        "all_day": true,
+        "start": "2026-12-23",
+        "end": "2026-12-24"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": null,
+      "registration_note": "市こどもセンターへ電話で申し込み",
+      "id": "235538ceedef",
+      "title": "たまひよ",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "time_text": "14:00〜15:00",
+      "venue": "市こどもセンター",
+      "summary": "妊婦さんや1歳前後の親子を対象とした交流会です",
+      "organizer": "市こどもセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=19abb523c4",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-24T14:00",
+        "end": "2026-12-24T15:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": null,
+      "registration_note": "市こどもセンターへ電話で申し込み",
+      "id": "08941a04b851",
+      "title": "お正月かざりをつくろう",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "time_text": "10:30〜12:00",
+      "venue": "市こどもセンター",
+      "summary": "小学生を対象としたお正月飾り作り体験です",
+      "organizer": "市こどもセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=51261d72f9",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-25T10:30",
+        "end": "2026-12-25T12:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "afd7012beeb1",
+      "title": "クリスマス無料上映会",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "time_text": "10:00〜",
+      "venue": "もやい館 3 階もやいホール",
+      "summary": "映画「免許返納」の上映会。飲食物の持ち込み可能です。定員100人",
+      "organizer": "もやい館",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=2fdfd278fb",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-26T10:00",
+        "end": "2026-12-26T11:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "4df7800db011",
+      "title": "ヒカリトコカゲ「らぶりー（マタニティクラス）」",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "time_text": "10:00〜",
+      "venue": "M’ｓシティ5階",
+      "summary": null,
+      "organizer": "ヒカリトコカゲ",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=1359c79161",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-26T10:00",
+        "end": "2026-12-26T11:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "598e0d82ba93",
+      "title": "地域・子ども食堂「水俣すまいる食堂」",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "time_text": "11:00〜13:00",
+      "venue": "市ふれあいセンター",
+      "summary": "1日遅れのクリスマスランチ会食。参加無料",
+      "organizer": "市ふれあいセンター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=5f08d0c158",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-26T11:00",
+        "end": "2026-12-26T13:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "8d33bf2e71d3",
+      "title": "令和8年度水俣市消防団年末警戒",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-30",
+      "time_text": "19:30〜",
+      "venue": "市内各所",
+      "summary": null,
+      "organizer": "水俣市消防団",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=cfa73dc32a",
+      "source_label": "広報みなまた12月号（PDF 8ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": true,
+        "start": "2026-12-27",
+        "end": "2026-12-31"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "6070fa1f4236",
+      "title": "年末特別警戒",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-30",
+      "time_text": null,
+      "venue": null,
+      "summary": "水俣市消防団が地域を巡回し、火災予防を呼びかけます",
+      "organizer": "水俣市消防団",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&event=d1c6dd7875",
+      "source_label": "広報みなまた12月号（PDF 5ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": true,
+        "start": "2026-12-27",
+        "end": "2026-12-31"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "4eb68118c7c5",
+      "title": "水俣演奏家協会 第24回新春コンサート",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "time_text": "14:00〜",
+      "venue": "もやい館 3 階もやいホール",
+      "summary": "歌やピアノ、アンサンブルなどのコンサート。入場無料",
+      "organizer": "水俣演奏家協会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=307782bbef",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "culture",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-01-09T14:00",
+        "end": "2027-01-09T15:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
       "id": "5a25ee0174c1",
       "title": "令和９年水俣市「二十歳の集い」の開催について",
       "start_date": "2027-01-10",
@@ -506,6 +1144,28 @@
         "all_day": false,
         "start": "2027-01-10T10:30",
         "end": "2027-01-10T12:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2027-01-04",
+      "registration_note": "申込フォームから申し込み",
+      "id": "1ec14146533d",
+      "title": "廃材を使ったエコ凧作り体験",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time_text": "10:00〜12:00",
+      "venue": "県環境センター",
+      "summary": "廃材を使ったエコ凧作り。晴天時は芝生広場で凧揚げを実施。定員約30人",
+      "organizer": "県環境センター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=c7ee2d2fa2",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-01-16T10:00",
+        "end": "2027-01-16T12:00"
       }
     },
     {
@@ -550,6 +1210,94 @@
         "all_day": false,
         "start": "2027-01-16T10:00",
         "end": "2027-01-16T16:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2026-12-25",
+      "registration_note": "窓口または電話にて申し込み",
+      "id": "a29d1d78d3f7",
+      "title": "追加健診",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "time_text": "午前中",
+      "venue": "市保健センター（もやい館１階）",
+      "summary": "今年度まだ健診を受けていない人や都合で受けられなかった人を対象とした追加健診。がん検診はバスでの実施となります",
+      "organizer": "市保健センター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=7&event=b1254846b5",
+      "source_label": "広報みなまた12月号（PDF 7ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": true,
+        "start": "2027-01-17",
+        "end": "2027-01-18"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": null,
+      "registration_note": "チケット販売店で購入",
+      "id": "532bee6f4e73",
+      "title": "あの頃のフォーク＆ポップスコンサート2026",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time_text": "14:00〜",
+      "venue": "もやい館 3 階もやいホール",
+      "summary": "1970年代からの流行曲コンサート。前売2千円、当日2500円、高校生以下無料。未就学児不可",
+      "organizer": "もやい館",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=a2afda9a2b",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "culture",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-01-24T14:00",
+        "end": "2027-01-24T15:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "8708618f1d0a",
+      "title": "県環境センター来館100万人記念事業 実験体験ブース",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time_text": "14:00〜15:15",
+      "venue": "国立水俣病情報センター、県環境センター",
+      "summary": "実験体験ブース。参加無料",
+      "organizer": "県環境センター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=8f289e2512",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-01-31T14:00",
+        "end": "2027-01-31T15:15"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2026-12-27",
+      "registration_note": "申込フォームから申し込み",
+      "id": "17e79289e80f",
+      "title": "県環境センター来館100万人記念事業 講演会＆サイエンスショー",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time_text": "10:00〜12:00",
+      "venue": "国立水俣病情報センター、県環境センター",
+      "summary": "柳田理科雄氏による講演会とサイエンスショー。定員約200人",
+      "organizer": "県環境センター",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=a76949fe4f",
+      "source_label": "広報みなまた12月号（PDF 10ページ）",
+      "origin": "koho",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-01-31T10:00",
+        "end": "2027-01-31T12:00"
       }
     },
     {

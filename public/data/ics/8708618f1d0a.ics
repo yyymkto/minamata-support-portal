@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:県環境センター来館100万人記念事業 実験体験
+ ブース
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8708618f1d0a@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270131T050000Z
+DTEND:20270131T061500Z
+SUMMARY:県環境センター来館100万人記念事業 実験体験ブー
+ ス
+LOCATION:国立水俣病情報センター、県環境センター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=8f289e2512
+DESCRIPTION:実験体験ブース。参加無料\n時間：14:00〜15:15\n
+ 主催：県環境センター\n詳細：https://www.city.minamata.lg.jp/k
+ iji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=8f289e2512\nみなまた 
+ くらしナビ（非公式）掲載。日時・内容は変わること
+ があります。
+END:VEVENT
+END:VCALENDAR

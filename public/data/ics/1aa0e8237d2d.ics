@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:水俣市民吹奏楽団創立30周年記念クリスマスコ
+ ンサート
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1aa0e8237d2d@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261220T043000Z
+DTEND:20261220T053000Z
+SUMMARY:水俣市民吹奏楽団創立30周年記念クリスマスコン
+ サート
+LOCATION:もやい館 3 階もやいホール
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=5e5eab2728
+DESCRIPTION:感謝の気持ちを込めた記念コンサート。入場無
+ 料\n時間：13:30〜\n主催：水俣市民吹奏楽団\n詳細：https:
+ //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event
+ =5e5eab2728\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

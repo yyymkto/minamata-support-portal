@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:水俣演奏家協会 第24回新春コンサート
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4eb68118c7c5@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20270109T050000Z
+DTEND:20270109T060000Z
+SUMMARY:水俣演奏家協会 第24回新春コンサート
+LOCATION:もやい館 3 階もやいホール
+CATEGORIES:文化・芸術
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=307782bbef
+DESCRIPTION:歌やピアノ、アンサンブルなどのコンサート。
+ 入場無料\n時間：14:00〜\n主催：水俣演奏家協会\n詳細：
+ https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10
+ &event=307782bbef\nみなまた くらしナビ（非公式）掲載。日
+ 時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

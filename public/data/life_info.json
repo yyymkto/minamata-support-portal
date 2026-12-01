@@ -1,7 +1,109 @@
 {
-  "last_updated": "2026-11-30T12:14:15.772249+09:00",
+  "last_updated": "2026-12-01T19:32:04.510006+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "b1a85cd33e1d",
+      "title": "「のれん引継ぎプロジェクト」～あなたの【残ってほしいお店】教えてください～",
+      "audience_tags": [
+        "現役世代",
+        "事業者向け",
+        "全世代"
+      ],
+      "topic_tags": [
+        "産業・事業支援",
+        "募集・相談"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市内の後継者不足に悩む店舗の事業承継を支援するプロジェクトです。市民から「残ってほしいお店」の情報を募集し、事業の引き継ぎを希望する方とマッチングを図ります。",
+      "target": "市内の店舗を存続させたい方、事業承継に関心のある方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034975/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-01T19:31:20.771154+09:00",
+      "status": "active"
+    },
+    {
+      "id": "be4dffcd0b5d",
+      "title": "スポーツ大会・合宿を一緒に盛り上げてくれる弁当店・飲食店を募集します！",
+      "audience_tags": [
+        "事業者向け"
+      ],
+      "topic_tags": [
+        "産業・事業支援"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市内で開催されるスポーツ大会や合宿の参加者へ、弁当や食事を提供する飲食店を募集しています。市内のスポーツ振興と地域経済の活性化を目的としており、登録を希望する事業者は詳細を確認の上、申し込みが必要です。",
+      "target": "水俣市内で弁当・食事提供が可能な飲食店・弁当店",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/sports/kiji0034973/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-01T19:31:34.071984+09:00",
+      "status": "active"
+    },
+    {
+      "id": "3ae87dcb7fcf",
+      "title": "「水俣市都市計画マスタープラン（第2次計画）（素案）」及び「水俣市観光振興計画（素案）」に対する意見を募集します",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き",
+        "募集・相談"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市の今後のまちづくりや観光振興に関する計画の素案について、市民からの意見を募集しています。詳細は市の公式サイトから確認し、指定の方法で意見を提出してください。",
+      "target": "水俣市民および関係者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034948/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-01T19:31:40.040101+09:00",
+      "status": "active"
+    },
+    {
+      "id": "28b24de5bfdc",
+      "title": "令和９年度　給与支払報告書の提出について",
+      "audience_tags": [
+        "事業者向け"
+      ],
+      "topic_tags": [
+        "税金・年金",
+        "産業・事業支援"
+      ],
+      "organization": "水俣市",
+      "summary": "令和9年度（令和8年分）の給与支払報告書の提出に関する案内です。給与の支払者は、従業員の給与支払報告書を期限までに提出する必要があります。",
+      "target": "給与を支払っている事業者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034947/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-01T19:31:46.283091+09:00",
+      "status": "active"
+    },
+    {
+      "id": "a77bd48540a5",
+      "title": "広報みなまた令和8年12月号",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き",
+        "イベント",
+        "募集・相談"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市の市政情報やイベント、相談窓口などが掲載された広報みなまた令和8年12月号です。市の最新情報や住民向けの生活情報を確認できます。",
+      "target": "水俣市民全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-01T19:31:52.603811+09:00",
+      "status": "active"
+    },
     {
       "id": "a089e1afcd51",
       "title": "「第７次水俣市総合計画（素案）」に対する意見を募集します",
@@ -20,6 +122,27 @@
       "source_name": "水俣市 新着情報",
       "published_date": "2026-11-30",
       "collected_at": "2026-11-30T12:14:09.094351+09:00",
+      "status": "active"
+    },
+    {
+      "id": "2768f43ea07c",
+      "title": "水俣市水道事業指定給水装置工事事業者",
+      "audience_tags": [
+        "事業者向け",
+        "全世代"
+      ],
+      "topic_tags": [
+        "住まい",
+        "くらしの手続き"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市内で給水装置工事を行うために必要な指定給水装置工事事業者の一覧です。市内で水道工事を依頼する際の事業者確認や、指定事業者としての登録手続きに活用できます。",
+      "target": "市内で水道工事を検討している住民および給水装置工事事業者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034958/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-11-30",
+      "collected_at": "2026-12-01T19:31:58.810001+09:00",
       "status": "active"
     },
     {

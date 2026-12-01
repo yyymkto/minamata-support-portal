@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:水俣市議会12月定例会（委員会）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8eed97f9e4b5@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261215
+SUMMARY:水俣市議会12月定例会（委員会）
+LOCATION:市役所4階委員会室
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =5&event=eb4f560ee4
+DESCRIPTION:水俣市議会12月定例会の委員会が開催されます
+ 。傍聴は誰でも可能です\n主催：水俣市議会\n詳細：http
+ s://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&even
+ t=eb4f560ee4\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

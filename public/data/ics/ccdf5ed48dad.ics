@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ミニ門松作り
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ccdf5ed48dad@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:ミニ門松作り
+LOCATION:県環境センター
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=720f4edcf0
+DESCRIPTION:地域の放置竹林の竹を活用したミニ門松作り。
+ 定員約40人\n時間：10:00〜12:00\n要申込、12/7締切、申込フ
+ ォームから申し込み\n主催：県環境センター\n詳細：http
+ s://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&eve
+ nt=720f4edcf0\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

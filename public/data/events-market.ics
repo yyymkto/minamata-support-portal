@@ -9,8 +9,23 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:d60c5259290f@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261211T235000Z
+DTEND:20261212T005000Z
+SUMMARY:水俣漁師市
+LOCATION:丸島漁港
+CATEGORIES:マルシェ・物産
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=67c446a2d6
+DESCRIPTION:時間：8:50〜\n詳細：https://www.city.minamata.lg.jp/kiji
+ 0034974/3_4974_up_r8kcq17h.pdf#page=8&event=67c446a2d6\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
+END:VEVENT
+BEGIN:VEVENT
 UID:b6f144d4997c@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261212T070000Z
 DTEND:20261212T110000Z
 SUMMARY:県南地域の「おいしい」が集まるクリスマスマル
@@ -29,7 +44,7 @@ DESCRIPTION:県南地域のグルメや特産品、クリスマス限定メ
 END:VEVENT
 BEGIN:VEVENT
 UID:a70507846d0e@minamata-support-portal
-DTSTAMP:20261130T031443Z
+DTSTAMP:20261201T103518Z
 DTSTART:20261212T070000Z
 DTEND:20261212T110000Z
 SUMMARY:～県南地域の「おいしい」が集まる～ クリスマス
@@ -45,5 +60,20 @@ DESCRIPTION:県南地域の食材を使ったグルメや特産品、クリ
  人みなまた観光物産協会\n詳細：https://www.city.minamata.lg.j
  p/kiji0034971/index.html\nみなまた くらしナビ（非公式）掲
  載。日時・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:f16d90c0ddbb@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261222T010000Z
+DTEND:20261222T020000Z
+SUMMARY:市役所マルシェ
+LOCATION:市役所1階市民交流フロア
+CATEGORIES:マルシェ・物産
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=26477abe0f
+DESCRIPTION:時間：10:00〜\n詳細：https://www.city.minamata.lg.jp/kij
+ i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=26477abe0f\nみなまた く
+ らしナビ（非公式）掲載。日時・内容は変わることが
+ あります。
 END:VEVENT
 END:VCALENDAR

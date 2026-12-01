@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:令和8年度水俣市消防団年末警戒
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8d33bf2e71d3@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+SUMMARY:令和8年度水俣市消防団年末警戒
+LOCATION:市内各所
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =8&event=cfa73dc32a
+DESCRIPTION:時間：19:30〜\n主催：水俣市消防団\n詳細：https:
+ //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=
+ cfa73dc32a\nみなまた くらしナビ（非公式）掲載。日時・
+ 内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

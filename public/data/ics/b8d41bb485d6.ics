@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:クノンボール貯筋運動＆クノンヨーガ教室
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b8d41bb485d6@minamata-support-portal
+DTSTAMP:20261201T103518Z
+DTSTART:20261218T043000Z
+DTEND:20261218T053000Z
+SUMMARY:クノンボール貯筋運動＆クノンヨーガ教室
+LOCATION:市ふれあいセンター
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
+ =10&event=a6a246f313
+DESCRIPTION:参加料300円。水分補給用の飲み物とタオルを持
+ 参してください\n時間：13:30〜\n主催：市ふれあいセン
+ ター\n詳細：https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8k
+ cq17h.pdf#page=10&event=a6a246f313\nみなまた くらしナビ（非公
+ 式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR
