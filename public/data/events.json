@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T19:35:18.919018+09:00",
+  "last_updated": "2026-12-03T02:20:24.596278+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -66,28 +66,6 @@
         "all_day": true,
         "start": "2026-11-14",
         "end": "2026-11-15"
-      }
-    },
-    {
-      "registration": "not_required",
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "eee827a2e0c5",
-      "title": "都市計画区域マスタープラン素案住民説明会",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "time_text": "18:30",
-      "venue": "市役所1階多目的室",
-      "summary": "水俣都市計画区域マスタープランおよび芦北都市計画区域マスタープランの見直しに関する住民説明会",
-      "organizer": "熊本県",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=4&event=78adfa0bdd",
-      "source_label": "広報みなまた11月号（PDF 4ページ）",
-      "origin": "koho",
-      "category": "other",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-01T18:30",
-        "end": "2026-12-01T19:30"
       }
     },
     {
