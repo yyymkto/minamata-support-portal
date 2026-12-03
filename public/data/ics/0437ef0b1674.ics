@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:第3回ハートリンク水俣カップ　ミックスチー
+ ムソフトテニス大会が開催されます
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0437ef0b1674@minamata-support-portal
+DTSTAMP:20261203T212525Z
+DTSTART:20270228T000000Z
+DTEND:20270228T010000Z
+SUMMARY:第3回ハートリンク水俣カップ　ミックスチームソ
+ フトテニス大会が開催されます
+LOCATION:エコパーク水俣 潮騒の広場横テニスコート
+CATEGORIES:スポーツ
+URL:https://www.city.minamata.lg.jp/kiji0034981/index.html
+DESCRIPTION:高校生以上を対象とした混合ダブルス団体戦の
+ ソフトテニス大会。1チーム3ペアによる点取り方式で、
+ 予選リーグと決勝トーナメントを実施します。\n時間：
+ 09:00〜（受付8:30〜）\n要申込、2/14締切、チラシの二次
+ 元コードより申し込み。先着16チーム\n詳細：https://www.c
+ ity.minamata.lg.jp/kiji0034981/index.html\nみなまた くらしナビ（
+ 非公式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

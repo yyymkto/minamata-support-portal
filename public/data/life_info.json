@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-01T19:32:04.510006+09:00",
+  "last_updated": "2026-12-04T06:24:52.118421+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "0437ef0b1674",
+      "title": "第3回ハートリンク水俣カップ　ミックスチームソフトテニス大会が開催されます",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "第3回ハートリンク水俣カップ ミックスチームソフトテニス大会が開催されます。スポーツを通じた交流や健康増進を目的としたイベントです。",
+      "target": "ソフトテニスに関心のある方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034981/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-02",
+      "collected_at": "2026-12-04T06:24:45.982743+09:00",
+      "status": "active"
+    },
     {
       "id": "b1a85cd33e1d",
       "title": "「のれん引継ぎプロジェクト」～あなたの【残ってほしいお店】教えてください～",

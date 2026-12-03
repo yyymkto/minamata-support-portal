@@ -938,6 +938,27 @@
       "schema": 2,
       "event": null
     },
+    "https://www.city.minamata.lg.jp/kiji0034981/index.html": {
+      "is_event": true,
+      "checked_at": "2026-12-04T06:24:55.237510+09:00",
+      "schema": 2,
+      "event": {
+        "id": "0437ef0b1674",
+        "title": "第3回ハートリンク水俣カップ　ミックスチームソフトテニス大会が開催されます",
+        "start_date": "2027-02-28",
+        "end_date": "2027-02-28",
+        "time_text": "09:00〜（受付8:30〜）",
+        "venue": "エコパーク水俣 潮騒の広場横テニスコート",
+        "summary": "高校生以上を対象とした混合ダブルス団体戦のソフトテニス大会。1チーム3ペアによる点取り方式で、予選リーグと決勝トーナメントを実施します。",
+        "organizer": null,
+        "source_url": "https://www.city.minamata.lg.jp/kiji0034981/index.html",
+        "source_label": "水俣市",
+        "origin": "auto",
+        "registration": "required",
+        "registration_deadline": "2027-02-14",
+        "registration_note": "チラシの二次元コードより申し込み。先着16チーム"
+      }
+    },
     "https://www.go-minamata.jp/news-events/8th_wakocha_summit_minamata.html": {
       "is_event": true,
       "checked_at": "2026-11-04T11:02:28.448000+09:00",
