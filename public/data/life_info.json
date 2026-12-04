@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-04T06:24:52.118421+09:00",
+  "last_updated": "2026-12-04T19:58:45.998278+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "1a7ded04067a",
+      "title": "スポーツコミッションみなまたロゴマーク募集に係る採用・入選作品の発表時期の変更について",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "募集・相談"
+      ],
+      "organization": "スポーツコミッションみなまた",
+      "summary": "スポーツコミッションみなまたのロゴマーク募集において、採用および入選作品の発表時期が変更されました。詳細は市の公式ウェブサイトをご確認ください。",
+      "target": "ロゴマーク募集に応募した方、および結果に関心のある方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034979/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-04",
+      "collected_at": "2026-12-04T19:58:28.727785+09:00",
+      "status": "active"
+    },
+    {
+      "id": "751c20242b06",
+      "title": "令和８年９月定例会一般質問",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き"
+      ],
+      "organization": "水俣市議会",
+      "summary": "水俣市議会令和8年9月定例会における一般質問の内容が公開されました。市政に関する議員の質問内容を確認することができます。",
+      "target": "水俣市民全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/gikai/kiji0034980/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-04",
+      "collected_at": "2026-12-04T19:58:35.128208+09:00",
+      "status": "active"
+    },
     {
       "id": "0437ef0b1674",
       "title": "第3回ハートリンク水俣カップ　ミックスチームソフトテニス大会が開催されます",
@@ -4680,6 +4718,25 @@
       "source_name": "水俣市 防災サイトのお知らせ",
       "published_date": "2018-03-05",
       "collected_at": "2026-08-25T19:40:54.591827+09:00",
+      "status": "active"
+    },
+    {
+      "id": "529da9e4feb8",
+      "title": "くまもと県南“いいもの”マルシェ in びぷれす ～八代・人吉・水俣～　開催します！",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "みなまた観光物産協会",
+      "summary": "八代・人吉・水俣地域の特産品や魅力を紹介する「くまもと県南“いいもの”マルシェ」がびぷれす広場で開催されます。地域の美味しいものや素敵な商品が集まるイベントです。",
+      "target": "どなたでも参加可能です。",
+      "deadline": null,
+      "source_url": "https://www.go-minamata.jp/news-events/r8_iimono_marche.html",
+      "source_name": "みなまた観光物産協会 イベント情報",
+      "published_date": null,
+      "collected_at": "2026-12-04T19:58:41.495110+09:00",
       "status": "active"
     },
     {

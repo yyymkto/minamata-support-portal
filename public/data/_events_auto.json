@@ -1148,6 +1148,27 @@
       },
       "schema": 2
     },
+    "https://www.go-minamata.jp/news-events/r8_iimono_marche.html": {
+      "is_event": true,
+      "checked_at": "2026-12-04T19:59:03.837923+09:00",
+      "schema": 2,
+      "event": {
+        "id": "529da9e4feb8",
+        "title": "くまもと県南“いいもの”マルシェ in びぷれす ～八代・人吉・水俣～　開催します！",
+        "start_date": "2026-12-19",
+        "end_date": "2026-12-19",
+        "time_text": "10:00〜17:00",
+        "venue": "びぷれす広場（熊本市中央区上通町2-2）",
+        "summary": "水俣・八代・人吉の特産品が熊本市上通商店街入口の「びぷれす広場」に集結するマルシェイベント。",
+        "organizer": "八代商工会議所、人吉商工会議所、水俣商工会議所",
+        "source_url": "https://www.go-minamata.jp/news-events/r8_iimono_marche.html",
+        "source_label": "みなまた観光物産協会",
+        "origin": "auto",
+        "registration": null,
+        "registration_deadline": null,
+        "registration_note": null
+      }
+    },
     "https://www.go-minamata.jp/news-events/r8_minamata_nominoichi-1026.html": {
       "is_event": true,
       "checked_at": "2026-09-21T23:51:16.534463+09:00",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:25:25.547013+09:00",
+  "last_updated": "2026-12-04T19:59:22.358937+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -638,6 +638,28 @@
         "all_day": false,
         "start": "2026-12-18T13:30",
         "end": "2026-12-18T14:30"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "529da9e4feb8",
+      "title": "くまもと県南“いいもの”マルシェ in びぷれす ～八代・人吉・水俣～　開催します！",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time_text": "10:00〜17:00",
+      "venue": "びぷれす広場（熊本市中央区上通町2-2）",
+      "summary": "水俣・八代・人吉の特産品が熊本市上通商店街入口の「びぷれす広場」に集結するマルシェイベント。",
+      "organizer": "八代商工会議所、人吉商工会議所、水俣商工会議所",
+      "source_url": "https://www.go-minamata.jp/news-events/r8_iimono_marche.html",
+      "source_label": "みなまた観光物産協会",
+      "origin": "auto",
+      "category": "market",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-19T10:00",
+        "end": "2026-12-19T17:00"
       }
     },
     {
