@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T19:59:22.358937+09:00",
+  "last_updated": "2026-12-06T12:07:23.168787+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -66,94 +66,6 @@
         "all_day": true,
         "start": "2026-11-14",
         "end": "2026-11-15"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-12-03",
-      "registration_note": "電話にて申し込み",
-      "id": "f80512ff463b",
-      "title": "みなまた和紅茶ワークショップ（茶席）",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "time_text": "10:00〜11:00",
-      "venue": "もやい館",
-      "summary": "お茶を飲みながら作り手のこだわりを聞く茶席。参加料500円。希望する開催日の2日前までに電話で申し込み",
-      "organizer": "もやい館",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=12&event=97e25d07d1",
-      "source_label": "広報みなまた11月号（PDF 12ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-05T10:00",
-        "end": "2026-12-05T11:00"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": "2026-11-30",
-      "registration_note": "申込フォームより申し込み",
-      "id": "28e3c5968160",
-      "title": "りんご教室セミナーｉｎ水俣",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "time_text": "14:00〜16:00",
-      "venue": "水俣環境アカデミア",
-      "summary": "在宅医療や在宅介護、地域で支える人たちを対象としたセミナー。参加無料",
-      "organizer": "水俣りんごの木",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=14&event=e2d5c4b0a2",
-      "source_label": "広報みなまた11月号（PDF 14ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-05T14:00",
-        "end": "2026-12-05T16:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "d95ed87ae6ce",
-      "title": "第９回 ISUIフェスティバル2026　開催します！",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "time_text": "10:00〜14:00",
-      "venue": "エコパーク水俣 ふるさと広場",
-      "summary": "福祉施設や地域グループによる出店、飲食ブース、手作り体験、ステージイベント、抽選会などが楽しめるイベント。くまモンも来場予定。",
-      "organizer": "水俣・芦北地域水俣病被害者等保健福祉ネットワーク",
-      "source_url": "https://www.go-minamata.jp/news-events/isui_fes2026.html",
-      "source_label": "みなまた観光物産協会",
-      "origin": "auto",
-      "category": "festival",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-05T10:00",
-        "end": "2026-12-05T14:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "222598d2186c",
-      "title": "英語会話テーブル",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "time_text": "14:00〜",
-      "venue": "市ふれあいセンター",
-      "summary": null,
-      "organizer": null,
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=0824fd5a7a",
-      "source_label": "広報みなまた12月号（PDF 8ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-05T14:00",
-        "end": "2026-12-05T15:00"
       }
     },
     {
