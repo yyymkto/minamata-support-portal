@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-04T19:58:45.998278+09:00",
+  "last_updated": "2026-12-08T16:29:33.038461+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "2d66cdbdeb27",
+      "title": "保育所・認定こども園（特定教育・保育施設）の利用について",
+      "audience_tags": [
+        "子育て・妊娠期"
+      ],
+      "topic_tags": [
+        "子育て",
+        "くらしの手続き"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市内の保育所や認定こども園の利用申し込みに関する案内です。入所基準や手続きの流れ、必要な書類などの詳細を確認できます。",
+      "target": "保育所・認定こども園の利用を検討している保護者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji003277/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-07",
+      "collected_at": "2026-12-08T16:29:27.188511+09:00",
+      "status": "active"
+    },
     {
       "id": "1a7ded04067a",
       "title": "スポーツコミッションみなまたロゴマーク募集に係る採用・入選作品の発表時期の変更について",
