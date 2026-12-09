@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ひごクラマルシェ〜クリスマスマーケット〜
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:m-d767a3f522@minamata-support-portal
+DTSTAMP:20261209T063239Z
+DTSTART:20261219T083000Z
+DTEND:20261219T120000Z
+SUMMARY:ひごクラマルシェ〜クリスマスマーケット〜
+LOCATION:ひごクラシックドライビングスクール
+CATEGORIES:マルシェ・物産
+DESCRIPTION:キッチンカー等が出店予定のクリスマスマーケ
+ ット。昭和レトロな浴衣や甚平等の和装での参加大歓
+ 迎。\n時間：17:30〜21:00\nみなまた くらしナビ（非公式
+ ）掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

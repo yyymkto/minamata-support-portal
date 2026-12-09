@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:木のクリスマスツリーづくり
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:m-1a55c1489f@minamata-support-portal
+DTSTAMP:20261209T063239Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:木のクリスマスツリーづくり
+LOCATION:みなまた木のおもちゃ館 きらら
+DESCRIPTION:ビーズやポンポンなど好きなパーツをつけて、
+ 世界に1つだけの木のツリーをつくる。完成後は地元の
+ 職人さんがレーザーで名入れ。料金は入館料のみ、先
+ 着140名。\n時間：10:00〜15:00\n申込不要、予約なしの当日
+ 参加。先着140名\nみなまた くらしナビ（非公式）掲載
+ 。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T12:10:20.815487+09:00",
+  "last_updated": "2026-12-09T15:32:39.124953+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -69,28 +69,6 @@
       }
     },
     {
-      "registration": "required",
-      "registration_deadline": "2026-12-07",
-      "registration_note": "いきいき健康課へ電話、または申し込みフォームから申し込み",
-      "id": "a6dcd2194d34",
-      "title": "65歳以上対象『歩き方教室』開催！",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "time_text": "10:00〜12:00",
-      "venue": "総合体育館 3階 会議室C",
-      "summary": "体に負担の少ない歩き方やストレッチ、筋トレ方法を学び、運動習慣づくりアプリやウォーキングを通じた地域見守り活動について紹介する教室。",
-      "organizer": "水俣市いきいき健康課",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034924/index.html",
-      "source_label": "水俣市",
-      "origin": "auto",
-      "category": "sports",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-08T10:00",
-        "end": "2026-12-08T12:00"
-      }
-    },
-    {
       "registration": null,
       "registration_deadline": null,
       "registration_note": null,
@@ -110,28 +88,6 @@
         "all_day": true,
         "start": "2026-12-08",
         "end": "2026-12-11"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": null,
-      "registration_note": "市こどもセンターへ電話で申し込み",
-      "id": "9da4a566a1d9",
-      "title": "育児講座「リトミック」",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "time_text": "10:30〜11:30",
-      "venue": "市こどもセンター",
-      "summary": "未就学児の親子を対象としたリトミック講座です",
-      "organizer": "市こどもセンター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=f26a4aa7de",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "kids",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-08T10:30",
-        "end": "2026-12-08T11:30"
       }
     },
     {
@@ -198,6 +154,28 @@
         "all_day": false,
         "start": "2026-12-12T11:30",
         "end": "2026-12-12T12:00"
+      }
+    },
+    {
+      "registration": "not_required",
+      "registration_deadline": null,
+      "registration_note": "予約なしの当日参加。先着140名",
+      "id": "m-1a55c1489f",
+      "title": "木のクリスマスツリーづくり",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "time_text": "10:00〜15:00",
+      "venue": "みなまた木のおもちゃ館 きらら",
+      "summary": "ビーズやポンポンなど好きなパーツをつけて、世界に1つだけの木のツリーをつくる。完成後は地元の職人さんがレーザーで名入れ。料金は入館料のみ、先着140名。",
+      "organizer": null,
+      "source_url": null,
+      "source_label": "詳細",
+      "origin": "manual",
+      "category": "other",
+      "calendar": {
+        "all_day": true,
+        "start": "2026-12-12",
+        "end": "2026-12-14"
       }
     },
     {
@@ -440,6 +418,28 @@
         "all_day": false,
         "start": "2026-12-19T10:00",
         "end": "2026-12-19T17:00"
+      }
+    },
+    {
+      "registration": null,
+      "registration_deadline": null,
+      "registration_note": null,
+      "id": "m-d767a3f522",
+      "title": "ひごクラマルシェ〜クリスマスマーケット〜",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time_text": "17:30〜21:00",
+      "venue": "ひごクラシックドライビングスクール",
+      "summary": "キッチンカー等が出店予定のクリスマスマーケット。昭和レトロな浴衣や甚平等の和装での参加大歓迎。",
+      "organizer": null,
+      "source_url": null,
+      "source_label": "詳細",
+      "origin": "manual",
+      "category": "market",
+      "calendar": {
+        "all_day": false,
+        "start": "2026-12-19T17:30",
+        "end": "2026-12-19T21:00"
       }
     },
     {
