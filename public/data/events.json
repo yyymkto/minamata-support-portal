@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T15:32:39.124953+09:00",
+  "last_updated": "2026-12-11T20:32:59.177504+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -66,28 +66,6 @@
         "all_day": true,
         "start": "2026-11-14",
         "end": "2026-11-15"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "60e8b50a2d76",
-      "title": "水俣市議会12月定例会（一般質問）",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-10",
-      "time_text": "09:30〜",
-      "venue": "市役所4階議場",
-      "summary": "水俣市議会12月定例会の一般質問が行われます。傍聴は誰でも可能です",
-      "organizer": "水俣市議会",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&event=9e1d3f01be",
-      "source_label": "広報みなまた12月号（PDF 5ページ）",
-      "origin": "koho",
-      "category": "other",
-      "calendar": {
-        "all_day": true,
-        "start": "2026-12-08",
-        "end": "2026-12-11"
       }
     },
     {
