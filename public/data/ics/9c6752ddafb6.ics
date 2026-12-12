@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:「グリーンスポーツみなまた2026ウィンターナ
+ イト」
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:9c6752ddafb6@minamata-support-portal
+DTSTAMP:20261212T114739Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+SUMMARY:「グリーンスポーツみなまた2026ウィンターナイト
+ 」
+LOCATION:グリーンスポーツみなまた
+CATEGORIES:スポーツ
+URL:https://www.city.minamata.lg.jp/kiji0034983/index.html
+DESCRIPTION:自然豊かな施設で、園内の片付けや枝拾い、ス
+ ポーツ体験、キャンプなどを楽しむイベント。家族で
+ 今年の思い出作りができます。\n時間：12月29日13:00〜12
+ 月30日13:00頃\n要申込、12/21締切、申し込みフォームから
+ 申し込み。定員10組程度、定員に達し次第締め切り\n主
+ 催：Mrs.GREEN SPORT\n詳細：https://www.city.minamata.lg.jp/kiji003498
+ 3/index.html\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

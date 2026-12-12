@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6590c806be25@minamata-support-portal
-DTSTAMP:20261211T113259Z
+DTSTAMP:20261212T114739Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:『FLYING DISC CLUB－2nd season－』水俣でディスクプレ
@@ -31,7 +31,7 @@ DESCRIPTION:アルティメット日本代表の丹波大士さんを講師
 END:VEVENT
 BEGIN:VEVENT
 UID:7ebc32104cd6@minamata-support-portal
-DTSTAMP:20261211T113259Z
+DTSTAMP:20261212T114739Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:ミズノビクトリークリニックin水俣
@@ -46,8 +46,27 @@ DESCRIPTION:水俣市軟式野球連盟が選抜する中学生を対象と
  。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:9c6752ddafb6@minamata-support-portal
+DTSTAMP:20261212T114739Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+SUMMARY:「グリーンスポーツみなまた2026ウィンターナイト
+ 」
+LOCATION:グリーンスポーツみなまた
+CATEGORIES:スポーツ
+URL:https://www.city.minamata.lg.jp/kiji0034983/index.html
+DESCRIPTION:自然豊かな施設で、園内の片付けや枝拾い、ス
+ ポーツ体験、キャンプなどを楽しむイベント。家族で
+ 今年の思い出作りができます。\n時間：12月29日13:00〜12
+ 月30日13:00頃\n要申込、12/21締切、申し込みフォームから
+ 申し込み。定員10組程度、定員に達し次第締め切り\n主
+ 催：Mrs.GREEN SPORT\n詳細：https://www.city.minamata.lg.jp/kiji003498
+ 3/index.html\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:0437ef0b1674@minamata-support-portal
-DTSTAMP:20261211T113259Z
+DTSTAMP:20261212T114739Z
 DTSTART:20270228T000000Z
 DTEND:20270228T010000Z
 SUMMARY:第3回ハートリンク水俣カップ　ミックスチームソ
@@ -65,7 +84,7 @@ DESCRIPTION:高校生以上を対象とした混合ダブルス団体戦の
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a55a25d489@minamata-support-portal
-DTSTAMP:20261211T113259Z
+DTSTAMP:20261212T114739Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270925
 SUMMARY:フライングディスク世界大会の開催決定！！

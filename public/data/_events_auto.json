@@ -959,6 +959,27 @@
         "registration_note": "チラシの二次元コードより申し込み。先着16チーム"
       }
     },
+    "https://www.city.minamata.lg.jp/kiji0034983/index.html": {
+      "is_event": true,
+      "checked_at": "2026-12-12T20:47:11.463739+09:00",
+      "schema": 2,
+      "event": {
+        "id": "9c6752ddafb6",
+        "title": "「グリーンスポーツみなまた2026ウィンターナイト」",
+        "start_date": "2026-12-29",
+        "end_date": "2026-12-30",
+        "time_text": "12月29日13:00〜12月30日13:00頃",
+        "venue": "グリーンスポーツみなまた",
+        "summary": "自然豊かな施設で、園内の片付けや枝拾い、スポーツ体験、キャンプなどを楽しむイベント。家族で今年の思い出作りができます。",
+        "organizer": "Mrs.GREEN SPORT",
+        "source_url": "https://www.city.minamata.lg.jp/kiji0034983/index.html",
+        "source_label": "水俣市",
+        "origin": "auto",
+        "registration": "required",
+        "registration_deadline": "2026-12-21",
+        "registration_note": "申し込みフォームから申し込み。定員10組程度、定員に達し次第締め切り"
+      }
+    },
     "https://www.go-minamata.jp/news-events/8th_wakocha_summit_minamata.html": {
       "is_event": true,
       "checked_at": "2026-11-04T11:02:28.448000+09:00",

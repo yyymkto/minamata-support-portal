@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T20:32:59.177504+09:00",
+  "last_updated": "2026-12-12T20:47:39.327159+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -857,6 +857,28 @@
       "calendar": {
         "all_day": true,
         "start": "2026-12-27",
+        "end": "2026-12-31"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2026-12-21",
+      "registration_note": "申し込みフォームから申し込み。定員10組程度、定員に達し次第締め切り",
+      "id": "9c6752ddafb6",
+      "title": "「グリーンスポーツみなまた2026ウィンターナイト」",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-30",
+      "time_text": "12月29日13:00〜12月30日13:00頃",
+      "venue": "グリーンスポーツみなまた",
+      "summary": "自然豊かな施設で、園内の片付けや枝拾い、スポーツ体験、キャンプなどを楽しむイベント。家族で今年の思い出作りができます。",
+      "organizer": "Mrs.GREEN SPORT",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034983/index.html",
+      "source_label": "水俣市",
+      "origin": "auto",
+      "category": "sports",
+      "calendar": {
+        "all_day": true,
+        "start": "2026-12-29",
         "end": "2026-12-31"
       }
     },

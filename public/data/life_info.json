@@ -1,7 +1,105 @@
 {
-  "last_updated": "2026-12-11T20:32:33.067062+09:00",
+  "last_updated": "2026-12-12T20:47:09.204868+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "73f140c73207",
+      "title": "今年度最後、１日限り!追加健診を実施します！",
+      "audience_tags": [
+        "現役世代",
+        "高齢者"
+      ],
+      "topic_tags": [
+        "健康・医療"
+      ],
+      "organization": "水俣市",
+      "summary": "今年度最後となる1日限りの追加健診が実施されます。自身の健康管理のため、未受診の方はこの機会にぜひ受診してください。",
+      "target": "今年度の健診をまだ受診していない方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034986/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-11",
+      "collected_at": "2026-12-12T20:46:26.144566+09:00",
+      "status": "active"
+    },
+    {
+      "id": "76c8384396d2",
+      "title": "令和8年度　年末年始のごみ収集及び受入れについて",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き",
+        "環境"
+      ],
+      "organization": "水俣市",
+      "summary": "令和8年度の年末年始におけるごみ収集日程およびごみ処理施設への持ち込み受入れについてのお知らせです。年末年始は収集日が通常と異なるため、事前に確認して計画的にごみ出しを行ってください。",
+      "target": "水俣市内の全住民",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0033144/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-11",
+      "collected_at": "2026-12-12T20:46:34.074179+09:00",
+      "status": "active"
+    },
+    {
+      "id": "6530398a113d",
+      "title": "使い捨てカイロの捨て方について",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き",
+        "環境"
+      ],
+      "organization": "水俣市",
+      "summary": "使い捨てカイロの適切な廃棄方法についての案内です。中身の成分や分別ルールを確認し、正しく処分してください。",
+      "target": "水俣市民全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kankyo/kiji0034982/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-11",
+      "collected_at": "2026-12-12T20:46:47.493082+09:00",
+      "status": "active"
+    },
+    {
+      "id": "9c6752ddafb6",
+      "title": "「グリーンスポーツみなまた2026ウィンターナイト」",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "グリーンスポーツみなまたにて開催される冬の夜のイベントです。詳細な開催内容や参加方法については、市の公式サイトをご確認ください。",
+      "target": "市民全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034983/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-09",
+      "collected_at": "2026-12-12T20:46:55.709733+09:00",
+      "status": "active"
+    },
+    {
+      "id": "c7af4790d1d5",
+      "title": "農畜産物生産資材価格高騰対策支援金を交付しています。",
+      "audience_tags": [
+        "事業者向け"
+      ],
+      "topic_tags": [
+        "産業・事業支援"
+      ],
+      "organization": "水俣市",
+      "summary": "肥料や飼料などの生産資材価格高騰の影響を受けている農畜産物生産者に対し、支援金を交付しています。詳細な対象要件や申請方法については、市の公式サイトを確認してください。",
+      "target": "市内で農畜産物を生産している事業者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034987/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-09",
+      "collected_at": "2026-12-12T20:47:03.872182+09:00",
+      "status": "active"
+    },
     {
       "id": "2d66cdbdeb27",
       "title": "保育所・認定こども園（特定教育・保育施設）の利用について",
