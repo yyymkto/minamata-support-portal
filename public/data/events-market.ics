@@ -9,61 +9,8 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d60c5259290f@minamata-support-portal
-DTSTAMP:20261212T114739Z
-DTSTART:20261211T235000Z
-DTEND:20261212T005000Z
-SUMMARY:水俣漁師市
-LOCATION:丸島漁港
-CATEGORIES:マルシェ・物産
-URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
- =8&event=67c446a2d6
-DESCRIPTION:時間：8:50〜\n詳細：https://www.city.minamata.lg.jp/kiji
- 0034974/3_4974_up_r8kcq17h.pdf#page=8&event=67c446a2d6\nみなまた く
- らしナビ（非公式）掲載。日時・内容は変わることが
- あります。
-END:VEVENT
-BEGIN:VEVENT
-UID:b6f144d4997c@minamata-support-portal
-DTSTAMP:20261212T114739Z
-DTSTART:20261212T070000Z
-DTEND:20261212T110000Z
-SUMMARY:県南地域の「おいしい」が集まるクリスマスマル
- シェ開催！
-LOCATION:水俣市湯の児海水浴場 駐車場
-CATEGORIES:マルシェ・物産
-URL:https://www.go-minamata.jp/news-events/r8_christmas_marche.html
-DESCRIPTION:県南地域のグルメや特産品、クリスマス限定メ
- ニューが楽しめるマルシェ。DJミュージックやイルミネ
- ーション点灯式、フィナーレには打ち上げ花火も実施
- されます。\n時間：16:00〜20:00\n申込不要、予約不要。無
- 料シャトルバスも運行\n主催：一般社団法人みなまた観
- 光物産協会\n詳細：https://www.go-minamata.jp/news-events/r8_christ
- mas_marche.html\nみなまた くらしナビ（非公式）掲載。日
- 時・内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
-UID:a70507846d0e@minamata-support-portal
-DTSTAMP:20261212T114739Z
-DTSTART:20261212T070000Z
-DTEND:20261212T110000Z
-SUMMARY:～県南地域の「おいしい」が集まる～ クリスマス
- マルシェを開催します！
-LOCATION:水俣市湯の児海水浴場 駐車場
-CATEGORIES:マルシェ・物産
-URL:https://www.city.minamata.lg.jp/kiji0034971/index.html
-DESCRIPTION:県南地域の食材を使ったグルメや特産品、クリ
- スマス限定メニューが楽しめるマルシェ。DJミュージッ
- クやイルミネーション点灯式、フィナーレには打ち上
- げ花火も実施されます。\n時間：16:00〜20:00\n申込不要、
- 予約不要。無料シャトルバスを運行\n主催：一般社団法
- 人みなまた観光物産協会\n詳細：https://www.city.minamata.lg.j
- p/kiji0034971/index.html\nみなまた くらしナビ（非公式）掲
- 載。日時・内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
 UID:529da9e4feb8@minamata-support-portal
-DTSTAMP:20261212T114739Z
+DTSTAMP:20261213T093050Z
 DTSTART:20261219T010000Z
 DTEND:20261219T080000Z
 SUMMARY:くまもと県南“いいもの”マルシェ in びぷれす 
@@ -80,7 +27,7 @@ DESCRIPTION:水俣・八代・人吉の特産品が熊本市上通商店街
 END:VEVENT
 BEGIN:VEVENT
 UID:m-d767a3f522@minamata-support-portal
-DTSTAMP:20261212T114739Z
+DTSTAMP:20261213T093050Z
 DTSTART:20261219T083000Z
 DTEND:20261219T120000Z
 SUMMARY:ひごクラマルシェ〜クリスマスマーケット〜
@@ -93,7 +40,7 @@ DESCRIPTION:キッチンカー等が出店予定のクリスマスマーケ
 END:VEVENT
 BEGIN:VEVENT
 UID:f16d90c0ddbb@minamata-support-portal
-DTSTAMP:20261212T114739Z
+DTSTAMP:20261213T093050Z
 DTSTART:20261222T010000Z
 DTEND:20261222T020000Z
 SUMMARY:市役所マルシェ
