@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T18:55:33.174673+09:00",
+  "last_updated": "2026-12-16T00:58:28.137921+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -69,28 +69,6 @@
       }
     },
     {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "8eed97f9e4b5",
-      "title": "水俣市議会12月定例会（委員会）",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-14",
-      "time_text": null,
-      "venue": "市役所4階委員会室",
-      "summary": "水俣市議会12月定例会の委員会が開催されます。傍聴は誰でも可能です",
-      "organizer": "水俣市議会",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=5&event=eb4f560ee4",
-      "source_label": "広報みなまた12月号（PDF 5ページ）",
-      "origin": "koho",
-      "category": "other",
-      "calendar": {
-        "all_day": true,
-        "start": "2026-12-11",
-        "end": "2026-12-15"
-      }
-    },
-    {
       "registration": "required",
       "registration_deadline": "2026-12-07",
       "registration_note": "窓口、電話、FAX、メールで申込。定員5〜10人程度",
@@ -110,28 +88,6 @@
         "all_day": true,
         "start": "2026-12-12",
         "end": "2026-12-13"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "466bda8ef125",
-      "title": "手工芸 de 脳トレ教室",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "time_text": "13:30〜",
-      "venue": "市ふれあいセンター",
-      "summary": "まん丸ペン立てを作る手工芸教室。参加無料",
-      "organizer": "市ふれあいセンター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=78242e92a3",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-14T13:30",
-        "end": "2026-12-14T14:30"
       }
     },
     {

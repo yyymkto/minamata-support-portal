@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T18:55:09.021376+09:00",
+  "last_updated": "2026-12-16T00:58:03.806714+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
     {
@@ -81,6 +81,25 @@
       "source_name": "水俣市 新着情報",
       "published_date": "2026-12-11",
       "collected_at": "2026-12-12T20:46:47.493082+09:00",
+      "status": "active"
+    },
+    {
+      "id": "4a8aca8f5a90",
+      "title": "中山間地域等直接支払交付金にかかる収支報告について（令和８年分）",
+      "audience_tags": [
+        "事業者向け"
+      ],
+      "topic_tags": [
+        "産業・事業支援"
+      ],
+      "organization": "水俣市",
+      "summary": "中山間地域等直接支払交付金を受給している対象者に対し、令和8年分の収支報告に関する手続きを案内しています。交付金の適正な執行のため、期限内に必要な報告を行ってください。",
+      "target": "中山間地域等直接支払交付金の交付対象者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034492/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-10",
+      "collected_at": "2026-12-16T00:57:57.889613+09:00",
       "status": "active"
     },
     {
