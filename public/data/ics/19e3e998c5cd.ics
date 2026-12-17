@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:市役所マルシェ　12月開催のお知らせ
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:19e3e998c5cd@minamata-support-portal
+DTSTAMP:20261217T020808Z
+DTSTART:20261222T010000Z
+DTEND:20261222T040000Z
+SUMMARY:市役所マルシェ　12月開催のお知らせ
+LOCATION:水俣市役所１階
+CATEGORIES:マルシェ・物産
+URL:https://www.go-minamata.jp/news-events/siyakusyo_marche_2026m12.html
+DESCRIPTION:クリスマスをテーマにしたマルシェ。弁当、惣
+ 菜、野菜、パン、ハンドメイド作品の販売やリラクゼ
+ ーションの出店があるほか、スタンプラリー形式のク
+ リスマス抽選会も実施されます。\n時間：10:00〜13:00\n主
+ 催：市役所マルシェ実行委員会\n詳細：https://www.go-minama
+ ta.jp/news-events/siyakusyo_marche_2026m12.html\nみなまた くらしナ
+ ビ（非公式）掲載。日時・内容は変わることがありま
+ す。
+END:VEVENT
+END:VCALENDAR

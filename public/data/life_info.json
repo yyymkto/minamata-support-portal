@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T00:58:03.806714+09:00",
+  "last_updated": "2026-12-17T11:07:27.171326+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
     {
@@ -4876,6 +4876,25 @@
       "source_name": "水俣市 防災サイトのお知らせ",
       "published_date": "2018-03-05",
       "collected_at": "2026-08-25T19:40:54.591827+09:00",
+      "status": "active"
+    },
+    {
+      "id": "19e3e998c5cd",
+      "title": "市役所マルシェ　12月開催のお知らせ",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "みなまた観光物産協会",
+      "summary": "水俣市役所にて12月にマルシェが開催されます。地元の特産品やグルメなどが楽しめるイベントです。",
+      "target": "水俣市民および来訪者",
+      "deadline": null,
+      "source_url": "https://www.go-minamata.jp/news-events/siyakusyo_marche_2026m12.html",
+      "source_name": "みなまた観光物産協会 イベント情報",
+      "published_date": null,
+      "collected_at": "2026-12-17T11:07:22.668151+09:00",
       "status": "active"
     },
     {

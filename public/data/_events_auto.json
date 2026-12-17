@@ -1350,6 +1350,27 @@
         "registration_note": null
       }
     },
+    "https://www.go-minamata.jp/news-events/siyakusyo_marche_2026m12.html": {
+      "is_event": true,
+      "checked_at": "2026-12-17T11:07:50.480597+09:00",
+      "schema": 2,
+      "event": {
+        "id": "19e3e998c5cd",
+        "title": "市役所マルシェ　12月開催のお知らせ",
+        "start_date": "2026-12-22",
+        "end_date": "2026-12-22",
+        "time_text": "10:00〜13:00",
+        "venue": "水俣市役所１階",
+        "summary": "クリスマスをテーマにしたマルシェ。弁当、惣菜、野菜、パン、ハンドメイド作品の販売やリラクゼーションの出店があるほか、スタンプラリー形式のクリスマス抽選会も実施されます。",
+        "organizer": "市役所マルシェ実行委員会",
+        "source_url": "https://www.go-minamata.jp/news-events/siyakusyo_marche_2026m12.html",
+        "source_label": "みなまた観光物産協会",
+        "origin": "auto",
+        "registration": null,
+        "registration_deadline": null,
+        "registration_note": null
+      }
+    },
     "https://www.go-minamata.jp/news-events/siyakusyo_marche_2026m9.html": {
       "is_event": true,
       "checked_at": "2026-09-21T23:51:09.091282+09:00",

@@ -9,29 +9,8 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6590c806be25@minamata-support-portal
-DTSTAMP:20261215T155828Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:『FLYING DISC CLUB－2nd season－』水俣でディスクプレ
- イヤーになろう！！（〜12/16）
-LOCATION:エコパーク水俣 潮騒の広場
-CATEGORIES:スポーツ
-URL:https://www.city.minamata.lg.jp/kiji0034920/index.html
-DESCRIPTION:アルティメット日本代表の丹波大士さんを講師
- に迎え、初心者でも楽しめるフライングディスク競技
- を学ぶ全6回の練習会。小学生以上が対象。\n時間：18:00
- 〜19:30\n期間：11/11〜12/16（開催日は元のページでご確認
- ください）\n一部要申込、各回2日前までに窓口または
- 電話(0966-62-7501)で受付。定員20名（先着順）、空きがあ
- れば当日参加可\n主催：エコパーク水俣管理事務所\n詳
- 細：https://www.city.minamata.lg.jp/kiji0034920/index.html\nみなまた
-  くらしナビ（非公式）掲載。日時・内容は変わること
- があります。
-END:VEVENT
-BEGIN:VEVENT
 UID:7ebc32104cd6@minamata-support-portal
-DTSTAMP:20261215T155828Z
+DTSTAMP:20261217T020808Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:ミズノビクトリークリニックin水俣
@@ -47,7 +26,7 @@ DESCRIPTION:水俣市軟式野球連盟が選抜する中学生を対象と
 END:VEVENT
 BEGIN:VEVENT
 UID:9c6752ddafb6@minamata-support-portal
-DTSTAMP:20261215T155828Z
+DTSTAMP:20261217T020808Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261231
 SUMMARY:「グリーンスポーツみなまた2026ウィンターナイト
@@ -66,7 +45,7 @@ DESCRIPTION:自然豊かな施設で、園内の片付けや枝拾い、ス
 END:VEVENT
 BEGIN:VEVENT
 UID:0437ef0b1674@minamata-support-portal
-DTSTAMP:20261215T155828Z
+DTSTAMP:20261217T020808Z
 DTSTART:20270228T000000Z
 DTEND:20270228T010000Z
 SUMMARY:第3回ハートリンク水俣カップ　ミックスチームソ
@@ -84,7 +63,7 @@ DESCRIPTION:高校生以上を対象とした混合ダブルス団体戦の
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a55a25d489@minamata-support-portal
-DTSTAMP:20261215T155828Z
+DTSTAMP:20261217T020808Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270925
 SUMMARY:フライングディスク世界大会の開催決定！！

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:529da9e4feb8@minamata-support-portal
-DTSTAMP:20261215T155828Z
+DTSTAMP:20261217T020808Z
 DTSTART:20261219T010000Z
 DTEND:20261219T080000Z
 SUMMARY:くまもと県南“いいもの”マルシェ in びぷれす 
@@ -27,7 +27,7 @@ DESCRIPTION:水俣・八代・人吉の特産品が熊本市上通商店街
 END:VEVENT
 BEGIN:VEVENT
 UID:m-d767a3f522@minamata-support-portal
-DTSTAMP:20261215T155828Z
+DTSTAMP:20261217T020808Z
 DTSTART:20261219T083000Z
 DTEND:20261219T120000Z
 SUMMARY:ひごクラマルシェ〜クリスマスマーケット〜
@@ -39,18 +39,21 @@ DESCRIPTION:キッチンカー等が出店予定のクリスマスマーケ
  ）掲載。日時・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:f16d90c0ddbb@minamata-support-portal
-DTSTAMP:20261215T155828Z
+UID:19e3e998c5cd@minamata-support-portal
+DTSTAMP:20261217T020808Z
 DTSTART:20261222T010000Z
-DTEND:20261222T020000Z
-SUMMARY:市役所マルシェ
-LOCATION:市役所1階市民交流フロア
+DTEND:20261222T040000Z
+SUMMARY:市役所マルシェ　12月開催のお知らせ
+LOCATION:水俣市役所１階
 CATEGORIES:マルシェ・物産
-URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
- =8&event=26477abe0f
-DESCRIPTION:時間：10:00〜\n詳細：https://www.city.minamata.lg.jp/kij
- i0034974/3_4974_up_r8kcq17h.pdf#page=8&event=26477abe0f\nみなまた く
- らしナビ（非公式）掲載。日時・内容は変わることが
- あります。
+URL:https://www.go-minamata.jp/news-events/siyakusyo_marche_2026m12.html
+DESCRIPTION:クリスマスをテーマにしたマルシェ。弁当、惣
+ 菜、野菜、パン、ハンドメイド作品の販売やリラクゼ
+ ーションの出店があるほか、スタンプラリー形式のク
+ リスマス抽選会も実施されます。\n時間：10:00〜13:00\n主
+ 催：市役所マルシェ実行委員会\n詳細：https://www.go-minama
+ ta.jp/news-events/siyakusyo_marche_2026m12.html\nみなまた くらしナ
+ ビ（非公式）掲載。日時・内容は変わることがありま
+ す。
 END:VEVENT
 END:VCALENDAR
