@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-17T11:08:08.378984+09:00",
+  "last_updated": "2026-12-18T10:18:17.008850+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
-    {
-      "registration": "required",
-      "registration_deadline": null,
-      "registration_note": "定員15人。電話で申込",
-      "id": "eeafc05084cd",
-      "title": "深堀ビートルズ講座",
-      "start_date": "2026-11-12",
-      "end_date": "2026-12-17",
-      "time_text": "19:00〜20:30",
-      "venue": "もやい館 2階ふれあい広場",
-      "summary": "ビートルズの映像と音源を楽しみながら語り合う講座。開催日：11/12、19、12/3、10、17",
-      "organizer": "もやい館",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034938/3_4938_up_vvmv7eo1.pdf#page=13&event=65970da7e1",
-      "source_label": "広報みなまた11月号（PDF 13ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": true,
-        "start": "2026-11-12",
-        "end": "2026-11-13"
-      }
-    },
     {
       "registration": null,
       "registration_deadline": null,
