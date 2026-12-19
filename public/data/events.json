@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:18:17.008850+09:00",
+  "last_updated": "2026-12-19T10:06:08.300007+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -44,50 +44,6 @@
         "all_day": true,
         "start": "2026-12-12",
         "end": "2026-12-13"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": null,
-      "registration_note": "市こどもセンターへ電話で申し込み",
-      "id": "f87cbc1a6fae",
-      "title": "ぴよぴよの日「クリスマス会」",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "time_text": "10:30〜12:00",
-      "venue": "市こどもセンター",
-      "summary": "未就学児の親子を対象としたクリスマス会です",
-      "organizer": "市こどもセンター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=dece4b189b",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "kids",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-18T10:30",
-        "end": "2026-12-18T12:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "b8d41bb485d6",
-      "title": "クノンボール貯筋運動＆クノンヨーガ教室",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "time_text": "13:30〜",
-      "venue": "市ふれあいセンター",
-      "summary": "参加料300円。水分補給用の飲み物とタオルを持参してください",
-      "organizer": "市ふれあいセンター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=a6a246f313",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-18T13:30",
-        "end": "2026-12-18T14:30"
       }
     },
     {

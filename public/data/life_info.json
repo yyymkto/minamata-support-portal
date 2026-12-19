@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-17T11:07:27.171326+09:00",
+  "last_updated": "2026-12-19T10:05:41.523929+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "1c2c03629609",
+      "title": "水俣市久木野ふるさとセンターの指定管理者募集について",
+      "audience_tags": [
+        "事業者向け"
+      ],
+      "topic_tags": [
+        "産業・事業支援",
+        "募集・相談"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市久木野ふるさとセンターの管理運営を行う指定管理者を募集しています。応募を検討される事業者は、募集要項を確認の上、所定の手続きを行ってください。",
+      "target": "指定管理者への応募を検討している法人または団体",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034993/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-18",
+      "collected_at": "2026-12-19T10:05:34.871737+09:00",
+      "status": "active"
+    },
     {
       "id": "da28e51898fe",
       "title": "令和８年熊本地震に伴う固定資産の代替資産特例および減免のご案内",
