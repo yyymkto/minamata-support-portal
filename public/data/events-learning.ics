@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1df9f10fa30f@minamata-support-portal
-DTSTAMP:20261219T010608Z
+DTSTAMP:20261220T003710Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:おれんじ講座「和紅茶教室」（〜3/13）
@@ -29,43 +29,8 @@ DESCRIPTION:和紅茶の淹れ方と茶葉の違いを学ぶ全4回の講
  ことがあります。
 END:VEVENT
 BEGIN:VEVENT
-UID:8c8ea900ca00@minamata-support-portal
-DTSTAMP:20261219T010608Z
-DTSTART:20261219T010000Z
-DTEND:20261219T020000Z
-SUMMARY:オリジナルしめ縄飾りワークショップ
-LOCATION:みなまた観光物産協会 喫茶スペース
-CATEGORIES:講座・体験
-URL:https://www.go-minamata.jp/news-events/r8-shimenawa.html
-DESCRIPTION:新年を迎える準備として、お花や飾りを組み合
- わせてオリジナルのしめ縄飾りを作るワークショップ
- 。第1部は親子、第2部は高校生以上が対象。\n時間：第1
- 部 10:00〜11:30、第2部 14:00〜15:30\n要申込、12/6締切、公式
- InstagramのDMまたは窓口にて申込。各部5組限定\n主催：（
- 一社）みなまた観光物産協会\n詳細：https://www.go-minamata.
- jp/news-events/r8-shimenawa.html\nみなまた くらしナビ（非公式
- ）掲載。日時・内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
-UID:3067d9ad0cf0@minamata-support-portal
-DTSTAMP:20261219T010608Z
-DTSTART:20261219T013000Z
-DTEND:20261219T023000Z
-SUMMARY:オリジナルキャンドルをつくろう
-LOCATION:市こどもセンター
-CATEGORIES:講座・体験
-URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
- =10&event=697e868ac4
-DESCRIPTION:どなたでも参加できるキャンドル作り体験です
- \n時間：10:30〜11:30\n要申込、市こどもセンターへ電話で
- 申し込み\n主催：市こどもセンター\n詳細：https://www.city
- .minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=697e868ac
- 4\nみなまた くらしナビ（非公式）掲載。日時・内容は
- 変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
 UID:8eab22389f04@minamata-support-portal
-DTSTAMP:20261219T010608Z
+DTSTAMP:20261220T003710Z
 DTSTART:20261220T010000Z
 DTEND:20261220T020000Z
 SUMMARY:水俣環境アカデミア「令和８年度第４回プログラ
@@ -85,7 +50,7 @@ DESCRIPTION:小中学生を対象としたプログラミング体験ワー
 END:VEVENT
 BEGIN:VEVENT
 UID:2cc3c687653c@minamata-support-portal
-DTSTAMP:20261219T010608Z
+DTSTAMP:20261220T003710Z
 DTSTART:20261221T080000Z
 DTEND:20261221T090000Z
 SUMMARY:英語会話テーブル
@@ -100,7 +65,7 @@ DESCRIPTION:時間：17:00〜\n詳細：https://www.city.minamata.lg.jp/kij
 END:VEVENT
 BEGIN:VEVENT
 UID:08941a04b851@minamata-support-portal
-DTSTAMP:20261219T010608Z
+DTSTAMP:20261220T003710Z
 DTSTART:20261225T013000Z
 DTEND:20261225T030000Z
 SUMMARY:お正月かざりをつくろう
@@ -117,7 +82,7 @@ DESCRIPTION:小学生を対象としたお正月飾り作り体験です\n
 END:VEVENT
 BEGIN:VEVENT
 UID:1ec14146533d@minamata-support-portal
-DTSTAMP:20261219T010608Z
+DTSTAMP:20261220T003710Z
 DTSTART:20270116T010000Z
 DTEND:20270116T030000Z
 SUMMARY:廃材を使ったエコ凧作り体験
@@ -134,7 +99,7 @@ DESCRIPTION:廃材を使ったエコ凧作り。晴天時は芝生広場で
 END:VEVENT
 BEGIN:VEVENT
 UID:8708618f1d0a@minamata-support-portal
-DTSTAMP:20261219T010608Z
+DTSTAMP:20261220T003710Z
 DTSTART:20270131T050000Z
 DTEND:20270131T061500Z
 SUMMARY:県環境センター来館100万人記念事業 実験体験ブー
