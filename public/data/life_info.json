@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-19T10:05:41.523929+09:00",
+  "last_updated": "2026-12-21T10:00:23.048967+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "4daf2f7dc337",
+      "title": "くまモンランド公式「くまモンスポット」ページ登録申請開始！",
+      "audience_tags": [
+        "事業者向け"
+      ],
+      "topic_tags": [
+        "産業・事業支援"
+      ],
+      "organization": "水俣市",
+      "summary": "くまモンランド公式「くまモンスポット」への登録申請受付が開始されました。市内の店舗や施設を登録することで、観光客へのPRや集客に活用できます。",
+      "target": "くまモンスポットへの登録を希望する市内事業者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034995/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-21",
+      "collected_at": "2026-12-21T10:00:15.666073+09:00",
+      "status": "active"
+    },
     {
       "id": "1c2c03629609",
       "title": "水俣市久木野ふるさとセンターの指定管理者募集について",
