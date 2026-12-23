@@ -110,6 +110,12 @@
         "registration_note": "アフタヌーンティーと茶席は事前予約制（先着順）。公式ホームページのリンクから申込"
       }
     },
+    "https://www.city.minamata.lg.jp/kiji0034034/index.html": {
+      "is_event": false,
+      "checked_at": "2026-12-23T11:01:47.853293+09:00",
+      "schema": 2,
+      "event": null
+    },
     "https://www.city.minamata.lg.jp/kiji0034197/index.html": {
       "is_event": false,
       "checked_at": "2026-09-21T23:46:06.158516+09:00",

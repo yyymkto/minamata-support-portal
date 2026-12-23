@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-21T10:00:23.048967+09:00",
+  "last_updated": "2026-12-23T11:01:45.914601+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "6e8faa12d9a9",
+      "title": "第54回市民駅伝競走大会＝参加チーム募集＝",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "第54回市民駅伝競走大会の参加チームを募集しています。健康づくりや地域交流の場として、ぜひチームを組んでご参加ください。",
+      "target": "水俣市民および市内に勤務・通学している方など",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034034/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-23T11:01:33.210797+09:00",
+      "status": "active"
+    },
+    {
+      "id": "0d232d8722fe",
+      "title": "年末年始も小児科医・産婦人科医・助産師にスマホで無料相談できます！",
+      "audience_tags": [
+        "子育て・妊娠期"
+      ],
+      "topic_tags": [
+        "子育て",
+        "健康・医療",
+        "募集・相談"
+      ],
+      "organization": "水俣市",
+      "summary": "年末年始の期間中、小児科医や産婦人科医、助産師にスマートフォンから無料で相談できるサービスを提供しています。急な体調不良や育児の不安がある際に利用可能です。",
+      "target": "妊娠中の方、および乳幼児から高校生までの子を持つ保護者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034998/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-22",
+      "collected_at": "2026-12-23T11:01:40.164827+09:00",
+      "status": "active"
+    },
     {
       "id": "4daf2f7dc337",
       "title": "くまモンランド公式「くまモンスポット」ページ登録申請開始！",
