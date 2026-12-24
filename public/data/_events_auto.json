@@ -986,6 +986,12 @@
         "registration_note": "申し込みフォームから申し込み。定員10組程度、定員に達し次第締め切り"
       }
     },
+    "https://www.city.minamata.lg.jp/kiji0035003/index.html": {
+      "is_event": false,
+      "checked_at": "2026-12-24T11:19:48.783171+09:00",
+      "schema": 2,
+      "event": null
+    },
     "https://www.go-minamata.jp/news-events/8th_wakocha_summit_minamata.html": {
       "is_event": true,
       "checked_at": "2026-11-04T11:02:28.448000+09:00",

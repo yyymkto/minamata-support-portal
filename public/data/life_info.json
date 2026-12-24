@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T11:01:45.914601+09:00",
+  "last_updated": "2026-12-24T11:19:45.839066+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
     {
@@ -19,6 +19,66 @@
       "source_name": "水俣市 新着情報",
       "published_date": "2026-12-23",
       "collected_at": "2026-12-23T11:01:33.210797+09:00",
+      "status": "active"
+    },
+    {
+      "id": "d62ff42c91f6",
+      "title": "フライングディスク世界大会に出場しよう！",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "フライングディスク世界大会への出場を呼びかける情報です。詳細は市のスポーツサイトにて確認できます。",
+      "target": "フライングディスク競技に関心のある方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035003/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-24T11:19:24.957135+09:00",
+      "status": "active"
+    },
+    {
+      "id": "0224216ba599",
+      "title": "「いきいき健康食育の日」幼児のおやつ（間食）について",
+      "audience_tags": [
+        "子育て・妊娠期"
+      ],
+      "topic_tags": [
+        "子育て",
+        "健康・医療"
+      ],
+      "organization": "水俣市",
+      "summary": "幼児期におけるおやつの役割や、栄養補給としての間食の考え方について解説しています。健康的な食習慣を身につけるための具体的なアドバイスが掲載されています。",
+      "target": "幼児を持つ保護者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034977/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-24T11:19:32.022785+09:00",
+      "status": "active"
+    },
+    {
+      "id": "09c6ab499f0f",
+      "title": "水俣市食育カレンダーを作成しました",
+      "audience_tags": [
+        "子育て・妊娠期",
+        "全世代"
+      ],
+      "topic_tags": [
+        "子育て",
+        "健康・医療"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市が食育カレンダーを作成しました。日々の食生活を見直し、健康的な食習慣を身につけるための情報が掲載されています。",
+      "target": "水俣市民全般（特に食育に関心のある方や子育て世帯）",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034994/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-24T11:19:39.294168+09:00",
       "status": "active"
     },
     {
