@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:女子ソフトボール元日本代表監督『宇津木妙
+ 子さん』がやってくる！
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7a6066a83c0e@minamata-support-portal
+DTSTAMP:20261225T021815Z
+DTSTART:20270220T053000Z
+DTEND:20270220T093000Z
+SUMMARY:女子ソフトボール元日本代表監督『宇津木妙子さ
+ ん』がやってくる！
+LOCATION:エコパーク水俣ソフトボール場、水俣市もやい館
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034978/index.html
+DESCRIPTION:女子ソフトボール元日本代表監督・宇津木妙子
+ 氏による高速ノック体験会と講演会「夢の実現～努力
+ は裏切らない～」を開催。体験会は小中学生・高校生
+ 以上が対象、講演会は制限なし。\n時間：14:30〜18:30\n要
+ 申込、2/5締切、市役所スポーツ推進課へFAX、メール、
+ または申込フォームより提出。先着順\n主催：水俣市\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034978/index.html\nみなま
+ た くらしナビ（非公式）掲載。日時・内容は変わるこ
+ とがあります。
+END:VEVENT
+END:VCALENDAR

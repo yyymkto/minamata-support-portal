@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T11:02:15.426989+09:00",
+  "last_updated": "2026-12-25T11:18:15.633431+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -66,28 +66,6 @@
         "all_day": true,
         "start": "2026-12-23",
         "end": "2026-12-24"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": null,
-      "registration_note": "市こどもセンターへ電話で申し込み",
-      "id": "235538ceedef",
-      "title": "たまひよ",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "time_text": "14:00〜15:00",
-      "venue": "市こどもセンター",
-      "summary": "妊婦さんや1歳前後の親子を対象とした交流会です",
-      "organizer": "市こどもセンター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=19abb523c4",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "kids",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-24T14:00",
-        "end": "2026-12-24T15:00"
       }
     },
     {
@@ -440,6 +418,28 @@
         "all_day": false,
         "start": "2027-01-31T10:00",
         "end": "2027-01-31T12:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2027-02-05",
+      "registration_note": "市役所スポーツ推進課へFAX、メール、または申込フォームより提出。先着順",
+      "id": "7a6066a83c0e",
+      "title": "女子ソフトボール元日本代表監督『宇津木妙子さん』がやってくる！",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "time_text": "14:30〜18:30",
+      "venue": "エコパーク水俣ソフトボール場、水俣市もやい館",
+      "summary": "女子ソフトボール元日本代表監督・宇津木妙子氏による高速ノック体験会と講演会「夢の実現～努力は裏切らない～」を開催。体験会は小中学生・高校生以上が対象、講演会は制限なし。",
+      "organizer": "水俣市",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034978/index.html",
+      "source_label": "水俣市",
+      "origin": "auto",
+      "category": "learning",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-02-20T14:30",
+        "end": "2027-02-20T18:30"
       }
     },
     {

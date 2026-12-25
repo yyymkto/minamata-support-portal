@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-24T11:19:45.839066+09:00",
+  "last_updated": "2026-12-25T11:17:42.845179+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "7a6066a83c0e",
+      "title": "女子ソフトボール元日本代表監督『宇津木妙子さん』がやってくる！",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "女子ソフトボール元日本代表監督の宇津木妙子さんを招いたイベントが開催されます。スポーツを通じた交流や指導が期待される内容です。",
+      "target": "スポーツに関心のある市民全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034978/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-25",
+      "collected_at": "2026-12-25T11:17:16.579734+09:00",
+      "status": "active"
+    },
+    {
+      "id": "e1ea1da0e49d",
+      "title": "令和8年度水俣市役所関係施設年末年始の業務案内",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き",
+        "施設案内"
+      ],
+      "organization": "水俣市",
+      "summary": "令和8年度の年末年始における水俣市役所および関係施設の業務案内です。閉庁期間や窓口業務の変更について確認できます。",
+      "target": "水俣市民および関係施設利用者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035009/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-25",
+      "collected_at": "2026-12-25T11:17:23.602289+09:00",
+      "status": "active"
+    },
+    {
+      "id": "55e58a60a248",
+      "title": "放課後学童クラブ用連絡アプリ（hugmo）における情報漏洩の可能性について",
+      "audience_tags": [
+        "子育て・妊娠期"
+      ],
+      "topic_tags": [
+        "子育て",
+        "くらしの手続き"
+      ],
+      "organization": "水俣市",
+      "summary": "放課後学童クラブで利用している連絡アプリ「hugmo」において、情報漏洩の可能性があることが判明しました。対象となる保護者の方は、市からの案内に従って対応してください。",
+      "target": "放課後学童クラブ用連絡アプリ（hugmo）を利用している保護者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035004/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-24",
+      "collected_at": "2026-12-25T11:17:29.966873+09:00",
+      "status": "active"
+    },
+    {
+      "id": "94c78ea55074",
+      "title": "こどもに係る国民健康保険税の均等割額の減免について",
+      "audience_tags": [
+        "子育て・妊娠期",
+        "現役世代"
+      ],
+      "topic_tags": [
+        "子育て",
+        "税金・年金"
+      ],
+      "organization": "水俣市",
+      "summary": "子育て世帯の経済的負担軽減のため、国民健康保険税の均等割額が減免される制度です。対象となる世帯や減免内容の詳細については、市のホームページを確認してください。",
+      "target": "国民健康保険に加入している子育て世帯",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035005/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-24",
+      "collected_at": "2026-12-25T11:17:37.083723+09:00",
+      "status": "active"
+    },
     {
       "id": "6e8faa12d9a9",
       "title": "第54回市民駅伝競走大会＝参加チーム募集＝",

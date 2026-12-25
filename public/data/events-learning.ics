@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1df9f10fa30f@minamata-support-portal
-DTSTAMP:20261223T020215Z
+DTSTAMP:20261225T021815Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:おれんじ講座「和紅茶教室」（〜3/13）
@@ -30,7 +30,7 @@ DESCRIPTION:和紅茶の淹れ方と茶葉の違いを学ぶ全4回の講
 END:VEVENT
 BEGIN:VEVENT
 UID:08941a04b851@minamata-support-portal
-DTSTAMP:20261223T020215Z
+DTSTAMP:20261225T021815Z
 DTSTART:20261225T013000Z
 DTEND:20261225T030000Z
 SUMMARY:お正月かざりをつくろう
@@ -47,7 +47,7 @@ DESCRIPTION:小学生を対象としたお正月飾り作り体験です\n
 END:VEVENT
 BEGIN:VEVENT
 UID:1ec14146533d@minamata-support-portal
-DTSTAMP:20261223T020215Z
+DTSTAMP:20261225T021815Z
 DTSTART:20270116T010000Z
 DTEND:20270116T030000Z
 SUMMARY:廃材を使ったエコ凧作り体験
@@ -64,7 +64,7 @@ DESCRIPTION:廃材を使ったエコ凧作り。晴天時は芝生広場で
 END:VEVENT
 BEGIN:VEVENT
 UID:8708618f1d0a@minamata-support-portal
-DTSTAMP:20261223T020215Z
+DTSTAMP:20261225T021815Z
 DTSTART:20270131T050000Z
 DTEND:20270131T061500Z
 SUMMARY:県環境センター来館100万人記念事業 実験体験ブー
@@ -78,5 +78,25 @@ DESCRIPTION:実験体験ブース。参加無料\n時間：14:00〜15:15\n
  iji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=8f289e2512\nみなまた 
  くらしナビ（非公式）掲載。日時・内容は変わること
  があります。
+END:VEVENT
+BEGIN:VEVENT
+UID:7a6066a83c0e@minamata-support-portal
+DTSTAMP:20261225T021815Z
+DTSTART:20270220T053000Z
+DTEND:20270220T093000Z
+SUMMARY:女子ソフトボール元日本代表監督『宇津木妙子さ
+ ん』がやってくる！
+LOCATION:エコパーク水俣ソフトボール場、水俣市もやい館
+CATEGORIES:講座・体験
+URL:https://www.city.minamata.lg.jp/kiji0034978/index.html
+DESCRIPTION:女子ソフトボール元日本代表監督・宇津木妙子
+ 氏による高速ノック体験会と講演会「夢の実現～努力
+ は裏切らない～」を開催。体験会は小中学生・高校生
+ 以上が対象、講演会は制限なし。\n時間：14:30〜18:30\n要
+ 申込、2/5締切、市役所スポーツ推進課へFAX、メール、
+ または申込フォームより提出。先着順\n主催：水俣市\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034978/index.html\nみなま
+ た くらしナビ（非公式）掲載。日時・内容は変わるこ
+ とがあります。
 END:VEVENT
 END:VCALENDAR

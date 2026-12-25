@@ -9,25 +9,8 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:235538ceedef@minamata-support-portal
-DTSTAMP:20261223T020215Z
-DTSTART:20261224T050000Z
-DTEND:20261224T060000Z
-SUMMARY:たまひよ
-LOCATION:市こどもセンター
-CATEGORIES:子育て・こども
-URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
- =10&event=19abb523c4
-DESCRIPTION:妊婦さんや1歳前後の親子を対象とした交流会
- です\n時間：14:00〜15:00\n要申込、市こどもセンターへ電
- 話で申し込み\n主催：市こどもセンター\n詳細：https://ww
- w.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=19a
- bb523c4\nみなまた くらしナビ（非公式）掲載。日時・内
- 容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
 UID:4df7800db011@minamata-support-portal
-DTSTAMP:20261223T020215Z
+DTSTAMP:20261225T021815Z
 DTSTART:20261226T010000Z
 DTEND:20261226T020000Z
 SUMMARY:ヒカリトコカゲ「らぶりー（マタニティクラス）
@@ -43,7 +26,7 @@ DESCRIPTION:時間：10:00〜\n主催：ヒカリトコカゲ\n詳細：htt
 END:VEVENT
 BEGIN:VEVENT
 UID:598e0d82ba93@minamata-support-portal
-DTSTAMP:20261223T020215Z
+DTSTAMP:20261225T021815Z
 DTSTART:20261226T020000Z
 DTEND:20261226T040000Z
 SUMMARY:地域・子ども食堂「水俣すまいる食堂」
