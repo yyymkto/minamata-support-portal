@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4df7800db011@minamata-support-portal
-DTSTAMP:20261225T021815Z
+DTSTAMP:20261226T020818Z
 DTSTART:20261226T010000Z
 DTEND:20261226T020000Z
 SUMMARY:ヒカリトコカゲ「らぶりー（マタニティクラス）
@@ -26,7 +26,7 @@ DESCRIPTION:時間：10:00〜\n主催：ヒカリトコカゲ\n詳細：htt
 END:VEVENT
 BEGIN:VEVENT
 UID:598e0d82ba93@minamata-support-portal
-DTSTAMP:20261225T021815Z
+DTSTAMP:20261226T020818Z
 DTSTART:20261226T020000Z
 DTEND:20261226T040000Z
 SUMMARY:地域・子ども食堂「水俣すまいる食堂」
@@ -39,5 +39,22 @@ DESCRIPTION:1日遅れのクリスマスランチ会食。参加無料\n時
  //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event
  =5f08d0c158\nみなまた くらしナビ（非公式）掲載。日時・
  内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:m-fb75683101@minamata-support-portal
+DTSTAMP:20261226T020818Z
+DTSTART:20270124T010000Z
+DTEND:20270124T070000Z
+SUMMARY:DISC PARK
+LOCATION:エコパーク水俣 陸上競技場・多目的グラウンド
+CATEGORIES:子育て・こども
+URL:https://www.instagram.com/p/Dg6boEKkoBk/
+DESCRIPTION:9種類のディスクスポーツを体験できるイベン
+ ト。子どもから大人まで対象。参加費は1人500円で1日遊
+ び放題。雨天中止。受付は会場内の本部テント。\n時間
+ ：10:00〜16:00\n申込不要、当日、会場内の本部テントで
+ 受付\n詳細：https://www.instagram.com/p/Dg6boEKkoBk/\nみなまた 
+ くらしナビ（非公式）掲載。日時・内容は変わること
+ があります。
 END:VEVENT
 END:VCALENDAR

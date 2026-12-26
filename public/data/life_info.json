@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T11:17:42.845179+09:00",
+  "last_updated": "2026-12-26T11:07:51.789644+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
     {
@@ -39,6 +39,63 @@
       "source_name": "水俣市 新着情報",
       "published_date": "2026-12-25",
       "collected_at": "2026-12-25T11:17:23.602289+09:00",
+      "status": "active"
+    },
+    {
+      "id": "e9a28d245260",
+      "title": "ふるさと納税関連業務委託事業者への不正アクセスについて",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市のふるさと納税関連業務を委託している事業者において、不正アクセスによる個人情報の漏洩の可能性がある事案が発生しました。対象となる寄附者には順次連絡が行われますので、不審な連絡等にご注意ください。",
+      "target": "水俣市へふるさと納税を行った方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035015/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-25",
+      "collected_at": "2026-12-26T11:07:26.380187+09:00",
+      "status": "active"
+    },
+    {
+      "id": "359e736a62ae",
+      "title": "１２月２６日から２７日にかけて大雪となるおそれがあります",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "防災・災害"
+      ],
+      "organization": "水俣市",
+      "summary": "12月26日から27日にかけて大雪となる予報が出ています。積雪や路面の凍結による交通障害に注意し、最新の気象情報に留意してください。",
+      "target": "水俣市民全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035014/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-25",
+      "collected_at": "2026-12-26T11:07:33.900417+09:00",
+      "status": "active"
+    },
+    {
+      "id": "6b7c970bef89",
+      "title": "【お知らせ】マイナポータルを利用したオンライン申請の一時停止について",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "くらしの手続き"
+      ],
+      "organization": "水俣市",
+      "summary": "マイナポータルを利用したオンライン申請サービスが、システムメンテナンス等の影響により一時停止されます。申請を予定されている方は、停止期間を避けて手続きを行うようご注意ください。",
+      "target": "マイナポータルを利用してオンライン申請を行う全住民",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035010/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-25",
+      "collected_at": "2026-12-26T11:07:45.656086+09:00",
       "status": "active"
     },
     {

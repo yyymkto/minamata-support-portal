@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:水俣病公式確認70年シンポジウム「水俣から未
+ 来へ―過去に学び、今に向き合い、次世代へつなぐ」
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:m-8739f92b54@minamata-support-portal
+DTSTAMP:20261226T020818Z
+DTSTART:20270131T010000Z
+DTEND:20270131T063000Z
+SUMMARY:水俣病公式確認70年シンポジウム「水俣から未来
+ へ―過去に学び、今に向き合い、次世代へつなぐ」
+LOCATION:水俣市総合もやい直しセンター
+URL:https://www.instagram.com/p/DhHuN6uAFwt/
+DESCRIPTION:水俣病の経験と教訓を次世代へつなぐシンポジ
+ ウム。午前は語り部による講話、午後は患者・研究者
+ ・博物館関係者・高校生などによるパネルディスカッ
+ ション。参加費無料。\n時間：10:00〜15:30\n要申込、投稿
+ 画像のQRコードから\n詳細：https://www.instagram.com/p/DhHuN6uAF
+ wt/\nみなまた くらしナビ（非公式）掲載。日時・内容
+ は変わることがあります。
+END:VEVENT
+END:VCALENDAR

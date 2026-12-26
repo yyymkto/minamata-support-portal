@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T11:18:15.633431+09:00",
+  "last_updated": "2026-12-26T11:08:18.964004+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -66,28 +66,6 @@
         "all_day": true,
         "start": "2026-12-23",
         "end": "2026-12-24"
-      }
-    },
-    {
-      "registration": "required",
-      "registration_deadline": null,
-      "registration_note": "市こどもセンターへ電話で申し込み",
-      "id": "08941a04b851",
-      "title": "お正月かざりをつくろう",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "time_text": "10:30〜12:00",
-      "venue": "市こどもセンター",
-      "summary": "小学生を対象としたお正月飾り作り体験です",
-      "organizer": "市こどもセンター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=51261d72f9",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "learning",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-25T10:30",
-        "end": "2026-12-25T12:00"
       }
     },
     {
@@ -355,6 +333,28 @@
       }
     },
     {
+      "registration": "not_required",
+      "registration_deadline": null,
+      "registration_note": "当日、会場内の本部テントで受付",
+      "id": "m-fb75683101",
+      "title": "DISC PARK",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "time_text": "10:00〜16:00",
+      "venue": "エコパーク水俣 陸上競技場・多目的グラウンド",
+      "summary": "9種類のディスクスポーツを体験できるイベント。子どもから大人まで対象。参加費は1人500円で1日遊び放題。雨天中止。受付は会場内の本部テント。",
+      "organizer": null,
+      "source_url": "https://www.instagram.com/p/Dg6boEKkoBk/",
+      "source_label": "Instagram",
+      "origin": "manual",
+      "category": "kids",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-01-24T10:00",
+        "end": "2027-01-24T16:00"
+      }
+    },
+    {
       "registration": "required",
       "registration_deadline": null,
       "registration_note": "チケット販売店で購入",
@@ -374,6 +374,28 @@
         "all_day": false,
         "start": "2027-01-24T14:00",
         "end": "2027-01-24T15:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": null,
+      "registration_note": "投稿画像のQRコードから",
+      "id": "m-8739f92b54",
+      "title": "水俣病公式確認70年シンポジウム「水俣から未来へ―過去に学び、今に向き合い、次世代へつなぐ」",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "time_text": "10:00〜15:30",
+      "venue": "水俣市総合もやい直しセンター",
+      "summary": "水俣病の経験と教訓を次世代へつなぐシンポジウム。午前は語り部による講話、午後は患者・研究者・博物館関係者・高校生などによるパネルディスカッション。参加費無料。",
+      "organizer": null,
+      "source_url": "https://www.instagram.com/p/DhHuN6uAFwt/",
+      "source_label": "Instagram",
+      "origin": "manual",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-01-31T10:00",
+        "end": "2027-01-31T15:30"
       }
     },
     {

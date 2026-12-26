@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DISC PARK
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:m-fb75683101@minamata-support-portal
+DTSTAMP:20261226T020818Z
+DTSTART:20270124T010000Z
+DTEND:20270124T070000Z
+SUMMARY:DISC PARK
+LOCATION:エコパーク水俣 陸上競技場・多目的グラウンド
+CATEGORIES:子育て・こども
+URL:https://www.instagram.com/p/Dg6boEKkoBk/
+DESCRIPTION:9種類のディスクスポーツを体験できるイベン
+ ト。子どもから大人まで対象。参加費は1人500円で1日遊
+ び放題。雨天中止。受付は会場内の本部テント。\n時間
+ ：10:00〜16:00\n申込不要、当日、会場内の本部テントで
+ 受付\n詳細：https://www.instagram.com/p/Dg6boEKkoBk/\nみなまた 
+ くらしナビ（非公式）掲載。日時・内容は変わること
+ があります。
+END:VEVENT
+END:VCALENDAR
