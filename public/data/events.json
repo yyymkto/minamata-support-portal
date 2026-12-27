@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T11:08:18.964004+09:00",
+  "last_updated": "2026-12-27T10:18:01.970326+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -66,72 +66,6 @@
         "all_day": true,
         "start": "2026-12-23",
         "end": "2026-12-24"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "afd7012beeb1",
-      "title": "クリスマス無料上映会",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "time_text": "10:00〜",
-      "venue": "もやい館 3 階もやいホール",
-      "summary": "映画「免許返納」の上映会。飲食物の持ち込み可能です。定員100人",
-      "organizer": "もやい館",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=2fdfd278fb",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "other",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-26T10:00",
-        "end": "2026-12-26T11:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "4df7800db011",
-      "title": "ヒカリトコカゲ「らぶりー（マタニティクラス）」",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "time_text": "10:00〜",
-      "venue": "M’ｓシティ5階",
-      "summary": null,
-      "organizer": "ヒカリトコカゲ",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&event=1359c79161",
-      "source_label": "広報みなまた12月号（PDF 8ページ）",
-      "origin": "koho",
-      "category": "kids",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-26T10:00",
-        "end": "2026-12-26T11:00"
-      }
-    },
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "598e0d82ba93",
-      "title": "地域・子ども食堂「水俣すまいる食堂」",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "time_text": "11:00〜13:00",
-      "venue": "市ふれあいセンター",
-      "summary": "1日遅れのクリスマスランチ会食。参加無料",
-      "organizer": "市ふれあいセンター",
-      "source_url": "https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event=5f08d0c158",
-      "source_label": "広報みなまた12月号（PDF 10ページ）",
-      "origin": "koho",
-      "category": "kids",
-      "calendar": {
-        "all_day": false,
-        "start": "2026-12-26T11:00",
-        "end": "2026-12-26T13:00"
       }
     },
     {

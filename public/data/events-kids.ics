@@ -9,40 +9,8 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:4df7800db011@minamata-support-portal
-DTSTAMP:20261226T020818Z
-DTSTART:20261226T010000Z
-DTEND:20261226T020000Z
-SUMMARY:ヒカリトコカゲ「らぶりー（マタニティクラス）
- 」
-LOCATION:M’ｓシティ5階
-CATEGORIES:子育て・こども
-URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
- =8&event=1359c79161
-DESCRIPTION:時間：10:00〜\n主催：ヒカリトコカゲ\n詳細：htt
- ps://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=8&eve
- nt=1359c79161\nみなまた くらしナビ（非公式）掲載。日時
- ・内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
-UID:598e0d82ba93@minamata-support-portal
-DTSTAMP:20261226T020818Z
-DTSTART:20261226T020000Z
-DTEND:20261226T040000Z
-SUMMARY:地域・子ども食堂「水俣すまいる食堂」
-LOCATION:市ふれあいセンター
-CATEGORIES:子育て・こども
-URL:https://www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page
- =10&event=5f08d0c158
-DESCRIPTION:1日遅れのクリスマスランチ会食。参加無料\n時
- 間：11:00〜13:00\n主催：市ふれあいセンター\n詳細：https:
- //www.city.minamata.lg.jp/kiji0034974/3_4974_up_r8kcq17h.pdf#page=10&event
- =5f08d0c158\nみなまた くらしナビ（非公式）掲載。日時・
- 内容は変わることがあります。
-END:VEVENT
-BEGIN:VEVENT
 UID:m-fb75683101@minamata-support-portal
-DTSTAMP:20261226T020818Z
+DTSTAMP:20261227T011801Z
 DTSTART:20270124T010000Z
 DTEND:20270124T070000Z
 SUMMARY:DISC PARK
