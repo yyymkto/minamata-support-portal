@@ -1007,6 +1007,48 @@
         "registration_note": "申し込みフォームから申し込み。定員10組程度、定員に達し次第締め切り"
       }
     },
+    "https://www.city.minamata.lg.jp/kiji0034989/index.html": {
+      "is_event": true,
+      "checked_at": "2026-12-28T10:59:07.342390+09:00",
+      "schema": 2,
+      "event": {
+        "id": "1cf9d151e99b",
+        "title": "第13回ニュースポーツ交流大会（モルック大会）を開催します！",
+        "start_date": "2027-02-13",
+        "end_date": "2027-02-13",
+        "time_text": "09:00〜",
+        "venue": "水俣市立総合体育館 大アリーナ",
+        "summary": "誰でも気軽に楽しめるニュースポーツ「モルック」の交流大会。1チーム2〜4名で参加し、優勝を目指して盛り上がります。",
+        "organizer": "水俣市（スポーツ推進課）",
+        "source_url": "https://www.city.minamata.lg.jp/kiji0034989/index.html",
+        "source_label": "水俣市",
+        "origin": "auto",
+        "registration": "required",
+        "registration_deadline": "2027-01-29",
+        "registration_note": "参加申込書をスポーツ推進課へメールまたはFAXで提出。先着24チーム"
+      }
+    },
+    "https://www.city.minamata.lg.jp/kiji0034991/index.html": {
+      "is_event": true,
+      "checked_at": "2026-12-28T10:59:14.187514+09:00",
+      "schema": 2,
+      "event": {
+        "id": "2ae37e947267",
+        "title": "文化財研修会開催のお知らせ",
+        "start_date": "2027-02-18",
+        "end_date": "2027-02-18",
+        "time_text": "13:30〜15:30",
+        "venue": "水俣環境アカデミア　セミナー室3",
+        "summary": "水俣市の野生動植物の現状と生物多様性保全の方向性について、専門家が解説する研修会。",
+        "organizer": "熊本県文化財保護協会",
+        "source_url": "https://www.city.minamata.lg.jp/kiji0034991/index.html",
+        "source_label": "水俣市",
+        "origin": "auto",
+        "registration": "required",
+        "registration_deadline": "2027-02-10",
+        "registration_note": "電話・FAX・窓口・メールで氏名・人数・住所・電話番号を連絡。定員になり次第締切"
+      }
+    },
     "https://www.city.minamata.lg.jp/kiji0035003/index.html": {
       "is_event": false,
       "checked_at": "2026-12-24T11:19:48.783171+09:00",

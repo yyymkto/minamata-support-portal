@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:18:01.970326+09:00",
+  "last_updated": "2026-12-28T10:59:42.843680+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
     {
@@ -180,6 +180,28 @@
     },
     {
       "registration": "required",
+      "registration_deadline": "2027-01-08",
+      "registration_note": "InstagramのDM、または電話 0966-63-1828",
+      "id": "m-ed314d74be",
+      "title": "お正月遊び（1月の子育て支援）",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time_text": null,
+      "venue": "中央保育園西方寺認定こども園（水俣市古城2-7-7）",
+      "summary": "中央保育園西方寺認定こども園の1月の子育て支援の催し。",
+      "organizer": "中央保育園西方寺認定こども園",
+      "source_url": "https://www.instagram.com/p/DhRnKJcmre4/",
+      "source_label": "Instagram",
+      "origin": "manual",
+      "category": "kids",
+      "calendar": {
+        "all_day": true,
+        "start": "2027-01-13",
+        "end": "2027-01-14"
+      }
+    },
+    {
+      "registration": "required",
       "registration_deadline": "2027-01-04",
       "registration_note": "申込フォームから申し込み",
       "id": "1ec14146533d",
@@ -312,6 +334,28 @@
     },
     {
       "registration": "required",
+      "registration_deadline": "2027-01-22",
+      "registration_note": "InstagramのDM、または電話 0966-63-1828",
+      "id": "m-5191e13c24",
+      "title": "おしゃべり広場（1月の子育て支援）",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time_text": null,
+      "venue": "中央保育園西方寺認定こども園（水俣市古城2-7-7）",
+      "summary": "中央保育園西方寺認定こども園の1月の子育て支援の催し。",
+      "organizer": "中央保育園西方寺認定こども園",
+      "source_url": "https://www.instagram.com/p/DhRnKJcmre4/",
+      "source_label": "Instagram",
+      "origin": "manual",
+      "category": "kids",
+      "calendar": {
+        "all_day": true,
+        "start": "2027-01-27",
+        "end": "2027-01-28"
+      }
+    },
+    {
+      "registration": "required",
       "registration_deadline": null,
       "registration_note": "投稿画像のQRコードから",
       "id": "m-8739f92b54",
@@ -374,6 +418,50 @@
         "all_day": false,
         "start": "2027-01-31T10:00",
         "end": "2027-01-31T12:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2027-01-29",
+      "registration_note": "参加申込書をスポーツ推進課へメールまたはFAXで提出。先着24チーム",
+      "id": "1cf9d151e99b",
+      "title": "第13回ニュースポーツ交流大会（モルック大会）を開催します！",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-13",
+      "time_text": "09:00〜",
+      "venue": "水俣市立総合体育館 大アリーナ",
+      "summary": "誰でも気軽に楽しめるニュースポーツ「モルック」の交流大会。1チーム2〜4名で参加し、優勝を目指して盛り上がります。",
+      "organizer": "水俣市（スポーツ推進課）",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034989/index.html",
+      "source_label": "水俣市",
+      "origin": "auto",
+      "category": "sports",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-02-13T09:00",
+        "end": "2027-02-13T10:00"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2027-02-10",
+      "registration_note": "電話・FAX・窓口・メールで氏名・人数・住所・電話番号を連絡。定員になり次第締切",
+      "id": "2ae37e947267",
+      "title": "文化財研修会開催のお知らせ",
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "time_text": "13:30〜15:30",
+      "venue": "水俣環境アカデミア　セミナー室3",
+      "summary": "水俣市の野生動植物の現状と生物多様性保全の方向性について、専門家が解説する研修会。",
+      "organizer": "熊本県文化財保護協会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034991/index.html",
+      "source_label": "水俣市",
+      "origin": "auto",
+      "category": "other",
+      "calendar": {
+        "all_day": false,
+        "start": "2027-02-18T13:30",
+        "end": "2027-02-18T15:30"
       }
     },
     {

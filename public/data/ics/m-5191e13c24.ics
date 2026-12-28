@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:おしゃべり広場（1月の子育て支援）
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:m-5191e13c24@minamata-support-portal
+DTSTAMP:20261228T015942Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:おしゃべり広場（1月の子育て支援）
+LOCATION:中央保育園西方寺認定こども園（水俣市古城2-7-7
+ ）
+CATEGORIES:子育て・こども
+URL:https://www.instagram.com/p/DhRnKJcmre4/
+DESCRIPTION:中央保育園西方寺認定こども園の1月の子育て
+ 支援の催し。\n要申込、1/22締切、InstagramのDM、または電
+ 話 0966-63-1828\n主催：中央保育園西方寺認定こども園\n詳
+ 細：https://www.instagram.com/p/DhRnKJcmre4/\nみなまた くらしナ
+ ビ（非公式）掲載。日時・内容は変わることがありま
+ す。
+END:VEVENT
+END:VCALENDAR

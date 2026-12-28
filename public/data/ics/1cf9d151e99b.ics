@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:第13回ニュースポーツ交流大会（モルック大会
+ ）を開催します！
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1cf9d151e99b@minamata-support-portal
+DTSTAMP:20261228T015942Z
+DTSTART:20270213T000000Z
+DTEND:20270213T010000Z
+SUMMARY:第13回ニュースポーツ交流大会（モルック大会）
+ を開催します！
+LOCATION:水俣市立総合体育館 大アリーナ
+CATEGORIES:スポーツ
+URL:https://www.city.minamata.lg.jp/kiji0034989/index.html
+DESCRIPTION:誰でも気軽に楽しめるニュースポーツ「モルッ
+ ク」の交流大会。1チーム2〜4名で参加し、優勝を目指
+ して盛り上がります。\n時間：09:00〜\n要申込、1/29締切
+ 、参加申込書をスポーツ推進課へメールまたはFAXで提
+ 出。先着24チーム\n主催：水俣市（スポーツ推進課）\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034989/index.html\nみなま
+ た くらしナビ（非公式）掲載。日時・内容は変わるこ
+ とがあります。
+END:VEVENT
+END:VCALENDAR

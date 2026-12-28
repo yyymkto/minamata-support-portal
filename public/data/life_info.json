@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-26T11:07:51.789644+09:00",
+  "last_updated": "2026-12-28T10:59:04.579284+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
+    {
+      "id": "1cf9d151e99b",
+      "title": "第13回ニュースポーツ交流大会（モルック大会）を開催します！",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "第13回ニュースポーツ交流大会としてモルック大会が開催されます。どなたでも参加可能なスポーツイベントです。",
+      "target": "水俣市民全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034989/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-28T10:58:52.948141+09:00",
+      "status": "active"
+    },
     {
       "id": "7a6066a83c0e",
       "title": "女子ソフトボール元日本代表監督『宇津木妙子さん』がやってくる！",
@@ -137,6 +156,26 @@
       "source_name": "水俣市 新着情報",
       "published_date": "2026-12-24",
       "collected_at": "2026-12-25T11:17:37.083723+09:00",
+      "status": "active"
+    },
+    {
+      "id": "2ae37e947267",
+      "title": "文化財研修会開催のお知らせ",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "教育・生涯学習",
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市の文化財について学ぶ研修会が開催されます。地域の歴史や文化に関心のある方はぜひご参加ください。",
+      "target": "文化財に関心のある市民",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0034991/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-24",
+      "collected_at": "2026-12-28T10:58:59.308062+09:00",
       "status": "active"
     },
     {

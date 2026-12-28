@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:9c6752ddafb6@minamata-support-portal
-DTSTAMP:20261227T011801Z
+DTSTAMP:20261228T015942Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261231
 SUMMARY:「グリーンスポーツみなまた2026ウィンターナイト
@@ -28,8 +28,27 @@ DESCRIPTION:自然豊かな施設で、園内の片付けや枝拾い、ス
  ・内容は変わることがあります。
 END:VEVENT
 BEGIN:VEVENT
+UID:1cf9d151e99b@minamata-support-portal
+DTSTAMP:20261228T015942Z
+DTSTART:20270213T000000Z
+DTEND:20270213T010000Z
+SUMMARY:第13回ニュースポーツ交流大会（モルック大会）
+ を開催します！
+LOCATION:水俣市立総合体育館 大アリーナ
+CATEGORIES:スポーツ
+URL:https://www.city.minamata.lg.jp/kiji0034989/index.html
+DESCRIPTION:誰でも気軽に楽しめるニュースポーツ「モルッ
+ ク」の交流大会。1チーム2〜4名で参加し、優勝を目指
+ して盛り上がります。\n時間：09:00〜\n要申込、1/29締切
+ 、参加申込書をスポーツ推進課へメールまたはFAXで提
+ 出。先着24チーム\n主催：水俣市（スポーツ推進課）\n
+ 詳細：https://www.city.minamata.lg.jp/kiji0034989/index.html\nみなま
+ た くらしナビ（非公式）掲載。日時・内容は変わるこ
+ とがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:0437ef0b1674@minamata-support-portal
-DTSTAMP:20261227T011801Z
+DTSTAMP:20261228T015942Z
 DTSTART:20270228T000000Z
 DTEND:20270228T010000Z
 SUMMARY:第3回ハートリンク水俣カップ　ミックスチームソ
@@ -47,7 +66,7 @@ DESCRIPTION:高校生以上を対象とした混合ダブルス団体戦の
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a55a25d489@minamata-support-portal
-DTSTAMP:20261227T011801Z
+DTSTAMP:20261228T015942Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270925
 SUMMARY:フライングディスク世界大会の開催決定！！

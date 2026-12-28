@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T10:18:00.018499+09:00",
+  "fetched_at": "2026-12-28T10:59:40.710811+09:00",
   "events": [
     {
       "id": "m-27a7c8f68f",
@@ -176,6 +176,38 @@
       "registration": "required",
       "registration_deadline": null,
       "registration_note": "投稿画像のQRコードから"
+    },
+    {
+      "id": "m-ed314d74be",
+      "title": "お正月遊び（1月の子育て支援）",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time_text": null,
+      "venue": "中央保育園西方寺認定こども園（水俣市古城2-7-7）",
+      "summary": "中央保育園西方寺認定こども園の1月の子育て支援の催し。",
+      "organizer": "中央保育園西方寺認定こども園",
+      "source_url": "https://www.instagram.com/p/DhRnKJcmre4/",
+      "source_label": null,
+      "origin": "manual",
+      "registration": "required",
+      "registration_deadline": "2027-01-08",
+      "registration_note": "InstagramのDM、または電話 0966-63-1828"
+    },
+    {
+      "id": "m-5191e13c24",
+      "title": "おしゃべり広場（1月の子育て支援）",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "time_text": null,
+      "venue": "中央保育園西方寺認定こども園（水俣市古城2-7-7）",
+      "summary": "中央保育園西方寺認定こども園の1月の子育て支援の催し。",
+      "organizer": "中央保育園西方寺認定こども園",
+      "source_url": "https://www.instagram.com/p/DhRnKJcmre4/",
+      "source_label": null,
+      "origin": "manual",
+      "registration": "required",
+      "registration_deadline": "2027-01-22",
+      "registration_note": "InstagramのDM、または電話 0966-63-1828"
     }
   ],
   "hidden_urls": [

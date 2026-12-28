@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:文化財研修会開催のお知らせ
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2ae37e947267@minamata-support-portal
+DTSTAMP:20261228T015942Z
+DTSTART:20270218T043000Z
+DTEND:20270218T063000Z
+SUMMARY:文化財研修会開催のお知らせ
+LOCATION:水俣環境アカデミア　セミナー室3
+URL:https://www.city.minamata.lg.jp/kiji0034991/index.html
+DESCRIPTION:水俣市の野生動植物の現状と生物多様性保全の
+ 方向性について、専門家が解説する研修会。\n時間：13:
+ 30〜15:30\n要申込、2/10締切、電話・FAX・窓口・メールで
+ 氏名・人数・住所・電話番号を連絡。定員になり次第
+ 締切\n主催：熊本県文化財保護協会\n詳細：https://www.city
+ .minamata.lg.jp/kiji0034991/index.html\nみなまた くらしナビ（非
+ 公式）掲載。日時・内容は変わることがあります。
+END:VEVENT
+END:VCALENDAR
