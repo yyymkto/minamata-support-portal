@@ -1055,6 +1055,39 @@
       "schema": 2,
       "event": null
     },
+    "https://www.city.minamata.lg.jp/kiji0035007/index.html": {
+      "is_event": false,
+      "checked_at": "2026-12-29T13:10:45.865372+09:00",
+      "schema": 2,
+      "event": null
+    },
+    "https://www.city.minamata.lg.jp/kiji0035012/index.html": {
+      "is_event": true,
+      "checked_at": "2026-12-29T13:10:39.098216+09:00",
+      "schema": 2,
+      "event": {
+        "id": "1ed133be27a7",
+        "title": "くまもと★みなみ おれんじシーサイドライド２０２６",
+        "start_date": "2027-02-27",
+        "end_date": "2027-02-27",
+        "time_text": null,
+        "venue": "八代・水俣・芦北地域",
+        "summary": "八代から水俣・芦北方面へ向かうサイクリングイベント。片道は自転車で走り、もう片道は貸切の肥薩おれんじ鉄道を利用する。Aコース（約80km）とBコース（約25km）の2種目。",
+        "organizer": "くまもと★みなみおれんじシーサイドライド実行委員会",
+        "source_url": "https://www.city.minamata.lg.jp/kiji0035012/index.html",
+        "source_label": "水俣市",
+        "origin": "auto",
+        "registration": "required",
+        "registration_deadline": "2027-02-01",
+        "registration_note": "公式ホームページより事前エントリーが必要。定員になり次第締切"
+      }
+    },
+    "https://www.city.minamata.lg.jp/kiji0035016/index.html": {
+      "is_event": false,
+      "checked_at": "2026-12-29T13:10:31.673372+09:00",
+      "schema": 2,
+      "event": null
+    },
     "https://www.go-minamata.jp/news-events/8th_wakocha_summit_minamata.html": {
       "is_event": true,
       "checked_at": "2026-11-04T11:02:28.448000+09:00",
@@ -1180,6 +1213,27 @@
       "checked_at": "2026-11-12T11:47:22.507843+09:00",
       "schema": 2,
       "event": null
+    },
+    "https://www.go-minamata.jp/news-events/orange-seaside-ride_2026.html": {
+      "is_event": true,
+      "checked_at": "2026-12-29T13:11:04.047903+09:00",
+      "schema": 2,
+      "event": {
+        "id": "5ffa360ac386",
+        "title": "くまもと★みなみ　おれんじシーサイドライド2026",
+        "start_date": "2027-02-27",
+        "end_date": "2027-02-27",
+        "time_text": null,
+        "venue": "八代・水俣・芦北地域",
+        "summary": "八代から水俣・芦北エリアを巡るサイクリングイベント。Aコース（約80km）とBコース（約25km）があり、片道は肥薩おれんじ鉄道に自転車ごと乗車して移動します。タイムを競うレースではなく、地域の景色やグルメを楽しむ完走目的のイベントです。",
+        "organizer": "くまもと★みなみおれんじシーサイドライド実行委員会",
+        "source_url": "https://www.go-minamata.jp/news-events/orange-seaside-ride_2026.html",
+        "source_label": "みなまた観光物産協会",
+        "origin": "auto",
+        "registration": "required",
+        "registration_deadline": "2027-02-01",
+        "registration_note": "公式ホームページよりエントリー。定員になり次第締切"
+      }
     },
     "https://www.go-minamata.jp/news-events/r8-shimenawa.html": {
       "is_event": true,

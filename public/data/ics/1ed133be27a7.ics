@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:くまもと★みなみ おれんじシーサイドライド
+ ２０２６
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1ed133be27a7@minamata-support-portal
+DTSTAMP:20261229T041121Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:くまもと★みなみ おれんじシーサイドライド２０
+ ２６
+LOCATION:八代・水俣・芦北地域
+URL:https://www.city.minamata.lg.jp/kiji0035012/index.html
+DESCRIPTION:八代から水俣・芦北方面へ向かうサイクリング
+ イベント。片道は自転車で走り、もう片道は貸切の肥
+ 薩おれんじ鉄道を利用する。Aコース（約80km）とBコー
+ ス（約25km）の2種目。\n要申込、2/1締切、公式ホームペ
+ ージより事前エントリーが必要。定員になり次第締切\n
+ 主催：くまもと★みなみおれんじシーサイドライド実
+ 行委員会\n詳細：https://www.city.minamata.lg.jp/kiji0035012/index.h
+ tml\nみなまた くらしナビ（非公式）掲載。日時・内容
+ は変わることがあります。
+END:VEVENT
+END:VCALENDAR

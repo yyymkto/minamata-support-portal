@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-28T10:59:42.843680+09:00",
+  "last_updated": "2026-12-29T13:11:21.943302+09:00",
   "generated_by": "scripts/update_events.py",
   "items": [
-    {
-      "registration": null,
-      "registration_deadline": null,
-      "registration_note": null,
-      "id": "a0602392470e",
-      "title": "みなまた茶＆みなまた和紅茶フェア2026",
-      "start_date": "2026-11-14",
-      "end_date": "2026-12-28",
-      "time_text": null,
-      "venue": "市内12店舗",
-      "summary": "水俣市内の対象12店舗にて、みなまた茶やみなまた和紅茶を使用したスイーツが販売されるフェア。各店舗自慢の味を楽しめる。",
-      "organizer": "みなまた和紅茶実行委員会",
-      "source_url": "https://www.go-minamata.jp/news-events/mina-cha_fair_2026.html",
-      "source_label": "みなまた観光物産協会",
-      "origin": "auto",
-      "category": "other",
-      "calendar": {
-        "all_day": true,
-        "start": "2026-11-14",
-        "end": "2026-11-15"
-      }
-    },
     {
       "registration": "required",
       "registration_deadline": "2026-12-07",
@@ -484,6 +462,28 @@
         "all_day": false,
         "start": "2027-02-20T14:30",
         "end": "2027-02-20T18:30"
+      }
+    },
+    {
+      "registration": "required",
+      "registration_deadline": "2027-02-01",
+      "registration_note": "公式ホームページより事前エントリーが必要。定員になり次第締切",
+      "id": "1ed133be27a7",
+      "title": "くまもと★みなみ おれんじシーサイドライド２０２６",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "time_text": null,
+      "venue": "八代・水俣・芦北地域",
+      "summary": "八代から水俣・芦北方面へ向かうサイクリングイベント。片道は自転車で走り、もう片道は貸切の肥薩おれんじ鉄道を利用する。Aコース（約80km）とBコース（約25km）の2種目。",
+      "organizer": "くまもと★みなみおれんじシーサイドライド実行委員会",
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035012/index.html",
+      "source_label": "水俣市",
+      "origin": "auto",
+      "category": "other",
+      "calendar": {
+        "all_day": true,
+        "start": "2027-02-27",
+        "end": "2027-02-28"
       }
     },
     {

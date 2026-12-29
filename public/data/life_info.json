@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T10:59:04.579284+09:00",
+  "last_updated": "2026-12-29T13:10:29.262881+09:00",
   "generated_by": "scripts/update_data.py",
   "items": [
     {
@@ -19,6 +19,104 @@
       "source_name": "水俣市 新着情報",
       "published_date": "2026-12-28",
       "collected_at": "2026-12-28T10:58:52.948141+09:00",
+      "status": "active"
+    },
+    {
+      "id": "1089d4ce1a19",
+      "title": "熊本県主催で「令和８年度業種別食品表示講習会」が開催されます！",
+      "audience_tags": [
+        "事業者向け"
+      ],
+      "topic_tags": [
+        "産業・事業支援"
+      ],
+      "organization": "熊本県",
+      "summary": "熊本県が主催する食品表示に関する講習会です。食品関連事業者を対象に、適切な食品表示の知識習得を目的として開催されます。",
+      "target": "食品関連事業者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035017/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T13:09:49.507949+09:00",
+      "status": "active"
+    },
+    {
+      "id": "5b8df8f5a785",
+      "title": "水俣都市計画公園が一部変更されました（図書の縦覧ができます）",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "住まい",
+        "くらしの手続き"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣都市計画公園の一部変更に伴い、関連図書の縦覧を実施しています。都市計画の内容を確認したい方は、市役所窓口にて閲覧が可能です。",
+      "target": "水俣市民および都市計画に関心のある方",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035008/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T13:09:56.067312+09:00",
+      "status": "active"
+    },
+    {
+      "id": "a657ab4bf7f8",
+      "title": "SDGs未来都市みなまたオリジナルロゴマークハンドタオルを販売します！",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "SDGs未来都市みなまたのオリジナルロゴマークが入ったハンドタオルが販売されます。購入方法や価格などの詳細は市公式ウェブサイトをご確認ください。",
+      "target": "水俣市民および来訪者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035016/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T13:10:02.754335+09:00",
+      "status": "active"
+    },
+    {
+      "id": "1ed133be27a7",
+      "title": "くまもと★みなみ おれんじシーサイドライド２０２６",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "水俣市",
+      "summary": "水俣市で開催されるサイクリングイベント「くまもと★みなみ おれんじシーサイドライド2026」に関する情報です。詳細な開催内容や参加方法については、市の公式サイトをご確認ください。",
+      "target": "サイクリングに関心のある方全般",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035012/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T13:10:09.498797+09:00",
+      "status": "active"
+    },
+    {
+      "id": "e2a0c546db38",
+      "title": "水俣環境アカデミアプログラミングワークショップ（令和８年１２月２０日）を実施しました！",
+      "audience_tags": [
+        "学生・若者",
+        "子育て・妊娠期"
+      ],
+      "topic_tags": [
+        "教育・生涯学習",
+        "イベント"
+      ],
+      "organization": "水俣環境アカデミア",
+      "summary": "令和8年12月20日に水俣環境アカデミアにてプログラミングワークショップが実施されました。当日の活動報告として、開催の様子が紹介されています。",
+      "target": "プログラミングに関心のある児童・生徒および保護者",
+      "deadline": null,
+      "source_url": "https://www.city.minamata.lg.jp/kiji0035007/index.html",
+      "source_name": "水俣市 新着情報",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T13:10:17.417952+09:00",
       "status": "active"
     },
     {
@@ -5191,6 +5289,25 @@
       "source_name": "水俣市 防災サイトのお知らせ",
       "published_date": "2018-03-05",
       "collected_at": "2026-08-25T19:40:54.591827+09:00",
+      "status": "active"
+    },
+    {
+      "id": "5ffa360ac386",
+      "title": "くまもと★みなみ　おれんじシーサイドライド2026",
+      "audience_tags": [
+        "全世代"
+      ],
+      "topic_tags": [
+        "イベント"
+      ],
+      "organization": "みなまた観光物産協会",
+      "summary": "熊本県南地域を舞台にしたサイクリングイベント「くまもと★みなみ おれんじシーサイドライド2026」が開催されます。美しい海岸線を走るコースで、地域内外からの参加者を募集しています。",
+      "target": "サイクリングに関心のある方全般",
+      "deadline": null,
+      "source_url": "https://www.go-minamata.jp/news-events/orange-seaside-ride_2026.html",
+      "source_name": "みなまた観光物産協会 イベント情報",
+      "published_date": null,
+      "collected_at": "2026-12-29T13:10:24.759607+09:00",
       "status": "active"
     },
     {
