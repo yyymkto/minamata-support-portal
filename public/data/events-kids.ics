@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:m-ed314d74be@minamata-support-portal
-DTSTAMP:20261229T041121Z
+DTSTAMP:20261230T023242Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:お正月遊び（1月の子育て支援）
@@ -26,8 +26,43 @@ DESCRIPTION:中央保育園西方寺認定こども園の1月の子育て
  す。
 END:VEVENT
 BEGIN:VEVENT
+UID:m-d28e7950df@minamata-support-portal
+DTSTAMP:20261230T023242Z
+DTSTART:20270113T013000Z
+DTEND:20270113T023000Z
+SUMMARY:育児なんでも相談会・ほのぼのランチ
+LOCATION:M'sシティ5F
+CATEGORIES:子育て・こども
+URL:https://www.instagram.com/p/DhXipeMmOae/
+DESCRIPTION:子育ての疑問や不安を気軽に話せる相談会。講
+ 師：大橋久美子助産師。参加無料。お話のあとはみん
+ なでランチ。初めての方も大歓迎。\n時間：10:30〜\n一
+ 部要申込、公式LINEへ問い合わせ\n主催：NPO法人ほのぼ
+ のクラブ×ヒカリトコカゲ\n詳細：https://www.instagram.com/p/
+ DhXipeMmOae/\nみなまた くらしナビ（非公式）掲載。日時
+ ・内容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
+UID:m-fb8e5b5a04@minamata-support-portal
+DTSTAMP:20261230T023242Z
+DTSTART:20270116T010000Z
+DTEND:20270116T020000Z
+SUMMARY:ファミリー教室 らぶりー〈第3回〉産後の過ごし
+ 方・こどもの発達
+LOCATION:M'sシティ5F
+CATEGORIES:子育て・こども
+URL:https://www.instagram.com/p/DhXipeMmOae/
+DESCRIPTION:産後の暮らしや子どもの成長について、一緒に
+ 学びながら話す時間。講師：大橋久美子助産師。参加
+ 無料。初めての方も大歓迎。\n時間：10:00〜11:00\n一部要
+ 申込、公式LINEへ問い合わせ\n主催：NPO法人ほのぼのク
+ ラブ×ヒカリトコカゲ\n詳細：https://www.instagram.com/p/DhXipe
+ MmOae/\nみなまた くらしナビ（非公式）掲載。日時・内
+ 容は変わることがあります。
+END:VEVENT
+BEGIN:VEVENT
 UID:m-fb75683101@minamata-support-portal
-DTSTAMP:20261229T041121Z
+DTSTAMP:20261230T023242Z
 DTSTART:20270124T010000Z
 DTEND:20270124T070000Z
 SUMMARY:DISC PARK
@@ -44,7 +79,7 @@ DESCRIPTION:9種類のディスクスポーツを体験できるイベン
 END:VEVENT
 BEGIN:VEVENT
 UID:m-5191e13c24@minamata-support-portal
-DTSTAMP:20261229T041121Z
+DTSTAMP:20261230T023242Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:おしゃべり広場（1月の子育て支援）

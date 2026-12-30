@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T13:11:19.830529+09:00",
+  "fetched_at": "2026-12-30T11:32:40.431992+09:00",
   "events": [
     {
       "id": "m-27a7c8f68f",
@@ -208,6 +208,70 @@
       "registration": "required",
       "registration_deadline": "2027-01-22",
       "registration_note": "InstagramのDM、または電話 0966-63-1828"
+    },
+    {
+      "id": "m-676914fe73",
+      "title": "玉ねぎ麹づくり",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "time_text": "10:30〜13:00",
+      "venue": "M'sシティ5F",
+      "summary": "毎日のごはんに活躍する玉ねぎ麹を手づくり。講師：耕人舎 吉永麻実さん。定員5組、参加費500円。初めての方も大歓迎。",
+      "organizer": "NPO法人ほのぼのクラブ×ヒカリトコカゲ",
+      "source_url": "https://www.instagram.com/p/DhXipeMmOae/",
+      "source_label": null,
+      "origin": "manual",
+      "registration": "partial",
+      "registration_deadline": null,
+      "registration_note": "公式LINEへ問い合わせ"
+    },
+    {
+      "id": "m-d28e7950df",
+      "title": "育児なんでも相談会・ほのぼのランチ",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "time_text": "10:30〜",
+      "venue": "M'sシティ5F",
+      "summary": "子育ての疑問や不安を気軽に話せる相談会。講師：大橋久美子助産師。参加無料。お話のあとはみんなでランチ。初めての方も大歓迎。",
+      "organizer": "NPO法人ほのぼのクラブ×ヒカリトコカゲ",
+      "source_url": "https://www.instagram.com/p/DhXipeMmOae/",
+      "source_label": null,
+      "origin": "manual",
+      "registration": "partial",
+      "registration_deadline": null,
+      "registration_note": "公式LINEへ問い合わせ"
+    },
+    {
+      "id": "m-fb8e5b5a04",
+      "title": "ファミリー教室 らぶりー〈第3回〉産後の過ごし方・こどもの発達",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time_text": "10:00〜11:00",
+      "venue": "M'sシティ5F",
+      "summary": "産後の暮らしや子どもの成長について、一緒に学びながら話す時間。講師：大橋久美子助産師。参加無料。初めての方も大歓迎。",
+      "organizer": "NPO法人ほのぼのクラブ×ヒカリトコカゲ",
+      "source_url": "https://www.instagram.com/p/DhXipeMmOae/",
+      "source_label": null,
+      "origin": "manual",
+      "registration": "partial",
+      "registration_deadline": null,
+      "registration_note": "公式LINEへ問い合わせ"
+    },
+    {
+      "id": "m-389872b344",
+      "title": "あら汁体験",
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "time_text": "10:30〜",
+      "venue": "M'sシティ5F",
+      "summary": "あら汁とカマスの握りを囲んで楽しむ体験。定員5組、参加費100円。初めての方も大歓迎。",
+      "organizer": "NPO法人ほのぼのクラブ×ヒカリトコカゲ",
+      "source_url": "https://www.instagram.com/p/DhXipeMmOae/",
+      "source_label": null,
+      "origin": "manual",
+      "registration": "partial",
+      "registration_deadline": null,
+      "registration_note": "公式LINEへ問い合わせ"
     }
   ],
   "hidden_urls": [

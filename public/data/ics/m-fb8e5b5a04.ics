@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ファミリー教室 らぶりー〈第3回〉産後の過ご
+ し方・こどもの発達
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:m-fb8e5b5a04@minamata-support-portal
+DTSTAMP:20261230T023242Z
+DTSTART:20270116T010000Z
+DTEND:20270116T020000Z
+SUMMARY:ファミリー教室 らぶりー〈第3回〉産後の過ごし
+ 方・こどもの発達
+LOCATION:M'sシティ5F
+CATEGORIES:子育て・こども
+URL:https://www.instagram.com/p/DhXipeMmOae/
+DESCRIPTION:産後の暮らしや子どもの成長について、一緒に
+ 学びながら話す時間。講師：大橋久美子助産師。参加
+ 無料。初めての方も大歓迎。\n時間：10:00〜11:00\n一部要
+ 申込、公式LINEへ問い合わせ\n主催：NPO法人ほのぼのク
+ ラブ×ヒカリトコカゲ\n詳細：https://www.instagram.com/p/DhXipe
+ MmOae/\nみなまた くらしナビ（非公式）掲載。日時・内
+ 容は変わることがあります。
+END:VEVENT
+END:VCALENDAR

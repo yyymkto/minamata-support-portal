@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+PRODID:-//minamata-support-portal//events//JA
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:玉ねぎ麹づくり
+X-WR-TIMEZONE:Asia/Tokyo
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:m-676914fe73@minamata-support-portal
+DTSTAMP:20261230T023242Z
+DTSTART:20270112T013000Z
+DTEND:20270112T040000Z
+SUMMARY:玉ねぎ麹づくり
+LOCATION:M'sシティ5F
+URL:https://www.instagram.com/p/DhXipeMmOae/
+DESCRIPTION:毎日のごはんに活躍する玉ねぎ麹を手づくり。
+ 講師：耕人舎 吉永麻実さん。定員5組、参加費500円。初
+ めての方も大歓迎。\n時間：10:30〜13:00\n一部要申込、公
+ 式LINEへ問い合わせ\n主催：NPO法人ほのぼのクラブ×ヒカ
+ リトコカゲ\n詳細：https://www.instagram.com/p/DhXipeMmOae/\nみな
+ また くらしナビ（非公式）掲載。日時・内容は変わる
+ ことがあります。
+END:VEVENT
+END:VCALENDAR
